@@ -1400,6 +1400,47 @@ Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/template
 
 ---
 
+### Craft Anything
+
+Open-source clean-room studio that studies a website, app, or game and has a coding agent rebuild it, then checks the result against the original based on [storytold/craft-anything](https://github.com/storytold/craft-anything).
+
+- Category: Reverse Engineering / Agent Studio
+- Tags: AI · Functions
+
+Vectoree provides the backend for model serving and related agent capabilities.
+
+Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/templates)
+
+---
+
+### Buzz
+
+Self-hostable workspace from Block where humans and AI agents share rooms on a Nostr relay, with signed events, patches, CI, canvases, and voice huddles based on [block/buzz](https://github.com/block/buzz).
+
+- Category: Team Workspace / Self-hosted
+- Tags: AI · Functions
+
+Vectoree provides the backend for model serving and related agent capabilities.
+
+Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/templates)
+
+---
+
+### OpenMausBot
+
+Open-source chat app of AI agent bots that run local Claude or Codex, each with its own model, computer, and approval before actions based on [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot).
+
+Upstream license is mixed: Apache-2.0 for the core, with the OpenMausBot Enterprise License for the `enterprise/` directory.
+
+- Category: Agent Chat / Desktop Workspace
+- Tags: AI · Functions
+
+Vectoree provides the backend for model serving and related agent capabilities.
+
+Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/templates)
+
+---
+
 ## Community Templates
 
 A collection of popular and high-quality AI agent templates from the open-source community.
