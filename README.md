@@ -1441,6 +1441,34 @@ Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/template
 
 ---
 
+### OpenFilm
+
+Open-source AI video agent studio that turns a coding agent into a filmmaker, with a timeline and picture editor so people and the agent can revise the result together based on [openfilm/openfilm](https://github.com/openfilm/openfilm).
+
+- Category: Video / Agent Studio
+- Tags: AI · Functions
+
+Vectoree provides the backend for model serving and related agent capabilities.
+
+Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/templates)
+
+---
+
+### LearnHarness
+
+Desktop learning agent that measures what you already understand, then plans, teaches, and practices toward a goal, carrying knowledge across sessions with a knowledge graph based on [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness).
+
+Upstream license is AGPL-3.0.
+
+- Category: Education / AI Tutoring
+- Tags: AI · Functions
+
+Vectoree provides the backend for model serving and related agent capabilities.
+
+Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/templates)
+
+---
+
 ## Community Templates
 
 A collection of popular and high-quality AI agent templates from the open-source community.
