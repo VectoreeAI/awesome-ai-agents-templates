@@ -1,6 +1,11 @@
 # Awesome AI Agent Templates
 
-A curated collection of AI agent templates for developers.
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
+[![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
+[![Templates](https://img.shields.io/badge/templates-111-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+
+A curated collection of 111 AI agent templates for developers.
 
 Explore ready-to-use AI agent templates built from popular open-source projects and connected to Vectoree as the backend.
 
