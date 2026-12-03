@@ -3,9 +3,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Templates](https://img.shields.io/badge/templates-111-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+[![Templates](https://img.shields.io/badge/templates-113-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
 
-A curated collection of 111 AI agent templates for developers.
+A curated collection of 113 AI agent templates for developers.
 
 Explore ready-to-use AI agent templates built from popular open-source projects and connected to Vectoree as the backend.
 
@@ -1492,6 +1492,32 @@ Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/template
 Local-first open-source OpusClip alternative that turns long videos or livestreams into short clips, with captions, covers, and post copy based on [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip).
 
 - Category: Video / Content Production
+- Tags: AI · Functions
+
+Vectoree provides the backend for model serving and related agent capabilities.
+
+Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/templates)
+
+---
+
+### NanoClaw
+
+Self-hosted always-on personal assistant that runs each agent in its own container and talks over Slack, Telegram, Discord, and WhatsApp based on [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw).
+
+- Category: Personal Agent / Multi-channel
+- Tags: AI · Functions
+
+Vectoree provides the backend for model serving and related agent capabilities.
+
+Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/templates)
+
+---
+
+### Toonflow
+
+Open-source AI short-drama and motion-comic studio with an infinite canvas, storyboarding, image and video generation, and a canvas AI assistant, that you can run locally or with Docker based on [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app).
+
+- Category: Video / Agent Studio
 - Tags: AI · Functions
 
 Vectoree provides the backend for model serving and related agent capabilities.
