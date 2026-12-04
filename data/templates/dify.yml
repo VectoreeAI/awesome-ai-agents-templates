@@ -1,0 +1,20 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Dify
+category: Agent Platforms
+order: 3
+repo: langgenius/dify
+description:
+  en: Production agentic workflow and RAG platform
+  zh: 用于生产环境的 Agent 工作流与 RAG 平台
+license_line:
+  en: Upstream license is modified Apache-2.0 with additional restrictions.
+  zh: 上游许可证为带有额外限制的修改版 Apache-2.0。
+tags:
+- AI
+- Auth
+- Database
+- Storage
+vectoree:
+  en: Vectoree provides the backend for model serving, authentication, database, and storage.
+  zh: Vectoree 提供模型服务、身份认证、数据库与存储的后端。
+get_started: https://vectoree.ai/dashboard/templates

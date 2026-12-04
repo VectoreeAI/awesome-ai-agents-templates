@@ -1,0 +1,20 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: FastGPT
+category: RAG and Knowledge
+order: 3
+repo: labring/FastGPT
+description:
+  en: Knowledge-based RAG and visual AI workflow platform
+  zh: 以知识库为核心的 RAG 与可视化 AI 工作流平台
+license_line:
+  en: Upstream license is Apache-2.0 with additional restrictions.
+  zh: 上游许可证为带有额外限制的 Apache-2.0。
+tags:
+- AI
+- Auth
+- Database
+- Storage
+vectoree:
+  en: Vectoree provides the backend for model serving, authentication, database, and storage.
+  zh: Vectoree 提供模型服务、身份认证、数据库与存储的后端。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Parlant
+category: Agent Platforms
+order: 8
+repo: emcie-co/parlant
+description:
+  en: Open platform for building customer-facing chat agents
+  zh: 用于构建面向客户的对话 Agent 的开放平台
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

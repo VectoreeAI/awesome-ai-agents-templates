@@ -1,0 +1,16 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: OpenClaw
+category: Personal Assistants
+order: 4
+repo: openclaw/openclaw
+description:
+  en: Multi-channel personal AI assistant with a local gateway for WhatsApp, Telegram, Slack, and Discord
+  zh: 多渠道个人 AI 助手，通过本地网关接入 WhatsApp、Telegram、Slack 和 Discord
+tags:
+- AI
+- Functions
+- Auth
+vectoree:
+  en: Vectoree provides the backend for model serving, authentication, and related agent capabilities.
+  zh: Vectoree 提供模型服务、身份认证及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

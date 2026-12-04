@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: career-ops
+category: Career
+order: 1
+repo: career-ops-hq/career-ops
+description:
+  en: Open-source job search agent that scans listings, scores jobs against a resume, tailors ATS-friendly resumes and cover letters, and prepares interviews
+  zh: 开源求职 Agent：扫描职位、按简历打分、改写适合 ATS 的简历与求职信，并准备面试
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,16 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Letta
+category: Agent Platforms
+order: 7
+repo: letta-ai/letta
+description:
+  en: Platform for stateful agents with advanced memory that learn over time
+  zh: 为有状态 Agent 提供高级记忆、使其能随时间学习的平台
+tags:
+- AI
+- Database
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving, database, and related agent capabilities.
+  zh: Vectoree 提供模型服务、数据库及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

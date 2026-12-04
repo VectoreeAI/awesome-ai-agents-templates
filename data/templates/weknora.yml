@@ -1,0 +1,16 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: WeKnora
+category: RAG and Knowledge
+order: 8
+repo: Tencent/WeKnora
+description:
+  en: Open-source LLM knowledge platform that turns documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki
+  zh: 开源 LLM 知识平台，把文档变成可查询的 RAG、自主推理 Agent，以及能自我维护的 Wiki
+tags:
+- AI
+- Database
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving, database, and related agent capabilities.
+  zh: Vectoree 提供模型服务、数据库及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

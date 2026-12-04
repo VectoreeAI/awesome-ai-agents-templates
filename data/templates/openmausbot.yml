@@ -1,0 +1,18 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: OpenMausBot
+category: Chat and Web UI
+order: 8
+repo: milind-soni/OpenMausBot
+description:
+  en: Open-source chat app of AI agent bots that run local Claude or Codex, each with its own model, computer, and approval before actions
+  zh: 开源的 AI Agent 机器人对话应用，在本地运行 Claude 或 Codex，每个机器人有自己的模型与电脑，并在行动前征求批准
+license_line:
+  en: 'Upstream license is mixed: Apache-2.0 for the core, with the OpenMausBot Enterprise License for the `enterprise/` directory.'
+  zh: 上游许可证为混合授权：核心为 Apache-2.0，`enterprise/` 目录为 OpenMausBot Enterprise License。
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

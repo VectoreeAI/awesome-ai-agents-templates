@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: OpenBot
+category: Desktop Cowork
+order: 4
+repo: CopilotKit/OpenBot
+description:
+  en: CopilotKit's self-hosted AI coworker workspace, with a desktop installer and Kubernetes deploy option
+  zh: CopilotKit 的可自托管 AI 同事工作区，提供桌面安装包与 Kubernetes 部署选项
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

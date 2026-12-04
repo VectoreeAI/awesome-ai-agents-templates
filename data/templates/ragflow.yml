@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: RAGFlow
+category: RAG and Knowledge
+order: 1
+description:
+  en: Open-source RAG engine for document understanding — replace model, search, DB, and storage with Vectoree.
+  zh: 面向文档理解的开源 RAG 引擎——用 Vectoree 替换模型、搜索、数据库与存储。
+tags:
+- AI
+- Database
+- Storage
+vectoree:
+  en: Vectoree provides the backend for model serving, search, authentication, database, and storage.
+  zh: Vectoree 提供模型服务、搜索、身份认证、数据库与存储的后端。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,19 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: LobeHub
+category: Team Workspaces
+order: 2
+repo: lobehub/lobehub
+description:
+  en: Chief Agent Operator for hiring, scheduling, and reporting on AI agent teams
+  zh: 负责招聘、排期并汇报 AI Agent 团队工作的首席 Agent 运营者
+license_line:
+  en: Upstream license is Apache-2.0 with additional commercial restrictions for derivatives.
+  zh: 上游许可证为 Apache-2.0，对衍生作品另有商业限制。
+tags:
+- AI
+- Auth
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving, authentication, and related agent capabilities.
+  zh: Vectoree 提供模型服务、身份认证及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

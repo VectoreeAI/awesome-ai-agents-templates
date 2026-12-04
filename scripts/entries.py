@@ -1,0 +1,625 @@
+"""Load and validate data/templates/*.yml and render the README cards.
+
+One YAML file per template. README.md and README.zh.md are generated from
+these files so an add-entry pull request is a new file, not an edit to a
+shared list.
+"""
+
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path
+
+try:
+    import yaml
+except ImportError:
+    sys.stderr.write(
+        "PyYAML is required. Install it with: pip install -r requirements.txt\n"
+    )
+    raise SystemExit(1)
+
+ROOT = Path(__file__).resolve().parents[1]
+TEMPLATES_DIR = ROOT / "data" / "templates"
+GET_STARTED_URL = "https://vectoree.ai/dashboard/templates"
+
+# English heading, Chinese heading. Order is the README section order.
+CATEGORIES: list[tuple[str, str]] = [
+    ("Getting Started", "入门"),
+    ("Coding Agents", "编程 Agent"),
+    ("Coding Agent Workspaces", "编程 Agent 工作台"),
+    ("Desktop Cowork", "桌面协作"),
+    ("Personal Assistants", "个人助手"),
+    ("Chat and Web UI", "对话与 Web 界面"),
+    ("Agent Platforms", "Agent 平台"),
+    ("Workflow and Automation", "工作流与自动化"),
+    ("RAG and Knowledge", "RAG 与知识库"),
+    ("Research and Briefing", "研究与简报"),
+    ("Browser Agents", "浏览器 Agent"),
+    ("Voice", "语音"),
+    ("Video and Media", "视频与媒体"),
+    ("Design and Office", "设计与办公"),
+    ("Team Workspaces", "团队工作区"),
+    ("Model Gateways", "模型网关"),
+    ("Finance and Trading", "金融与交易"),
+    ("Education", "教育"),
+    ("Security", "安全"),
+    ("Career", "职业"),
+    ("Social and Scheduling", "社交与排期"),
+    ("General Agents", "通用 Agent"),
+]
+
+CATEGORY_ZH = dict(CATEGORIES)
+ALLOWED_TAGS = ("AI", "Auth", "Database", "Storage", "Functions")
+TAG_ZH = {
+    "AI": "AI",
+    "Auth": "认证",
+    "Database": "数据库",
+    "Storage": "存储",
+    "Functions": "函数",
+}
+
+# The Vectoree sentence is per entry. These eight are the ones already on the
+# list; an English sentence in the map must use this Chinese wording.
+VECTOREE_ZH = {
+    "Vectoree provides the backend for model serving and related agent capabilities.": "Vectoree 提供模型服务及相关 Agent 能力的后端。",
+    "Vectoree provides the backend for model serving, authentication, and related agent capabilities.": "Vectoree 提供模型服务、身份认证及相关 Agent 能力的后端。",
+    "Vectoree provides the backend for model serving, authentication, database, and related agent capabilities.": "Vectoree 提供模型服务、身份认证、数据库及相关 Agent 能力的后端。",
+    "Vectoree provides the backend for model serving, authentication, database, and storage.": "Vectoree 提供模型服务、身份认证、数据库与存储的后端。",
+    "Vectoree provides the backend for model serving, database, and related agent capabilities.": "Vectoree 提供模型服务、数据库及相关 Agent 能力的后端。",
+    "Vectoree provides the backend for model serving, search, and related agent capabilities.": "Vectoree 提供模型服务、搜索及相关 Agent 能力的后端。",
+    "Vectoree provides the backend for model serving, search, authentication, database, and storage.": "Vectoree 提供模型服务、搜索、身份认证、数据库与存储的后端。",
+    "Vectoree provides the backend for model serving, storage, and related agent capabilities.": "Vectoree 提供模型服务、存储及相关 Agent 能力的后端。",
+}
+
+ENTRY_KEYS = {
+    "name",
+    "category",
+    "order",
+    "repo",
+    "description",
+    "license_line",
+    "note",
+    "tags",
+    "vectoree",
+    "get_started",
+    "file",
+}
+LOCALE_KEYS = {"en", "zh"}
+REPO_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+PLAIN_LICENSE_CORES = {
+    "mit",
+    "apache-2.0",
+    "mit or apache-2.0",
+    "mit/apache-2.0",
+}
+ZH_PLAIN_CORES = {"MIT", "Apache-2.0", "MIT OR Apache-2.0", "MIT/Apache-2.0"}
+
+
+def slugify(name: str) -> str:
+    slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    return slug
+
+
+def anchor(heading: str) -> str:
+    """GitHub-style heading anchor for the headings this list uses."""
+    text = heading.lower()
+    text = re.sub(r"[^\w\s-]", "", text, flags=re.UNICODE)
+    text = re.sub(r"\s+", "-", text)
+    return text
+
+
+def is_int(value: object) -> bool:
+    return isinstance(value, int) and not isinstance(value, bool)
+
+
+def is_plain_license_line(text: str) -> bool:
+    """True when a license line is only plain MIT, Apache-2.0, or MIT OR Apache-2.0.
+
+    Those three do not get a license line. A line that names a different
+    license, adds restrictions, or says which part of a mixed repo is which
+    is not plain.
+    """
+    stripped = text.strip().rstrip("。.").strip()
+    stripped = re.sub(r"\s+", " ", stripped)
+    low = stripped.lower().replace("apache 2.0", "apache-2.0")
+    core = low
+    for prefix in (
+        "upstream license is ",
+        "upstream license: ",
+        "license is ",
+        "license: ",
+    ):
+        if core.startswith(prefix):
+            core = core[len(prefix) :]
+            break
+    core = core.removeprefix("plain ").strip()
+    if core in PLAIN_LICENSE_CORES:
+        return True
+    if re.fullmatch(r"(the )?(mit|apache-2\.0)( license)?", core):
+        return True
+    zh = stripped
+    for prefix in ("上游许可证为", "上游许可证是", "许可证为"):
+        if zh.startswith(prefix):
+            zh = zh[len(prefix) :].strip()
+            break
+    zh = zh.removeprefix("普通的").removeprefix("普通").strip()
+    return zh in ZH_PLAIN_CORES
+
+
+def license_rule_self_check() -> list[str]:
+    """Fixed cases so the plain-license rule cannot drift silently."""
+    rejected = [
+        "Upstream license is MIT.",
+        "Upstream license is Apache-2.0.",
+        "Upstream license is MIT OR Apache-2.0.",
+        "MIT",
+        "Apache-2.0",
+        "上游许可证为 MIT。",
+        "上游许可证为 Apache-2.0。",
+        "上游许可证为 MIT OR Apache-2.0。",
+    ]
+    accepted = [
+        "Upstream license is AGPL-3.0.",
+        "Upstream license is GPL-3.0.",
+        "Upstream license is Apache-2.0; third-party components retain their own licenses.",
+        "Upstream license is Apache-2.0; attribution is requested in user-facing documentation.",
+        "Upstream license is Apache-2.0 with additional restrictions.",
+        "Upstream license is modified Apache-2.0 with additional restrictions.",
+        "Upstream license is custom with branding restrictions.",
+        "Upstream license is mixed: MIT for the desktop app, with a source-available commercial license for the `ee/` directory.",
+        "Upstream license is mixed: Apache-2.0 for the core, with the OpenMausBot Enterprise License for the `enterprise/` directory.",
+        "Upstream license is mixed: MIT for the core, with the Onyx Enterprise License for the `ee/` directories.",
+        "Upstream is mixed — MIT for much of the repo; `autogpt_platform/` uses Polyform Shield (additional commercial restrictions).",
+        "Core is MIT; packages/ee is separately licensed.",
+        "Upstream license is Sustainable Use License (fair-code) with additional commercial restrictions.",
+        "Upstream license is Apache-2.0 with additional commercial restrictions for derivatives.",
+        "上游许可证为 AGPL-3.0。",
+        "上游许可证为 Apache-2.0；第三方组件保留其各自的许可证。",
+        "核心为 MIT；`packages/ee` 另行授权。",
+        "上游为混合授权——仓库大部分为 MIT；`autogpt_platform/` 使用 Polyform Shield（另有商业限制）。",
+    ]
+    problems = []
+    for line in rejected:
+        if not is_plain_license_line(line):
+            problems.append(f"license rule should reject {line!r}")
+    for line in accepted:
+        if is_plain_license_line(line):
+            problems.append(f"license rule should allow {line!r}")
+    return problems
+
+
+def _yaml_error(path: Path, exc: yaml.YAMLError) -> str:
+    hint = ""
+    text = path.read_text(encoding="utf-8")
+    if re.search(r"^\s+\w+:\s.*:\s", text, re.MULTILINE):
+        hint = "\nA value that contains ': ' must be quoted."
+    return f"{path}: invalid YAML — {exc}{hint}"
+
+
+def load_entries(directory: Path = TEMPLATES_DIR) -> list[dict]:
+    if not directory.is_dir():
+        raise SystemExit(f"missing {directory}")
+    entries = []
+    unexpected = []
+    for path in sorted(directory.iterdir()):
+        if path.name.startswith("."):
+            continue
+        if path.suffix != ".yml":
+            unexpected.append(f"{path}: data/templates/ only holds .yml files")
+            continue
+        try:
+            doc = yaml.safe_load(path.read_text(encoding="utf-8"))
+        except yaml.YAMLError as exc:
+            raise SystemExit(_yaml_error(path, exc))
+        if not isinstance(doc, dict):
+            raise SystemExit(f"{path}: file must be a YAML mapping")
+        doc["file"] = str(path.relative_to(ROOT))
+        entries.append(doc)
+    if unexpected:
+        raise SystemExit("\n".join(unexpected))
+    return entries
+
+
+def _locale_block(entry: dict, key: str, *, require_en: bool) -> list[str]:
+    problems = []
+    at = entry.get("file", entry.get("name", "(unknown)"))
+    value = entry.get(key)
+    if value is None:
+        if require_en:
+            problems.append(f"{at}: {key!r} is required")
+        return problems
+    if not isinstance(value, dict):
+        problems.append(f"{at}: {key!r} must be a mapping with 'en' and optional 'zh'")
+        return problems
+    extra = [k for k in value if k not in LOCALE_KEYS]
+    if extra:
+        problems.append(
+            f"{at}: {key} has {extra}; only 'en' and 'zh' are rendered"
+        )
+    en = value.get("en")
+    if require_en and (not isinstance(en, str) or not en.strip()):
+        problems.append(f"{at}: {key}.en is required")
+    elif en is not None and (not isinstance(en, str) or not en.strip() or "\n" in en):
+        problems.append(f"{at}: {key}.en must be one non-empty line")
+    zh = value.get("zh")
+    if zh is not None and (not isinstance(zh, str) or not zh.strip() or "\n" in zh):
+        problems.append(f"{at}: {key}.zh must be one non-empty line, or omit it")
+    return problems
+
+
+def validate_entries(entries: list[dict]) -> list[str]:
+    problems = license_rule_self_check()
+    seen_names: dict[str, str] = {}
+    seen_slugs: dict[str, str] = {}
+    for entry in entries:
+        at = entry.get("file", "(unknown)")
+        extra = [k for k in entry if k not in ENTRY_KEYS]
+        if extra:
+            allowed = ", ".join(sorted(ENTRY_KEYS - {"file"}))
+            problems.append(f"{at}: unknown field(s) {extra}; an entry may only have {allowed}")
+        name = entry.get("name")
+        if not isinstance(name, str) or not name.strip() or "\n" in name:
+            problems.append(f"{at}: 'name' must be one non-empty line")
+            continue
+        if name in seen_names:
+            problems.append(f"{at}: duplicate name {name!r}, already in {seen_names[name]}")
+        seen_names[name] = at
+        slug = slugify(name)
+        if not slug:
+            problems.append(f"{at}: 'name' does not make a filename")
+        else:
+            expected = f"data/templates/{slug}.yml"
+            if entry.get("file") and entry["file"] != expected:
+                problems.append(f"{at}: filename must be {expected}")
+            if slug in seen_slugs:
+                problems.append(f"{at}: slug {slug!r} collides with {seen_slugs[slug]}")
+            seen_slugs[slug] = at
+        category = entry.get("category")
+        if category not in CATEGORY_ZH:
+            problems.append(
+                f"{at}: 'category' must be one of {', '.join(en for en, _ in CATEGORIES)} "
+                f"(got {category!r})"
+            )
+        if "order" in entry and not is_int(entry["order"]):
+            problems.append(f"{at}: 'order' must be an integer")
+        elif "order" in entry and entry["order"] < 1:
+            problems.append(f"{at}: 'order' must be 1 or greater")
+        repo = entry.get("repo")
+        if repo is not None:
+            if not isinstance(repo, str) or not REPO_RE.fullmatch(repo):
+                problems.append(f"{at}: 'repo' must be owner/repo (got {repo!r})")
+        problems.extend(_locale_block(entry, "description", require_en=True))
+        description = entry.get("description") if isinstance(entry.get("description"), dict) else {}
+        for loc, text in description.items():
+            if not isinstance(text, str):
+                continue
+            if "https://github.com/" in text or "](https://github.com/" in text:
+                problems.append(
+                    f"{at}: description.{loc} must not include the upstream link; set 'repo' and leave the 'based on' ending to the generator"
+                )
+        if repo and isinstance(description.get("en"), str):
+            if description["en"].rstrip().endswith(" based on"):
+                problems.append(f"{at}: description.en must not end with 'based on'; the generator adds that ending")
+        problems.extend(_locale_block(entry, "license_line", require_en=False))
+        problems.extend(_locale_block(entry, "note", require_en=False))
+        license_line = entry.get("license_line")
+        if isinstance(license_line, dict):
+            if not isinstance(license_line.get("en"), str) or not license_line.get("en", "").strip():
+                problems.append(f"{at}: license_line.en is required when license_line is set")
+            else:
+                if is_plain_license_line(license_line["en"]):
+                    problems.append(
+                        f"{at}: license_line.en is plain MIT, Apache-2.0, or MIT OR Apache-2.0; omit license_line"
+                    )
+            zh_line = license_line.get("zh")
+            if isinstance(zh_line, str) and is_plain_license_line(zh_line):
+                problems.append(
+                    f"{at}: license_line.zh is plain MIT, Apache-2.0, or MIT OR Apache-2.0; omit license_line"
+                )
+        tags = entry.get("tags")
+        if not isinstance(tags, list) or not tags or not all(isinstance(t, str) for t in tags):
+            problems.append(f"{at}: 'tags' must be a list of tag names")
+        else:
+            if tags[0] != "AI":
+                problems.append(f"{at}: 'tags' must start with AI")
+            if len(tags) != len(set(tags)):
+                problems.append(f"{at}: 'tags' has a duplicate")
+            unknown = [t for t in tags if t not in ALLOWED_TAGS]
+            if unknown:
+                problems.append(
+                    f"{at}: unknown tag(s) {unknown}; use only {', '.join(ALLOWED_TAGS)}"
+                )
+        vectoree = entry.get("vectoree")
+        problems.extend(_locale_block(entry, "vectoree", require_en=True))
+        if isinstance(vectoree, dict) and isinstance(vectoree.get("en"), str):
+            en_sentence = vectoree["en"]
+            if en_sentence in VECTOREE_ZH:
+                zh_sentence = vectoree.get("zh")
+                if zh_sentence is not None and zh_sentence != VECTOREE_ZH[en_sentence]:
+                    problems.append(
+                        f"{at}: vectoree.zh does not match the Chinese wording for that English sentence"
+                    )
+            elif not (isinstance(vectoree.get("zh"), str) and vectoree["zh"].strip()):
+                problems.append(
+                    f"{at}: vectoree.en is not one of the known sentences; provide vectoree.zh"
+                )
+        if entry.get("get_started") != GET_STARTED_URL:
+            problems.append(
+                f"{at}: 'get_started' must be {GET_STARTED_URL}"
+            )
+    return problems
+
+
+def sort_key(entry: dict) -> tuple:
+    order = entry.get("order")
+    if is_int(order):
+        return (0, order, entry["name"].casefold())
+    return (1, 0, entry["name"].casefold())
+
+
+def entries_by_category(entries: list[dict]) -> list[tuple[str, list[dict]]]:
+    grouped = []
+    for en, _zh in CATEGORIES:
+        rows = [e for e in entries if e.get("category") == en]
+        rows.sort(key=sort_key)
+        if rows:
+            grouped.append((en, rows))
+    return grouped
+
+
+def _description_line(entry: dict, lang: str) -> str:
+    description = entry["description"]
+    repo = entry.get("repo")
+    if lang == "zh" and not description.get("zh"):
+        # Maintainer fills description.zh later. Keep the English sentence,
+        # including its "based on" ending, so the claim is not dropped.
+        return _description_line(entry, "en")
+    text = description["zh"] if lang == "zh" else description["en"]
+    if not repo:
+        return text
+    if lang == "zh" and description.get("zh"):
+        return f"{text}，基于 [{repo}](https://github.com/{repo})。"
+    if lang == "en":
+        return f"{text} based on [{repo}](https://github.com/{repo})."
+    return text
+
+
+def _second_paragraphs(entry: dict, lang: str) -> list[str]:
+    lines = []
+    for key in ("license_line", "note"):
+        block = entry.get(key)
+        if not isinstance(block, dict):
+            continue
+        text = block.get(lang) or block.get("en")
+        if isinstance(text, str) and text.strip():
+            lines.append(text)
+    return lines
+
+
+def _vectoree_line(entry: dict, lang: str) -> str:
+    block = entry["vectoree"]
+    if lang == "zh":
+        if isinstance(block.get("zh"), str) and block["zh"].strip():
+            return block["zh"]
+        mapped = VECTOREE_ZH.get(block["en"])
+        if mapped:
+            return mapped
+    return block["en"]
+
+
+def render_card(entry: dict, lang: str) -> str:
+    if lang == "en":
+        category = entry["category"]
+        tags = " · ".join(entry["tags"])
+        category_line = f"- Category: {category}"
+        tags_line = f"- Tags: {tags}"
+        vectoree = _vectoree_line(entry, "en")
+        start = f"Get started: [View Templates on Vectoree]({entry['get_started']})"
+    else:
+        category = CATEGORY_ZH[entry["category"]]
+        tags = " · ".join(TAG_ZH[t] for t in entry["tags"])
+        category_line = f"- 分类：{category}"
+        tags_line = f"- 标签：{tags}"
+        vectoree = _vectoree_line(entry, "zh")
+        start = f"开始使用：[在 Vectoree 上查看模板]({entry['get_started']})"
+    parts = [f"### {entry['name']}", "", _description_line(entry, lang), ""]
+    for paragraph in _second_paragraphs(entry, lang):
+        parts.extend([paragraph, ""])
+    parts.extend([category_line, tags_line, "", vectoree, "", start, "", "---"])
+    return "\n".join(parts)
+
+
+def render_body(entries: list[dict], lang: str) -> str:
+    sections = []
+    for category, rows in entries_by_category(entries):
+        heading = category if lang == "en" else CATEGORY_ZH[category]
+        cards = "\n\n".join(render_card(row, lang) for row in rows)
+        sections.append(f"## {heading}\n\n{cards}")
+    return "\n\n".join(sections)
+
+
+def render_toc(entries: list[dict], lang: str) -> str:
+    present = {category for category, _rows in entries_by_category(entries)}
+    lines = []
+    for en, zh in CATEGORIES:
+        if en not in present:
+            continue
+        heading = en if lang == "en" else zh
+        lines.append(f"- [{heading}](#{anchor(heading)})")
+    community = "Community Templates" if lang == "en" else "社区模板"
+    lines.append(f"- [{community}](#{anchor(community)})")
+    return "\n".join(lines)
+
+
+def _front(lang: str, count: int, toc: str) -> str:
+    badge = (
+        f"[![Templates](https://img.shields.io/badge/templates-{count}-blue)]"
+        "(https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)"
+    )
+    badges = "\n".join(
+        [
+            "[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+            "[![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)",
+            "[![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)",
+            badge,
+        ]
+    )
+    if lang == "en":
+        return f"""# Awesome AI Agent Templates
+
+{badges}
+
+A curated collection of {count} AI agent templates for developers.
+
+[中文](README.zh.md)
+
+> Generated from [`data/templates/`](data/templates/). Do not hand-edit this file. Edit a data file and run `python3 scripts/generate_readmes.py`.
+
+Explore ready-to-use AI agent templates built from popular open-source projects and connected to Vectoree as the backend.
+
+Listed projects may show a badge that points back at this list:
+
+[![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
+
+## What it takes to be listed
+
+An entry is added when the project is real, maintained, working code that people already recognize and use, the one-line description matches the upstream source, and the category matches what the project actually does. Being listed is not a quality ranking and is not permanent. Repositories that are gone, archived, or long dormant are removed after review.
+
+The full rules, card format, and categories are in [contributing.md](contributing.md).
+
+## Disclaimer
+
+A listing is not a quality ranking, not a security review, and not permanent. These templates are third-party projects. Read the upstream repository before you deploy one.
+
+<a id="templates"></a>
+
+## Contents
+
+{toc}
+"""
+    return f"""# Awesome AI Agent Templates
+
+{badges}
+
+面向开发者精选的 {count} 个 AI Agent 模板。
+
+[English](README.md)
+
+> 由 [`data/templates/`](data/templates/) 生成。不要手改本文件。请修改数据文件并运行 `python3 scripts/generate_readmes.py`。
+
+收录可直接使用的 AI Agent 模板。它们来自常见的开源项目，并接入 Vectoree 作为后端。
+
+已收录的项目可以使用一枚指向本列表的徽章：
+
+[![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
+
+## 怎样才会被收录
+
+一条模板被收录，是因为它是真实、仍在维护、可以工作的代码，而且已经有人认得它、实际在用它；一句话描述与上游仓库相符；分类按它实际做的事来定。收录不是质量排名，也不是永久的。仓库消失、已归档或长期停更的条目，会在复核后移除。
+
+完整规则、卡片格式与分类见 [contributing.md](contributing.md)。
+
+## 声明
+
+收录不是质量排名，不是安全审查，也不是永久资格。这些模板是第三方项目。部署之前请先阅读上游仓库。
+
+<a id="templates"></a>
+
+## 目录
+
+{toc}
+"""
+
+
+def _back(lang: str) -> str:
+    if lang == "en":
+        return """## Community Templates
+
+A collection of popular and high-quality AI agent templates from the open-source community.
+
+More templates coming soon.
+
+## Contributing
+
+Have an AI agent template worth sharing? Open a pull request.
+
+Read [contributing.md](contributing.md) first. It is the maintenance guide for this list: what gets listed, how a card is written, which category it belongs in, and the limit of three new entries in one pull request. The same file includes the Chinese guide.
+
+## About Vectoree
+
+[Vectoree](https://vectoree.ai/) provides infrastructure for building and running AI agents, including model access, authentication, database, storage, and other backend capabilities.
+"""
+    return """## 社区模板
+
+来自开源社区的一批常用、质量较好的 AI Agent 模板。
+
+更多模板即将加入。
+
+## 贡献
+
+有值得分享的 AI Agent 模板？欢迎提交 pull request。
+
+请先阅读 [contributing.md](contributing.md)。其中有本列表的维护与投稿规则（中英对照）：怎样才会被收录、卡片怎么写、归到哪个分类，以及一个 pull request 最多新增三条。
+
+## 关于 Vectoree
+
+[Vectoree](https://vectoree.ai/) 为构建和运行 AI Agent 提供基础设施，包括模型访问、身份认证、数据库、存储以及其他后端能力。
+"""
+
+
+def render_readme(entries: list[dict], lang: str) -> str:
+    count = len(entries)
+    toc = render_toc(entries, lang)
+    front = _front(lang, count, toc).rstrip("\n")
+    body = render_body(entries, lang)
+    back = _back(lang).rstrip("\n")
+    return f"{front}\n\n{body}\n\n{back}\n"
+
+
+def check_contributing_docs() -> list[str]:
+    path = ROOT / "contributing.md"
+    if not path.is_file():
+        return ["contributing.md is missing"]
+    text = path.read_text(encoding="utf-8")
+    problems = []
+    if "没有单独的数据文件" in text or "no separate data file" in text:
+        problems.append("contributing.md still says there is no data file")
+    for required in (
+        "data/templates/",
+        "python3 scripts/generate_readmes.py",
+        "12 months",
+        "365 days",
+    ):
+        if required not in text:
+            problems.append(f"contributing.md is missing {required!r}")
+    for en, zh in CATEGORIES:
+        row = f"| {en} | {zh} |"
+        if row not in text:
+            problems.append(f"contributing.md category table is missing {row}")
+    return problems
+
+
+def dump_entry(entry: dict) -> str:
+    doc: dict = {
+        "name": entry["name"],
+        "category": entry["category"],
+    }
+    if "order" in entry:
+        doc["order"] = entry["order"]
+    if entry.get("repo"):
+        doc["repo"] = entry["repo"]
+    doc["description"] = {k: v for k, v in entry["description"].items() if k in LOCALE_KEYS}
+    if entry.get("license_line"):
+        doc["license_line"] = {k: v for k, v in entry["license_line"].items() if k in LOCALE_KEYS}
+    if entry.get("note"):
+        doc["note"] = {k: v for k, v in entry["note"].items() if k in LOCALE_KEYS}
+    doc["tags"] = list(entry["tags"])
+    doc["vectoree"] = {k: v for k, v in entry["vectoree"].items() if k in LOCALE_KEYS}
+    doc["get_started"] = entry["get_started"]
+    return yaml.safe_dump(
+        doc,
+        allow_unicode=True,
+        sort_keys=False,
+        width=10000,
+    )

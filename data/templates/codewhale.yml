@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Codewhale
+category: Coding Agents
+order: 16
+repo: codewhale-hq/Codewhale
+description:
+  en: Rust terminal coding agent that works with any model and can split work across multiple agents
+  zh: 可配合任意模型、并能把工作拆给多个 Agent 的 Rust 终端编程 Agent
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

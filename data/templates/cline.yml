@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Cline
+category: Coding Agents
+order: 5
+repo: cline/cline
+description:
+  en: Autonomous coding agent as an SDK, IDE extension, and CLI
+  zh: 以 SDK、IDE 扩展和 CLI 形式提供的自主编程 Agent
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

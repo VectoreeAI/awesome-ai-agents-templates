@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: NextChat
+category: Chat and Web UI
+order: 6
+repo: ChatGPTNextWeb/NextChat
+description:
+  en: Cross-platform AI chat assistant for web, desktop, and mobile
+  zh: 覆盖 Web、桌面与移动端的跨平台 AI 对话助手
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

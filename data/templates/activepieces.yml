@@ -1,0 +1,19 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Activepieces
+category: Workflow and Automation
+order: 1
+repo: activepieces/activepieces
+description:
+  en: Open-source AI agents and MCP-centric workflow automation
+  zh: 以 MCP 为中心的开源 AI Agent 与工作流自动化
+license_line:
+  en: Core is MIT; packages/ee is separately licensed.
+  zh: 核心为 MIT；`packages/ee` 另行授权。
+tags:
+- AI
+- Functions
+- Auth
+vectoree:
+  en: Vectoree provides the backend for model serving, authentication, and related agent capabilities.
+  zh: Vectoree 提供模型服务、身份认证及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

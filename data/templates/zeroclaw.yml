@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: ZeroClaw
+category: Personal Assistants
+order: 9
+repo: zeroclaw-labs/zeroclaw
+description:
+  en: Lightweight Rust single-binary personal AI assistant runtime supporting 30+ channels
+  zh: 轻量的 Rust 单二进制个人 AI 助手运行时，支持 30 多个渠道
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

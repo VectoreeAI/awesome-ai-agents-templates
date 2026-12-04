@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Orkas
+category: Team Workspaces
+order: 3
+repo: Orkas-AI/Orkas
+description:
+  en: Local-first desktop AI team where a Commander breaks goals into tasks and dispatches built-in specialists plus Claude Code, Codex, OpenCode, OpenClaw and Hermes
+  zh: 本地优先的桌面 AI 团队：由一名 Commander 把目标拆成任务，并调度内置专家以及 Claude Code、Codex、OpenCode、OpenClaw 和 Hermes
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

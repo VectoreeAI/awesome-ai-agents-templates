@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: OpenWorker
+category: Desktop Cowork
+order: 7
+repo: andrewyng/openworker
+description:
+  en: Desktop AI coworker app that researches, writes, and reviews code on your machine, with approvals, sandboxing, and Slack or MCP integrations
+  zh: 桌面 AI 同事应用，在你的机器上研究、撰写并评审代码，带有审批、沙箱，以及 Slack 或 MCP 集成
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

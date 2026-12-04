@@ -1,0 +1,18 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: OpenHuman
+category: Personal Assistants
+order: 11
+repo: tinyhumansai/openhuman
+description:
+  en: Rust personal agent runtime with desktop, terminal and headless server modes (early beta)
+  zh: Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（早期测试版）
+license_line:
+  en: Upstream license is GPL-3.0.
+  zh: 上游许可证为 GPL-3.0。
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

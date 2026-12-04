@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: OpenMAIC
+category: Education
+order: 2
+repo: THU-MAIC/OpenMAIC
+description:
+  en: Tsinghua's multi-agent interactive classroom, deployable in one click,
+  zh: 清华大学的多智能体互动课堂，可一键部署
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

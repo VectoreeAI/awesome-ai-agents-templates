@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: AutoClip
+category: Video and Media
+order: 5
+repo: zhouxiaoka/autoclip
+description:
+  en: Local-first open-source OpusClip alternative that turns long videos or livestreams into short clips, with captions, covers, and post copy
+  zh: 本地优先的开源 OpusClip 替代方案，把长视频或直播切成短片，并生成字幕、封面与帖子文案
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

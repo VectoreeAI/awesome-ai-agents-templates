@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: HyperFrames
+category: Video and Media
+order: 3
+repo: heygen-com/hyperframes
+description:
+  en: Open-source AI video editor from HeyGen, with a free Studio desktop app, that can also render videos from Claude Code or Codex
+  zh: 来自 HeyGen 的开源 AI 视频编辑器，带有免费的 Studio 桌面应用，也可从 Claude Code 或 Codex 渲染视频
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

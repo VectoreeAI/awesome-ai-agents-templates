@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Buzz
+category: Team Workspaces
+order: 6
+repo: block/buzz
+description:
+  en: Self-hostable workspace from Block where humans and AI agents share rooms on a Nostr relay, with signed events, patches, CI, canvases, and voice huddles
+  zh: 来自 Block、可自托管的工作区，人与 AI Agent 在 Nostr 中继上共享房间，带有签名事件、补丁、CI、画布与语音短会
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

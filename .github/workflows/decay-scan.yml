@@ -1,0 +1,36 @@
+name: Decay scan
+
+# Weekly check of each listed upstream repository.
+# Opens or updates one tracking issue. Never closes it.
+# Never edits data files or READMEs, and cannot push or merge:
+# the token below is contents:read and issues:write only, on this repository.
+
+on:
+  schedule:
+    # Mondays 06:17 UTC, off the top of the hour.
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: decay-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python3 scripts/scan_decay.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}

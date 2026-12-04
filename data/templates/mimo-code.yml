@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: MiMo Code
+category: Coding Agents
+order: 17
+repo: XiaomiMiMo/MiMo-Code
+description:
+  en: Xiaomi's official coding agent CLI
+  zh: 小米官方的编程 Agent CLI
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

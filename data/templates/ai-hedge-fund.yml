@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: ai-hedge-fund
+category: Finance and Trading
+order: 3
+repo: virattt/ai-hedge-fund
+description:
+  en: Multi-agent AI hedge fund team for investment research and trading decisions
+  zh: 用于投资研究与交易决策的多智能体 AI 对冲基金团队
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

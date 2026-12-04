@@ -9,6 +9,8 @@
 
 [English](README.md)
 
+> 由 [`data/templates/`](data/templates/) 生成。不要手改本文件。请修改数据文件并运行 `python3 scripts/generate_readmes.py`。
+
 收录可直接使用的 AI Agent 模板。它们来自常见的开源项目，并接入 Vectoree 作为后端。
 
 已收录的项目可以使用一枚指向本列表的徽章：

@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Pi
+category: Coding Agents
+order: 8
+repo: earendil-works/pi
+description:
+  en: Installable coding agent CLI/TUI
+  zh: 可安装的编程 Agent CLI/TUI
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: CowAgent
+category: Personal Assistants
+order: 6
+repo: zhayujie/CowAgent
+description:
+  en: Open-source personal AI assistant and agent harness with memory, skills, and multi-channel access
+  zh: 开源个人 AI 助手与 Agent 框架，带有记忆、技能与多渠道接入
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,20 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Odysseus
+category: Chat and Web UI
+order: 3
+repo: odysseus-dev/odysseus
+description:
+  en: Self-hosted AI workspace
+  zh: 可自托管的 AI 工作区
+license_line:
+  en: Upstream license is AGPL-3.0.
+  zh: 上游许可证为 AGPL-3.0。
+tags:
+- AI
+- Auth
+- Database
+- Storage
+vectoree:
+  en: Vectoree provides the backend for model serving, authentication, database, and storage.
+  zh: Vectoree 提供模型服务、身份认证、数据库与存储的后端。
+get_started: https://vectoree.ai/dashboard/templates

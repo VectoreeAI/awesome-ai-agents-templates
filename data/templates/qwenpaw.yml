@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: QwenPaw
+category: Personal Assistants
+order: 7
+repo: agentscope-ai/QwenPaw
+description:
+  en: Personal AI assistant that can be deployed locally or in the cloud and connects to multiple chat apps
+  zh: 可本地或云端部署、并连接多个聊天应用的个人 AI 助手
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

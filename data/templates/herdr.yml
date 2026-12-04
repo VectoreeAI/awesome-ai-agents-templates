@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: herdr
+category: Coding Agent Workspaces
+order: 4
+repo: herdrdev/herdr
+description:
+  en: 'Terminal runtime for coding agents: a Rust binary that hosts Claude Code, Codex, and OpenCode sessions with split panes, disconnect recovery, and multi-machine support'
+  zh: 编程 Agent 的终端运行时：一个 Rust 二进制，以分屏托管 Claude Code、Codex 与 OpenCode 的会话，并支持断线恢复与多机使用
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

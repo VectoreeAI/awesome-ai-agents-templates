@@ -1,0 +1,14 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: DeerFlow
+category: General Agents
+order: 1
+description:
+  en: Long-horizon super agent harness for research, coding, and creation, with Vectoree as the backend.
+  zh: 面向研究、编程与创作的长程超级 Agent 框架，并以 Vectoree 作为后端。
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving, search, authentication, database, and storage.
+  zh: Vectoree 提供模型服务、搜索、身份认证、数据库与存储的后端。
+get_started: https://vectoree.ai/dashboard/templates

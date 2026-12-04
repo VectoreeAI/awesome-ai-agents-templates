@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Kilo Code
+category: Coding Agents
+order: 11
+repo: Kilo-Org/kilocode
+description:
+  en: All-in-one open-source coding agent platform
+  zh: 一体化的开源编程 Agent 平台
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

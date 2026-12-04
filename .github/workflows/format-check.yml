@@ -1,0 +1,32 @@
+name: Format check
+
+# Shape only. A green run is a precondition, not the merge decision.
+# This workflow does not look at star counts or repository age.
+# Inclusion stays a maintainer reading the upstream repository.
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Data files and generated READMEs
+        run: python3 scripts/generate_readmes.py --check
+      - name: At most three new entries
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch --no-tags origin "$BASE_SHA"
+          python3 scripts/check_new_entries.py

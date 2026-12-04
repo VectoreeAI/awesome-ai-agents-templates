@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Magentic-UI
+category: Browser Agents
+order: 3
+repo: microsoft/magentic-ui
+description:
+  en: Microsoft's experimental human-in-the-loop agent that works across the browser and local file system (now called MagenticLite)
+  zh: 微软的实验性人在回路 Agent，可在浏览器与本地文件系统上工作（现名 MagenticLite）
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,18 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Paseo
+category: Coding Agent Workspaces
+order: 2
+repo: getpaseo/paseo
+description:
+  en: Desktop and mobile workspace for orchestrating multiple coding agents
+  zh: 用于编排多个编程 Agent 的桌面与移动端工作区
+license_line:
+  en: Upstream license is Apache-2.0; third-party components retain their own licenses.
+  zh: 上游许可证为 Apache-2.0；第三方组件保留其各自的许可证。
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: ThinkRail
+category: Coding Agents
+order: 18
+repo: JetBrains/thinkrail
+description:
+  en: JetBrains' agentic IDE that gets better every time you use it
+  zh: JetBrains 的 Agent IDE，会随着使用而变得更好
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

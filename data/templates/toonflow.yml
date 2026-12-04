@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Toonflow
+category: Video and Media
+order: 6
+repo: HBAI-Ltd/Toonflow-app
+description:
+  en: Open-source AI short-drama and motion-comic studio with an infinite canvas, storyboarding, image and video generation, and a canvas AI assistant, that you can run locally or with Docker
+  zh: 开源 AI 短剧与动态漫画工作室，带有无限画布、分镜、图像与视频生成，以及画布 AI 助手，可在本地或用 Docker 运行
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

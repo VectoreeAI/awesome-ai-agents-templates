@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Nod
+category: Personal Assistants
+order: 8
+repo: n8n-io/nod
+description:
+  en: n8n Labs' personal agent with its own computer and browser that gets tasks done on real websites (research preview)
+  zh: n8n Labs 的个人 Agent，自带电脑与浏览器，能在真实网站上完成任务（研究预览）
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

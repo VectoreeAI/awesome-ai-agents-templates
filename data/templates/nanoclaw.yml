@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: NanoClaw
+category: Personal Assistants
+order: 14
+repo: nanocoai/nanoclaw
+description:
+  en: Self-hosted always-on personal assistant that runs each agent in its own container and talks over Slack, Telegram, Discord, and WhatsApp
+  zh: 可自托管、始终在线的个人助手，每个 Agent 运行在自己的容器中，并通过 Slack、Telegram、Discord 与 WhatsApp 对话
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

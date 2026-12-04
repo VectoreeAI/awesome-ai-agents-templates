@@ -9,6 +9,8 @@ A curated collection of 115 AI agent templates for developers.
 
 [中文](README.zh.md)
 
+> Generated from [`data/templates/`](data/templates/). Do not hand-edit this file. Edit a data file and run `python3 scripts/generate_readmes.py`.
+
 Explore ready-to-use AI agent templates built from popular open-source projects and connected to Vectoree as the backend.
 
 Listed projects may show a badge that points back at this list:
