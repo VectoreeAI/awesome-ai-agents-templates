@@ -3,9 +3,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Templates](https://img.shields.io/badge/templates-113-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+[![Templates](https://img.shields.io/badge/templates-115-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
 
-A curated collection of 113 AI agent templates for developers.
+A curated collection of 115 AI agent templates for developers.
 
 Explore ready-to-use AI agent templates built from popular open-source projects and connected to Vectoree as the backend.
 
@@ -1518,6 +1518,34 @@ Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/template
 Open-source AI short-drama and motion-comic studio with an infinite canvas, storyboarding, image and video generation, and a canvas AI assistant, that you can run locally or with Docker based on [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app).
 
 - Category: Video / Agent Studio
+- Tags: AI · Functions
+
+Vectoree provides the backend for model serving and related agent capabilities.
+
+Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/templates)
+
+---
+
+### Postiz
+
+Self-hosted social media management platform for scheduling, automating, and analyzing posts, with a Smart Agent plus MCP and CLI, that you can run with Docker based on [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app).
+
+Upstream license is AGPL-3.0.
+
+- Category: Social / Agentic Scheduling
+- Tags: AI · Functions
+
+Vectoree provides the backend for model serving and related agent capabilities.
+
+Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/templates)
+
+---
+
+### Horizon
+
+Open-source AI news radar that collects sources by interest, deduplicates them, and generates daily briefings in English and Chinese, that you can run locally or with Docker based on [Thysrael/Horizon](https://github.com/Thysrael/Horizon).
+
+- Category: News / Briefing Agent
 - Tags: AI · Functions
 
 Vectoree provides the backend for model serving and related agent capabilities.
