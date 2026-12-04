@@ -1,0 +1,18 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: OpenWork
+category: Desktop Cowork
+order: 5
+repo: different-ai/openwork
+description:
+  en: Open-source Claude Cowork alternative built on OpenCode,
+  zh: 构建在 OpenCode 之上的开源 Claude Cowork 替代方案
+license_line:
+  en: 'Upstream license is mixed: MIT for the desktop app, with a source-available commercial license for the `ee/` directory.'
+  zh: 上游许可证为混合授权：桌面应用为 MIT，`ee/` 目录为源代码可得的商业许可证。
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

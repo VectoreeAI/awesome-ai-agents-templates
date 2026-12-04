@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Airi
+category: Voice
+order: 2
+repo: moeru-ai/airi
+description:
+  en: Self-hosted digital companion with real-time voice chat and cross-platform web, macOS, and Windows clients
+  zh: 可自托管的数字伴侣，支持实时语音对话，并提供跨平台的 Web、macOS 与 Windows 客户端
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

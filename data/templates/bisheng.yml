@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: BISHENG
+category: Agent Platforms
+order: 10
+repo: dataelement/bisheng
+description:
+  en: Enterprise agent platform with workflows, RAG and desktop agents
+  zh: 带有工作流、RAG 与桌面 Agent 的企业 Agent 平台
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

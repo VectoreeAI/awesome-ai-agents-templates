@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: magpie
+category: Model Gateways
+order: 1
+repo: yetone/magpie
+description:
+  en: Menu-bar local gateway that unifies model and account selection for Claude Code, Codex, Gemini CLI, OpenCode, and similar agents, and fails over when a quota runs out
+  zh: 菜单栏上的本地网关，为 Claude Code、Codex、Gemini CLI、OpenCode 及同类 Agent 统一模型和账号选择，并在额度用尽时故障转移
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

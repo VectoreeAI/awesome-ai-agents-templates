@@ -1,0 +1,18 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Jan
+category: Chat and Web UI
+order: 7
+repo: janhq/jan
+description:
+  en: Open-source ChatGPT alternative that runs 100% offline on your computer
+  zh: 可在你的电脑上完全离线运行的开源 ChatGPT 替代方案
+license_line:
+  en: Upstream license is Apache-2.0; attribution is requested in user-facing documentation.
+  zh: 上游许可证为 Apache-2.0；并要求在面向用户的文档中署名。
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

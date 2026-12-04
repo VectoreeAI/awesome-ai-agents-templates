@@ -1,0 +1,16 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Eigent
+category: Desktop Cowork
+order: 1
+repo: eigent-ai/eigent
+description:
+  en: Open-source Cowork desktop with a multi-agent workforce
+  zh: 带有多智能体团队的开源 Cowork 桌面应用
+tags:
+- AI
+- Functions
+- Storage
+vectoree:
+  en: Vectoree provides the backend for model serving, storage, and related agent capabilities.
+  zh: Vectoree 提供模型服务、存储及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

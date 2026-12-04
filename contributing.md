@@ -2,9 +2,21 @@
 
 Thanks for helping maintain this list. / 感谢帮忙维护这个列表。
 
-This file is the maintenance guide for [Awesome AI Agent Templates](README.md) ([中文](README.zh.md)). It covers what gets listed, how a card is written, and how a pull request should be shaped. The two READMEs are the list. Edit them in the pull request; there is no separate data file and no generated copy.
+This file is the maintenance guide for [Awesome AI Agent Templates](README.md) ([中文](README.zh.md)). It covers what gets listed, how a card is written, and how a pull request should be shaped.
 
-本文件是 [Awesome AI Agent Templates](README.md)（[中文](README.zh.md)）的维护说明。它规定什么项目可以收录、卡片如何书写，以及 pull request 应该长什么样。两份 README 就是列表本身。请在 pull request 里直接修改它们；没有单独的数据文件，也没有生成稿。
+本文件是 [Awesome AI Agent Templates](README.md)（[中文](README.zh.md)）的维护说明。它规定什么项目可以收录、卡片如何书写，以及 pull request 应该长什么样。
+
+Entries live in [`data/templates/`](data/templates/), one YAML file per template. [`README.md`](README.md) and [`README.zh.md`](README.zh.md) are generated from those files. Edit a data file, then run:
+
+条目在 [`data/templates/`](data/templates/)，每个模板一个 YAML 文件。[`README.md`](README.md) 和 [`README.zh.md`](README.zh.md) 由这些文件生成。修改数据文件，然后运行：
+
+```bash
+python3 scripts/generate_readmes.py
+```
+
+Do not hand-edit `README.md` or `README.zh.md`. PyYAML is required (`pip install -r requirements.txt`) the first time you run the generator on a machine that does not have it.
+
+不要手改 `README.md` 或 `README.zh.md`。第一次在没有 PyYAML 的机器上运行生成器时，需要先安装（`pip install -r requirements.txt`）。
 
 ## What this list is / 这个列表是什么
 
@@ -16,9 +28,9 @@ Being listed means the entry met the rules below. It is not a quality ranking, a
 
 收录只说明它符合下面的规则。这不是质量排名，也不是安全审查。很多优秀的软件永远不会出现在这里，而出现在这里也只说明它符合这些规则，不说明别的。我们无意充当「谁的项目更好」的裁判。这些规则只为一件事：让打开某个分类的开发者能够相信那句话，并找到一个真有人在用的项目。
 
-A listing is not permanent. Repositories that are gone, archived, or long dormant are removed after a maintainer reviews them.
+A listing is not permanent. Repositories that are gone, archived, or long dormant are removed after a maintainer reviews them. Long dormant means no push to the default branch in 12 months (365 days). See [Decay scan](#decay-scan).
 
-收录不是永久的。仓库消失、已归档或长期停更的条目，由维护者复核后移除。
+收录不是永久的。仓库消失、已归档或长期停更的条目，由维护者复核后移除。长期停更是指默认分支 12 个月（365 天）没有 push。见 [失效扫描](#decay-scan)。
 
 ## What it takes to be listed / 怎样才会被收录
 
@@ -52,17 +64,21 @@ That read looks at:
 3. The repository is real working code, not a placeholder, an empty wrapper, or a pure aggregator. / 仓库是真实可用的代码，不是占位、空壳或纯聚合。
 4. The project is not already covered. First-come breaks a tie; the better-kept project, including a better fork, is the one that stays. / 没有已被现有条目覆盖。先来后到只打破平局；留下的是维护得更好的项目，包括更好的分叉。
 5. Nothing in the source is alarming on a plain reading — obfuscated code, credential theft, or install-time behavior a reader would not expect. This is a sanity check. **Being listed is still not a security review.** / 粗读源码时没有明显的危险信号——混淆代码、窃取凭据，或读者意料之外的安装期行为。这只是常识性检查。**收录仍然不是安全审查。**
-6. The pull request does not edit unrelated entries. / pull request 没有改动与它无关的条目。
+6. The pull request does not edit unrelated entries. Another template's YAML file is unrelated. / pull request 没有改动与它无关的条目。另一个模板的 YAML 文件就是无关的。
 
 Community pull requests that add entries, fix descriptions, move a project to a better category, or remove a dead project are all welcome.
 
 欢迎社区 pull request 新增条目、修正描述、把项目调整到更合适的分类，或移除已经失效的项目。
 
+The format-check workflow (`.github/workflows/format-check.yml`) runs on pull requests. It checks that the data files parse, that categories and license lines follow the rules below, and that both READMEs match a fresh generator run. A green check is a precondition. It is not the merge decision. It does not count stars, and it does not reject a repository for being created the same day as the pull request.
+
+格式检查工作流（`.github/workflows/format-check.yml`）在 pull request 上运行。它检查数据文件能解析、分类和许可证一行符合下面的规则，以及两份 README 与重新生成的结果一致。检查通过只是前提，不是合并决定。它不数 star，也不因为仓库和 pull request 同一天创建就拒绝。
+
 ## One pull request, at most three new entries / 一个 pull request 最多新增三条
 
-A pull request that adds entries may include **at most three new entries**, and it must not edit unrelated entries.
+A pull request that adds entries may include **at most three new entries**, and it must not edit unrelated entries. The format check counts names that are not already `###` headings in the base `README.md`.
 
-新增条目的 pull request **最多包含三条新条目**，并且不得修改与它无关的条目。
+新增条目的 pull request **最多包含三条新条目**，并且不得修改与它无关的条目。格式检查会数那些在 base `README.md` 里还不是 `###` 标题的名字。
 
 Reading a submission means opening that repository and checking the sentence against it. That work is per entry. A pull request that adds a large batch is many submissions in one coat, and the honest result is that none of them get read properly. Three is enough for a small set of related projects you maintain. If you have more, split the pull request, and send the ones you would keep if you could only keep a few.
 
@@ -72,9 +88,9 @@ A pull request that only fixes descriptions, recategorizes, or removes dead proj
 
 只修正描述、调整分类或移除失效项目的 pull request 不算「新增条目」。它仍然只应改动确实需要这次修改的条目。
 
-If you are updating your own entry, change only that entry.
+If you are updating your own entry, change only that entry's file.
 
-如果是在更新你自己的条目，请只改那一条。
+如果是在更新你自己的条目，请只改那一条的文件。
 
 ## Chinese / 中文
 
@@ -82,13 +98,13 @@ If you are updating your own entry, change only that entry.
 
 `README.zh.md` 与 `README.md` 对照：同样的条目、同样的分类、同样的顺序，正文为中文，链接相同。
 
-**If you cannot write the Chinese translation, leave it for the maintainers.** Say so in the pull request. A missing translation is our work, not a reason to bounce the entry. Maintainers add the Chinese card so the two files do not stay out of sync on `main`.
+**If you cannot write the Chinese translation, leave it for the maintainers.** Omit `description.zh` (and `license_line.zh` or `note.zh` if you have those) and say so in the pull request. A missing translation is our work, not a reason to bounce the entry. Until a maintainer adds it, the generator uses the English sentence in the Chinese card so the two READMEs do not drop the entry. Tags and the known Vectoree sentences have a fixed Chinese wording; you do not translate those yourself.
 
-**如果写不了中文翻译，就留给维护者。** 在 pull request 里说明即可。缺翻译是我们的工作，不是退回这条的理由。维护者会补上中文卡片，使两个文件在 `main` 上不会一直对不齐。
+**如果写不了中文翻译，就留给维护者。** 省略 `description.zh`（如果有 `license_line.zh` 或 `note.zh` 也一并省略），并在 pull request 里说明。缺翻译是我们的工作，不是退回这条的理由。维护者补上之前，生成器会在中文卡片里用英文句子，这样两个 README 都不会丢掉这条。标签和已知的 Vectoree 句子有固定中文，不用自己翻译。
 
-When you can write both, update both files in the same pull request.
+When you can write both, put `description.en` and `description.zh` in the same data file and run the generator once.
 
-如果你能写两边，请在同一个 pull request 里同时更新两个文件。
+如果你能写两边，请把 `description.en` 和 `description.zh` 写在同一个数据文件里，然后运行一次生成器。
 
 ## Card format / 卡片格式
 
@@ -96,9 +112,37 @@ Category sections are `## Category Name`. Each template is a `### Name` card und
 
 分类是 `## 分类名`。每个模板是其下的一张 `### 名称` 卡片，且只出现在一个分类里。不要把卡片压成经典 awesome list 的一行链接。不要在分类内部再发明一层分组标题。
 
-New cards use this shape. Keep the blank lines.
+Add a file at `data/templates/<slug>.yml`. The slug is the project name in lowercase, with every run of characters other than letters and digits turned into one hyphen: `Open WebUI` is `open-webui.yml`. To place the card at the end of its category, omit `order`. Entries that set `order` sort first, by that number; entries without it sort after them, by name.
 
-新卡片使用下面的形状。保留空行。
+在 `data/templates/<slug>.yml` 新增文件。slug 是项目名的小写，连续的非字母数字字符变成一个连字符：`Open WebUI` 就是 `open-webui.yml`。想把卡片放在该分类末尾，就不要写 `order`。写了 `order` 的条目按数字排在前面；没写的排在它们后面，再按名字。
+
+```yaml
+name: Project Name
+category: Coding Agents
+repo: owner/repo
+description:
+  en: One sentence on what the project does
+  zh: 一句话说明这个项目做什么
+tags:
+  - AI
+  - Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates
+```
+
+`repo` is `owner/repo`. Do not put the `based on` / `基于` ending inside `description`; the generator adds `based on [owner/repo](https://github.com/owner/repo).` and the Chinese `，基于 [owner/repo](https://github.com/owner/repo)。`. Quote a value that contains `: `.
+
+`repo` 写成 `owner/repo`。不要把 `based on` / `基于` 写进 `description`；生成器会补上 `based on [owner/repo](https://github.com/owner/repo).` 和中文的 `，基于 [owner/repo](https://github.com/owner/repo)。`。值里如果有 `: `，请加引号。
+
+A value that contains a colon plus a space must be quoted, or the file will not parse.
+
+含有冒号加空格的值必须加引号，否则文件无法解析。
+
+The generator writes cards in this shape. Keep reading it so you know what a reader sees. Do not paste this markdown into the README yourself.
+
+生成器写出的卡片是下面的形状。读一下，就知道读者会看到什么。不要自己把这段 Markdown 贴进 README。
 
 ```markdown
 ### Project Name
@@ -136,23 +180,23 @@ Vectoree 提供模型服务及相关 Agent 能力的后端。
 
 Notes on the fields / 关于各字段：
 
-- **Description.** One sentence. What the project does. No superlatives, no marketing. The upstream link is the project's own GitHub address, written as `[owner/repo](https://github.com/owner/repo)`. The official Vectoree starter is the exception already on the list: it links the Vectoree docs instead of an upstream repository. Match the sentence to the source, including numbers. / **描述。** 一句话。说明项目做什么。不用最高级，不用营销用语。上游链接是项目自己的 GitHub 地址，写成 `[owner/repo](https://github.com/owner/repo)`。列表里已有的 Vectoree 官方入门模板是例外：它链的是 Vectoree 文档，而不是上游仓库。句子要与源码一致，包括数字。
-- **A second paragraph** is only for a fact the reader needs before the category line: the license line below, or a short maintenance caveat such as a developer-preview warning that the upstream README itself states. It is not a place for a pitch. / **第二段**只用于分类行之前读者需要知道的事实：下面的许可证一行，或上游 README 自己写明的简短维护说明（例如开发者预览、会有破坏兼容性的变更）。这里不是写宣传语的地方。
-- **Category.** Exactly one name from the list below, identical to the `##` heading. / **分类。** 必须是下面列表中的一个名字，与 `##` 标题完全一致。
-- **Tags.** `AI`, plus `Auth`, `Database`, `Storage`, or `Functions` only when that capability is part of how the template is wired. Do not invent new tag names in a submission; ask a maintainer if none of these fit. / **标签。** 写上 `AI`，仅当模板确实接了身份认证、数据库、存储或函数时，再加 `Auth`、`Database`、`Storage` 或 `Functions`。投稿时不要自造标签名；如果这些都不合适，请询问维护者。
-- **Vectoree sentence.** State the backend capabilities this template actually uses. The usual sentence is `Vectoree provides the backend for model serving and related agent capabilities.` Name authentication, database, storage, or search only when the card's template uses them. / **Vectoree 那一句。** 写这个模板实际用到的后端能力。常用的一句是 `Vectoree provides the backend for model serving and related agent capabilities.` 只有模板确实用到身份认证、数据库、存储或搜索时，才点出它们。
-- **Get started.** Keep the existing call to action and this URL: `https://vectoree.ai/dashboard/templates`. / **开始使用。** 保留现有的行动号召和这个地址：`https://vectoree.ai/dashboard/templates`。
-- End the card with `---`. / 卡片以 `---` 结束。
+- **Description.** One sentence. What the project does. No superlatives, no marketing. The upstream link is the project's own GitHub address, taken from `repo` and written as `[owner/repo](https://github.com/owner/repo)`. A card that does not link an upstream repository (the official Vectoree starter, and a few cards whose sentence does not point at a GitHub repo) omits `repo` and keeps the full sentence in `description`. New submissions have a `repo`. Match the sentence to the source, including numbers. / **描述。** 一句话。说明项目做什么。不用最高级，不用营销用语。上游链接是项目自己的 GitHub 地址，来自 `repo`，写成 `[owner/repo](https://github.com/owner/repo)`。不链上游仓库的卡片（Vectoree 官方入门模板，以及少数句子里没有 GitHub 仓库的卡片）省略 `repo`，把整句放在 `description` 里。新投稿要有 `repo`。句子要与源码一致，包括数字。
+- **A second paragraph** is only for a fact the reader needs before the category line: the license line below (`license_line`), or a short maintenance caveat such as a developer-preview warning that the upstream README itself states (`note`). It is not a place for a pitch. / **第二段**只用于分类行之前读者需要知道的事实：下面的许可证一行（`license_line`），或上游 README 自己写明的简短维护说明（`note`，例如开发者预览、会有破坏兼容性的变更）。这里不是写宣传语的地方。
+- **Category.** Exactly one name from the list below, identical to the `##` heading. The Chinese heading is filled from that table. / **分类。** 必须是下面列表中的一个名字，与 `##` 标题完全一致。中文标题由那张表填上。
+- **Tags.** `AI`, plus `Auth`, `Database`, `Storage`, or `Functions` only when that capability is part of how the template is wired. Do not invent new tag names in a submission; ask a maintainer if none of these fit. Chinese tag names are fixed: 认证, 数据库, 存储, 函数. / **标签。** 写上 `AI`，仅当模板确实接了身份认证、数据库、存储或函数时，再加 `Auth`、`Database`、`Storage` 或 `Functions`。投稿时不要自造标签名；如果这些都不合适，请询问维护者。中文标签是固定的：认证、数据库、存储、函数。
+- **Vectoree sentence.** State the backend capabilities this template actually uses. The usual sentence is `Vectoree provides the backend for model serving and related agent capabilities.` Name authentication, database, storage, or search only when the card's template uses them. If `vectoree.zh` is omitted and the English sentence is one of the known sentences, the generator fills the Chinese line. / **Vectoree 那一句。** 写这个模板实际用到的后端能力。常用的一句是 `Vectoree provides the backend for model serving and related agent capabilities.` 只有模板确实用到身份认证、数据库、存储或搜索时，才点出它们。如果省略了 `vectoree.zh`，而英文句子是已知的一句，生成器会补上中文。
+- **Get started.** Keep this URL: `https://vectoree.ai/dashboard/templates`. / **开始使用。** 保留这个地址：`https://vectoree.ai/dashboard/templates`。
+- End the card with `---`. The generator does this. / 卡片以 `---` 结束。生成器会写上。
 
-Put the new card at the end of its category, in both files when you are writing both. Add the category to the Contents list only if you are adding a category, which maintainers do, not submissions.
+Add the category to the Contents list only if you are adding a category, which maintainers do, not submissions. A category with no entries is left out of the generated Contents.
 
-新卡片放在该分类的末尾；如果你两边都写，两个文件都放。只有在新增分类时才改目录，而新增分类是维护者的事，不是投稿的事。
+只有在新增分类时才改目录，而新增分类是维护者的事，不是投稿的事。没有条目的分类不会出现在生成的目录里。
 
 ## Categories / 分类
 
-Use these names. English heading in `README.md`, Chinese heading in `README.zh.md`.
+Use these names. English heading in `README.md`, Chinese heading in `README.zh.md`. The `category` field is the English heading.
 
-使用这些名字。`README.md` 用英文标题，`README.zh.md` 用中文标题。
+使用这些名字。`README.md` 用英文标题，`README.zh.md` 用中文标题。`category` 字段填英文标题。
 
 | English heading | 中文标题 |
 | --- | --- |
@@ -185,29 +229,65 @@ Use these names. English heading in `README.md`, Chinese heading in `README.zh.m
 
 ## License line / 许可证一行
 
-Most cards do not have a license line.
+Most cards do not have a license line. Omit `license_line`.
 
-大多数卡片没有许可证一行。
+大多数卡片没有许可证一行。不要写 `license_line`。
 
-Write `Upstream license is …` only when the upstream license is **not** plain MIT or Apache-2.0.
+Write `license_line` only when the upstream license is **not** plain MIT or Apache-2.0. The English value is the sentence the card shows, such as `Upstream license is AGPL-3.0.`
 
-仅当上游许可证**不是**普通的 MIT 或 Apache-2.0 时，才写 `Upstream license is …`。
+仅当上游许可证**不是**普通的 MIT 或 Apache-2.0 时，才写 `license_line`。英文值就是卡片上的那一句，例如 `Upstream license is AGPL-3.0.`
 
 - Dual **MIT OR Apache-2.0** gets no license line. / **MIT OR Apache-2.0** 双许可不写许可证一行。
 - Plain MIT gets no license line. Plain Apache-2.0 gets no license line. / 普通 MIT 不写。普通 Apache-2.0 不写。
 - A different license (GPL, AGPL, a fair-code or sustainable-use license, a custom license, Apache-2.0 with extra restrictions) gets one line naming it. / 其他许可证（GPL、AGPL、fair-code 或 sustainable-use、自定义协议、带有额外限制的 Apache-2.0）用一行点名。
-- Mixed licenses get one `Upstream license is …` line that says which part is which, for example a MIT core and a separately licensed `ee/` directory. / 混合许可证用一行 `Upstream license is …` 说明哪一部分是哪一种，例如核心为 MIT、`ee/` 目录另行授权。
+- Mixed licenses get one line that says which part is which, for example a MIT core and a separately licensed `ee/` directory. / 混合许可证用一行说明哪一部分是哪一种，例如核心为 MIT、`ee/` 目录另行授权。
 - Vendored third-party license files do not change a plain MIT or Apache-2.0 project license. Do not add a license line because a dependency shipped its own `LICENSE`. / 随仓库带上的第三方许可证文件，不改变一个普通 MIT 或 Apache-2.0 项目的许可证。不要因为某个依赖自带了 `LICENSE` 就加一行。
+
+The format check rejects a `license_line` whose text is only plain MIT, plain Apache-2.0, or MIT OR Apache-2.0. Whether a vendored notice deserves a line is still a maintainer's read of the upstream license, not something the check decides by counting LICENSE files.
+
+格式检查会拒绝正文只是普通 MIT、普通 Apache-2.0 或 MIT OR Apache-2.0 的 `license_line`。随仓库带上的第三方声明值不值得单独一行，仍由维护者阅读上游许可证来判断，不是靠数 LICENSE 文件。
+
+<a id="decay-scan"></a>
+
+## Decay scan / 失效扫描
+
+A weekly workflow, [`.github/workflows/decay-scan.yml`](.github/workflows/decay-scan.yml), checks each listed upstream repository. The schedule is Mondays at 06:17 UTC. It can also be run by hand (`workflow_dispatch`).
+
+每周工作流 [`.github/workflows/decay-scan.yml`](.github/workflows/decay-scan.yml) 检查每个列出来的上游仓库。时间是每周一 06:17 UTC。也可以手动运行（`workflow_dispatch`）。
+
+It flags three cases:
+
+它标出三种情况：
+
+- **Gone.** The repository returns 404 or has been removed. / **消失。** 仓库返回 404 或已被删除。
+- **Archived.** The repository is archived. / **已归档。** 仓库已归档。
+- **Dormant.** No push to the default branch in 12 months (365 days). The scan uses GitHub's push timestamp of the commit at the tip of the default branch. When that timestamp is missing, it uses the committer date of that commit and says so in the issue. / **长期停更。** 默认分支 12 个月（365 天）没有 push。扫描使用默认分支顶端那次提交的 push 时间。如果没有这个时间，就用该提交的 committer 日期，并在 issue 里写明。
+
+Entries with no `repo` are not scanned.
+
+没有 `repo` 的条目不扫描。
+
+The scan opens one issue titled `Decay scan: entries that need review`, or updates that issue if it is already open. It does not close the issue. Closing it is a maintainer action after review. If the scan cannot check more than a small share of the repositories, it leaves the open issue as it is, so a partial run does not wipe unreviewed findings.
+
+扫描会开一个标题为 `Decay scan: entries that need review` 的 issue；如果它还开着，就更新它。扫描不会关闭这个 issue。关闭是维护者复核之后的动作。如果扫描有一小部分以上的仓库没能检查，它就不改已经开着的 issue，避免一次不完整的运行抹掉还没复核的结果。
+
+The scan never deletes or edits list entries, data files, or READMEs. It uses the default `GITHUB_TOKEN` with permission to read this repository and write issues on this repository only. It cannot push, and it cannot merge.
+
+扫描从不删除或修改列表条目、数据文件或 README。它使用默认的 `GITHUB_TOKEN`，权限是读取本仓库、并且只在本仓库写 issue。它不能 push，也不能合并。
+
+A maintainer who agrees with a finding removes the entry in a pull request: delete the YAML file, run the generator, and do not touch unrelated files.
+
+维护者如果同意某条发现，就用 pull request 移除：删掉那个 YAML 文件，运行生成器，不要动无关的文件。
 
 ## Removing and updating / 移除与更新
 
-Pull requests that fix a description, move an entry to the category that fits, or remove a dead project are welcome. Link the evidence: the repository is gone, archived, or has been left untouched long enough that it should not stay on a list of projects people use.
+Pull requests that fix a description, move an entry to the category that fits, or remove a dead project are welcome. Link the evidence: the repository is gone, archived, or has had no push to the default branch in 12 months (365 days).
 
-欢迎修正描述、把条目挪到合适的分类，或移除失效项目的 pull request。请附上依据：仓库已经消失、已经归档，或已经久未更新，不该继续留在「人们在用的项目」这份列表上。
+欢迎修正描述、把条目挪到合适的分类，或移除失效项目的 pull request。请附上依据：仓库已经消失、已经归档，或默认分支已经 12 个月（365 天）没有 push。
 
-Removal happens after review. Do not delete an entry only because a newer project exists. That case is the duplicate rule above.
+Removal happens after review. Do not delete an entry only because a newer project exists. That case is the duplicate rule above. The decay scan does not remove anything by itself.
 
-移除发生在复核之后。不要仅仅因为出现了一个更新的项目就删掉条目。那种情况适用上面的重复项目规则。
+移除发生在复核之后。不要仅仅因为出现了一个更新的项目就删掉条目。那种情况适用上面的重复项目规则。失效扫描自己不会移除任何条目。
 
 ## Badge / 徽章
 
@@ -227,6 +307,10 @@ Use the issue templates:
 
 - Propose a new template. / 提议一个新模板。
 - Report a list problem, including a dead, archived, or wrong entry. / 报告列表问题，包括失效、已归档或写错的条目。
+
+The weekly decay scan may already have an open issue for repositories that are gone, archived, or dormant. That issue is a queue for review. It does not remove the entry. A pull request still does the removal.
+
+每周的失效扫描可能已经为消失、已归档或长期停更的仓库开了一个 issue。那个 issue 是待复核的队列。它不会移除条目。移除仍然要靠 pull request。
 
 For a change you already know how to make, a pull request is the better path. Read this file first.
 

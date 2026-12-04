@@ -1,0 +1,18 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Postiz
+category: Social and Scheduling
+order: 1
+repo: gitroomhq/postiz-app
+description:
+  en: Self-hosted social media management platform for scheduling, automating, and analyzing posts, with a Smart Agent plus MCP and CLI, that you can run with Docker
+  zh: 可自托管的社交媒体管理平台，用于排期、自动化与分析帖子，带有 Smart Agent 以及 MCP 和 CLI，可用 Docker 运行
+license_line:
+  en: Upstream license is AGPL-3.0.
+  zh: 上游许可证为 AGPL-3.0。
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: T3 Code
+category: Coding Agent Workspaces
+order: 5
+repo: pingdotgg/t3code
+description:
+  en: Open-source coding-agent control plane that runs Claude Code, Codex, OpenCode, and Pi locally while sharing threads and remote command approvals across desktop, mobile, and web
+  zh: 开源编程 Agent 控制面，在本地运行 Claude Code、Codex、OpenCode 与 Pi，并在桌面、移动端与 Web 之间共享会话线程和远程命令审批
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

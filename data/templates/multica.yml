@@ -1,0 +1,19 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Multica
+category: Team Workspaces
+order: 5
+repo: multica-ai/multica
+description:
+  en: Open-source, self-hostable team workspace where humans and AI agents work together
+  zh: 可自托管的开源团队工作区，让人与 AI Agent 一起工作
+license_line:
+  en: Upstream license is Apache-2.0 with additional commercial and branding restrictions; `ee/` is separately licensed.
+  zh: 上游许可证为带有额外商业与品牌限制的 Apache-2.0；`ee/` 另行授权。
+tags:
+- AI
+- Auth
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving, authentication, and related agent capabilities.
+  zh: Vectoree 提供模型服务、身份认证及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

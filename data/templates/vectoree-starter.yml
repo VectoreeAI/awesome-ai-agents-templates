@@ -1,0 +1,16 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Vectoree Starter
+category: Getting Started
+order: 1
+description:
+  en: Official starter template for building AI agents on Vectoree ([docs](https://docs.vectoree.ai/templates)).
+  zh: 在 Vectoree 上构建 AI Agent 的官方入门模板（[文档](https://docs.vectoree.ai/templates)）。
+tags:
+- AI
+- Auth
+- Database
+- Storage
+vectoree:
+  en: Vectoree provides the backend for model serving, search, authentication, database, and storage.
+  zh: Vectoree 提供模型服务、搜索、身份认证、数据库与存储的后端。
+get_started: https://vectoree.ai/dashboard/templates

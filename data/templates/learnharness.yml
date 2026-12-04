@@ -1,0 +1,18 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: LearnHarness
+category: Education
+order: 3
+repo: amosblomqvist/learnharness
+description:
+  en: Desktop learning agent that measures what you already understand, then plans, teaches, and practices toward a goal, carrying knowledge across sessions with a knowledge graph
+  zh: 桌面学习 Agent：先测量你已经理解的内容，再规划、讲授并练习以达到目标，用知识图谱把知识带到后续会话
+license_line:
+  en: Upstream license is AGPL-3.0.
+  zh: 上游许可证为 AGPL-3.0。
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

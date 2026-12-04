@@ -1,0 +1,16 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Paperclip
+category: Team Workspaces
+order: 1
+repo: paperclipai/paperclip
+description:
+  en: Open-source app for managing agents at work
+  zh: 用于管理工作中的 Agent 的开源应用
+tags:
+- AI
+- Auth
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving, authentication, and related agent capabilities.
+  zh: Vectoree 提供模型服务、身份认证及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

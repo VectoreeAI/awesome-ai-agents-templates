@@ -1,0 +1,18 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: DeepSeek Harness
+category: Agent Platforms
+order: 9
+repo: deepseek-ai/deepseek-harness
+description:
+  en: Plugin-based general-purpose agent harness with a one-command Web UI
+  zh: 基于插件的通用 Agent 框架，并提供一条命令即可启动的 Web 界面
+note:
+  en: This project is a developer preview; the upstream README states there will be compatibility-breaking changes.
+  zh: 该项目为开发者预览版；上游 README 写明将会有破坏兼容性的变更。
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

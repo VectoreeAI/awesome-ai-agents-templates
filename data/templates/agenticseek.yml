@@ -1,0 +1,18 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: AgenticSeek
+category: General Agents
+order: 3
+repo: Fosowl/agenticSeek
+description:
+  en: Fully local Manus alternative that thinks, browses the web and writes code without cloud APIs
+  zh: 完全本地的 Manus 替代方案，无需云端 API 即可思考、浏览网页并编写代码
+license_line:
+  en: Upstream license is GPL-3.0.
+  zh: 上游许可证为 GPL-3.0。
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

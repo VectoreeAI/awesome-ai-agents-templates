@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: next-ai-draw-io
+category: Design and Office
+order: 3
+repo: DayuanJiang/next-ai-draw-io
+description:
+  en: AI diagramming app and MCP server that creates and edits draw.io flowcharts and architecture diagrams through chat on web and desktop
+  zh: AI 绘图应用与 MCP 服务器，可通过对话在 Web 和桌面上创建、编辑 draw.io 流程图与架构图
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

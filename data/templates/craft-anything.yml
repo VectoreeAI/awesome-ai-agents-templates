@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Craft Anything
+category: Coding Agents
+order: 21
+repo: storytold/craft-anything
+description:
+  en: Open-source clean-room studio that studies a website, app, or game and has a coding agent rebuild it, then checks the result against the original
+  zh: 开源净室工作室：研究一个网站、应用或游戏，让编程 Agent 重建它，再把结果与原件对照检查
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

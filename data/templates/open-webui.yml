@@ -1,0 +1,19 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Open WebUI
+category: Chat and Web UI
+order: 2
+repo: open-webui/open-webui
+description:
+  en: Self-hosted user-friendly AI chat interface (Ollama / OpenAI-compatible)
+  zh: 可自托管、易用的 AI 对话界面（兼容 Ollama / OpenAI）
+license_line:
+  en: Upstream license is custom with branding restrictions.
+  zh: 上游许可证为带有品牌限制的自定义协议。
+tags:
+- AI
+- Auth
+- Storage
+vectoree:
+  en: Vectoree provides the backend for model serving, authentication, database, and storage.
+  zh: Vectoree 提供模型服务、身份认证、数据库与存储的后端。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: ZCode
+category: Coding Agents
+order: 14
+repo: zai-org/ZCode
+description:
+  en: Z.ai's official coding agent for terminal, desktop and browser
+  zh: Z.ai 官方编程 Agent，可用于终端、桌面与浏览器
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

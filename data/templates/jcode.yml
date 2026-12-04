@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: jcode
+category: Coding Agents
+order: 19
+repo: 1jehuang/jcode
+description:
+  en: High-performance Rust coding agent harness built for heavy multi-agent development workflows
+  zh: 面向重度多智能体开发流程的高性能 Rust 编程 Agent 框架
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

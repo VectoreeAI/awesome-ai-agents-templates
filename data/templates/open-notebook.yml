@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Open Notebook
+category: RAG and Knowledge
+order: 7
+repo: lfnovo/open-notebook
+description:
+  en: Open-source, self-hostable NotebookLM alternative
+  zh: 可自托管的开源 NotebookLM 替代方案
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

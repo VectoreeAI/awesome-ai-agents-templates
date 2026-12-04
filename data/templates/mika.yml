@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Mika
+category: Personal Assistants
+order: 13
+repo: wangzan101/Mika
+description:
+  en: On-device AI agent for Android that operates apps and the web to get things done
+  zh: 在 Android 设备上运行的 AI Agent，通过操作应用与网页来完成事情
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

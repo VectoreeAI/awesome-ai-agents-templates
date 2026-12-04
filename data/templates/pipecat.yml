@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Pipecat
+category: Voice
+order: 1
+repo: pipecat-ai/pipecat
+description:
+  en: Open-source framework for realtime voice and multimodal agents
+  zh: 用于实时语音与多模态 Agent 的开源框架
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Open Interpreter
+category: Coding Agents
+order: 2
+repo: openinterpreter/openinterpreter
+description:
+  en: Local coding agent for open models
+  zh: 面向开放模型的本地编程 Agent
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

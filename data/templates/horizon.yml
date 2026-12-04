@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Horizon
+category: Research and Briefing
+order: 3
+repo: Thysrael/Horizon
+description:
+  en: Open-source AI news radar that collects sources by interest, deduplicates them, and generates daily briefings in English and Chinese, that you can run locally or with Docker
+  zh: 开源 AI 新闻雷达，按兴趣收集来源、去重，并生成中英双语每日简报，可在本地或用 Docker 运行
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

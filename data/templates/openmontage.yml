@@ -1,0 +1,18 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: OpenMontage
+category: Video and Media
+order: 2
+repo: OpenMontageInc/OpenMontage
+description:
+  en: Agent video production system that turns a coding assistant into a video studio via skills and knowledge files
+  zh: Agent 视频制作系统，通过技能与知识文件把编程助手变成视频工作室
+license_line:
+  en: Upstream license is AGPL-3.0.
+  zh: 上游许可证为 AGPL-3.0。
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

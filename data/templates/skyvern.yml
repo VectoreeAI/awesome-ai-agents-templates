@@ -1,0 +1,18 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Skyvern
+category: Browser Agents
+order: 2
+repo: Skyvern-AI/skyvern
+description:
+  en: Browser workflow and RPA product driven by vision models
+  zh: 由视觉模型驱动的浏览器工作流与 RPA 产品
+license_line:
+  en: Upstream license is AGPL-3.0.
+  zh: 上游许可证为 AGPL-3.0。
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: goose
+category: Coding Agents
+order: 4
+repo: aaif-goose/goose
+description:
+  en: Extensible open-source AI agent that can install, execute, edit, and test with any LLM
+  zh: 可扩展的开源 AI Agent，能配合任意 LLM 安装、执行、编辑和测试
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates
