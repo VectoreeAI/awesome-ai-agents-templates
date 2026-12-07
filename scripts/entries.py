@@ -24,8 +24,8 @@ TEMPLATES_DIR = ROOT / "data" / "templates"
 GET_STARTED_URL = "https://vectoree.ai/dashboard/templates"
 
 # English heading, Chinese heading. Order is the README section order.
+# Getting Started stays on the list, after the other categories.
 CATEGORIES: list[tuple[str, str]] = [
-    ("Getting Started", "入门"),
     ("Coding Agents", "编程 Agent"),
     ("Coding Agent Workspaces", "编程 Agent 工作台"),
     ("Desktop Cowork", "桌面协作"),
@@ -47,20 +47,14 @@ CATEGORIES: list[tuple[str, str]] = [
     ("Career", "职业"),
     ("Social and Scheduling", "社交与排期"),
     ("General Agents", "通用 Agent"),
+    ("Getting Started", "入门"),
 ]
 
 CATEGORY_ZH = dict(CATEGORIES)
 ALLOWED_TAGS = ("AI", "Auth", "Database", "Storage", "Functions")
-TAG_ZH = {
-    "AI": "AI",
-    "Auth": "认证",
-    "Database": "数据库",
-    "Storage": "存储",
-    "Functions": "函数",
-}
 
-# The Vectoree sentence is per entry. These eight are the ones already on the
-# list; an English sentence in the map must use this Chinese wording.
+# Known vectoree.en sentences. When vectoree.zh is set, it must use this wording.
+# The sentence stays in the data file and is not printed on the card.
 VECTOREE_ZH = {
     "Vectoree provides the backend for model serving and related agent capabilities.": "Vectoree 提供模型服务及相关 Agent 能力的后端。",
     "Vectoree provides the backend for model serving, authentication, and related agent capabilities.": "Vectoree 提供模型服务、身份认证及相关 Agent 能力的后端。",
@@ -397,36 +391,11 @@ def _second_paragraphs(entry: dict, lang: str) -> list[str]:
     return lines
 
 
-def _vectoree_line(entry: dict, lang: str) -> str:
-    block = entry["vectoree"]
-    if lang == "zh":
-        if isinstance(block.get("zh"), str) and block["zh"].strip():
-            return block["zh"]
-        mapped = VECTOREE_ZH.get(block["en"])
-        if mapped:
-            return mapped
-    return block["en"]
-
-
 def render_card(entry: dict, lang: str) -> str:
-    if lang == "en":
-        category = entry["category"]
-        tags = " · ".join(entry["tags"])
-        category_line = f"- Category: {category}"
-        tags_line = f"- Tags: {tags}"
-        vectoree = _vectoree_line(entry, "en")
-        start = f"Get started: [View Templates on Vectoree]({entry['get_started']})"
-    else:
-        category = CATEGORY_ZH[entry["category"]]
-        tags = " · ".join(TAG_ZH[t] for t in entry["tags"])
-        category_line = f"- 分类：{category}"
-        tags_line = f"- 标签：{tags}"
-        vectoree = _vectoree_line(entry, "zh")
-        start = f"开始使用：[在 Vectoree 上查看模板]({entry['get_started']})"
     parts = [f"### {entry['name']}", "", _description_line(entry, lang), ""]
     for paragraph in _second_paragraphs(entry, lang):
         parts.extend([paragraph, ""])
-    parts.extend([category_line, tags_line, "", vectoree, "", start, "", "---"])
+    parts.append("---")
     return "\n".join(parts)
 
 
@@ -447,8 +416,6 @@ def render_toc(entries: list[dict], lang: str) -> str:
             continue
         heading = en if lang == "en" else zh
         lines.append(f"- [{heading}](#{anchor(heading)})")
-    community = "Community Templates" if lang == "en" else "社区模板"
-    lines.append(f"- [{community}](#{anchor(community)})")
     return "\n".join(lines)
 
 
@@ -524,13 +491,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 def _back(lang: str) -> str:
     if lang == "en":
-        return """## Community Templates
-
-A collection of popular and high-quality AI agent templates from the open-source community.
-
-More templates coming soon.
-
-## Contributing
+        return """## Contributing
 
 Have an AI agent template worth sharing? Open a pull request.
 
@@ -539,6 +500,8 @@ Read [contributing.md](contributing.md) first. It is the maintenance guide for t
 ## About Vectoree
 
 [Vectoree](https://vectoree.ai/) provides infrastructure for building and running AI agents, including model access, authentication, database, storage, and other backend capabilities.
+
+Official starter docs are at [docs.vectoree.ai/templates](https://docs.vectoree.ai/templates). Templates in the dashboard are at [vectoree.ai/dashboard/templates](https://vectoree.ai/dashboard/templates).
 
 ## Disclaimer
 
@@ -550,13 +513,7 @@ Listed projects may show a badge that points back at this list:
 
 > Generated from [`data/templates/`](data/templates/). Do not hand-edit this file. Edit a data file and run `python3 scripts/generate_readmes.py`.
 """
-    return """## 社区模板
-
-来自开源社区的一批常用、质量较好的 AI Agent 模板。
-
-更多模板即将加入。
-
-## 贡献
+    return """## 贡献
 
 有值得分享的 AI Agent 模板？欢迎提交 pull request。
 
@@ -565,6 +522,8 @@ Listed projects may show a badge that points back at this list:
 ## 关于 Vectoree
 
 [Vectoree](https://vectoree.ai/) 为构建和运行 AI Agent 提供基础设施，包括模型访问、身份认证、数据库、存储以及其他后端能力。
+
+官方入门文档在 [docs.vectoree.ai/templates](https://docs.vectoree.ai/templates)。控制台里的模板在 [vectoree.ai/dashboard/templates](https://vectoree.ai/dashboard/templates)。
 
 ## 声明
 
