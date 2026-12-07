@@ -18,6 +18,10 @@ Do not hand-edit `README.md` or `README.zh.md`. PyYAML is required (`pip install
 
 不要手改 `README.md` 或 `README.zh.md`。第一次在没有 PyYAML 的机器上运行生成器时，需要先安装（`pip install -r requirements.txt`）。
 
+README heroes live in [`assets/`](assets/) (`banner-en.png`, `banner-zh.png`) and must be wired through the generator. `social-preview.png` stays in that folder for a maintainer to upload as the GitHub social preview.
+
+README 头图在 [`assets/`](assets/)（`banner-en.png`、`banner-zh.png`），必须经生成器写入。`social-preview.png` 留在同一目录，供维护者上传为 GitHub 社交预览图。
+
 ## What this list is / 这个列表是什么
 
 A curated collection of AI agent templates for developers. Each entry is a card: the project name, one sentence on what it does, the category, tags, and how it connects to Vectoree.

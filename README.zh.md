@@ -5,27 +5,22 @@
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
 [![Templates](https://img.shields.io/badge/templates-116-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
 
-面向开发者精选的 116 个 AI Agent 模板。
+[![精选 AI Agent 模板](assets/banner-zh.png)](#templates)
 
-[English](README.md)
+[English](README.md) | 中文
 
-> 由 [`data/templates/`](data/templates/) 生成。不要手改本文件。请修改数据文件并运行 `python3 scripts/generate_readmes.py`。
+面向开发者精选的开源 AI Agent 模板，来自人们已经在用的项目，并按它们实际做的事分组：编程、RAG、桌面协作、视频，以及更多。你可以在这里浏览这份列表，也可以选用 Vectoree 作为后端来运行某个模板。
 
-收录可直接使用的 AI Agent 模板。它们来自常见的开源项目，并接入 Vectoree 作为后端。
+收录不是安全审查。部署之前请先阅读上游仓库。
 
-已收录的项目可以使用一枚指向本列表的徽章：
-
-[![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
-
-## 怎样才会被收录
+<details>
+<summary>怎样才会被收录</summary>
 
 一条模板被收录，是因为它是真实、仍在维护、可以工作的代码，而且已经有人认得它、实际在用它；一句话描述与上游仓库相符；分类按它实际做的事来定。收录不是质量排名，也不是永久的。仓库消失、已归档或长期停更的条目，会在复核后移除。
 
 完整规则、卡片格式与分类见 [contributing.md](contributing.md)。
 
-## 声明
-
-收录不是质量排名，不是安全审查，也不是永久资格。这些模板是第三方项目。部署之前请先阅读上游仓库。
+</details>
 
 <a id="templates"></a>
 
@@ -1670,3 +1665,13 @@ Vectoree 提供模型服务及相关 Agent 能力的后端。
 ## 关于 Vectoree
 
 [Vectoree](https://vectoree.ai/) 为构建和运行 AI Agent 提供基础设施，包括模型访问、身份认证、数据库、存储以及其他后端能力。
+
+## 声明
+
+收录不是质量排名，不是安全审查，也不是永久资格。这些模板是第三方项目。部署之前请先阅读上游仓库。
+
+已收录的项目可以使用一枚指向本列表的徽章：
+
+[![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
+
+> 由 [`data/templates/`](data/templates/) 生成。不要手改本文件。请修改数据文件并运行 `python3 scripts/generate_readmes.py`。
