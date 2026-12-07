@@ -5,27 +5,22 @@
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
 [![Templates](https://img.shields.io/badge/templates-116-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
 
-A curated collection of 116 AI agent templates for developers.
+[![Awesome AI Agent Templates](assets/banner-en.png)](#templates)
 
-[中文](README.zh.md)
+English | [中文](README.zh.md)
 
-> Generated from [`data/templates/`](data/templates/). Do not hand-edit this file. Edit a data file and run `python3 scripts/generate_readmes.py`.
+A curated collection of open-source AI agent templates for developers, drawn from projects people already use and grouped by what they do — coding, RAG, desktop cowork, video, and more. You can browse the list here, and optionally run a template with Vectoree as the backend.
 
-Explore ready-to-use AI agent templates built from popular open-source projects and connected to Vectoree as the backend.
+A listing is not a security review. Read the upstream repository before you deploy one.
 
-Listed projects may show a badge that points back at this list:
-
-[![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
-
-## What it takes to be listed
+<details>
+<summary>What it takes to be listed</summary>
 
 An entry is added when the project is real, maintained, working code that people already recognize and use, the one-line description matches the upstream source, and the category matches what the project actually does. Being listed is not a quality ranking and is not permanent. Repositories that are gone, archived, or long dormant are removed after review.
 
 The full rules, card format, and categories are in [contributing.md](contributing.md).
 
-## Disclaimer
-
-A listing is not a quality ranking, not a security review, and not permanent. These templates are third-party projects. Read the upstream repository before you deploy one.
+</details>
 
 <a id="templates"></a>
 
@@ -1670,3 +1665,13 @@ Read [contributing.md](contributing.md) first. It is the maintenance guide for t
 ## About Vectoree
 
 [Vectoree](https://vectoree.ai/) provides infrastructure for building and running AI agents, including model access, authentication, database, storage, and other backend capabilities.
+
+## Disclaimer
+
+A listing is not a quality ranking, not a security review, and not permanent. These templates are third-party projects. Read the upstream repository before you deploy one.
+
+Listed projects may show a badge that points back at this list:
+
+[![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
+
+> Generated from [`data/templates/`](data/templates/). Do not hand-edit this file. Edit a data file and run `python3 scripts/generate_readmes.py`.

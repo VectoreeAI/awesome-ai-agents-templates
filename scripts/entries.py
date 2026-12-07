@@ -470,27 +470,22 @@ def _front(lang: str, count: int, toc: str) -> str:
 
 {badges}
 
-A curated collection of {count} AI agent templates for developers.
+[![Awesome AI Agent Templates](assets/banner-en.png)](#templates)
 
-[中文](README.zh.md)
+English | [中文](README.zh.md)
 
-> Generated from [`data/templates/`](data/templates/). Do not hand-edit this file. Edit a data file and run `python3 scripts/generate_readmes.py`.
+A curated collection of open-source AI agent templates for developers, drawn from projects people already use and grouped by what they do — coding, RAG, desktop cowork, video, and more. You can browse the list here, and optionally run a template with Vectoree as the backend.
 
-Explore ready-to-use AI agent templates built from popular open-source projects and connected to Vectoree as the backend.
+A listing is not a security review. Read the upstream repository before you deploy one.
 
-Listed projects may show a badge that points back at this list:
-
-[![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
-
-## What it takes to be listed
+<details>
+<summary>What it takes to be listed</summary>
 
 An entry is added when the project is real, maintained, working code that people already recognize and use, the one-line description matches the upstream source, and the category matches what the project actually does. Being listed is not a quality ranking and is not permanent. Repositories that are gone, archived, or long dormant are removed after review.
 
 The full rules, card format, and categories are in [contributing.md](contributing.md).
 
-## Disclaimer
-
-A listing is not a quality ranking, not a security review, and not permanent. These templates are third-party projects. Read the upstream repository before you deploy one.
+</details>
 
 <a id="templates"></a>
 
@@ -502,27 +497,22 @@ A listing is not a quality ranking, not a security review, and not permanent. Th
 
 {badges}
 
-面向开发者精选的 {count} 个 AI Agent 模板。
+[![精选 AI Agent 模板](assets/banner-zh.png)](#templates)
 
-[English](README.md)
+[English](README.md) | 中文
 
-> 由 [`data/templates/`](data/templates/) 生成。不要手改本文件。请修改数据文件并运行 `python3 scripts/generate_readmes.py`。
+面向开发者精选的开源 AI Agent 模板，来自人们已经在用的项目，并按它们实际做的事分组：编程、RAG、桌面协作、视频，以及更多。你可以在这里浏览这份列表，也可以选用 Vectoree 作为后端来运行某个模板。
 
-收录可直接使用的 AI Agent 模板。它们来自常见的开源项目，并接入 Vectoree 作为后端。
+收录不是安全审查。部署之前请先阅读上游仓库。
 
-已收录的项目可以使用一枚指向本列表的徽章：
-
-[![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
-
-## 怎样才会被收录
+<details>
+<summary>怎样才会被收录</summary>
 
 一条模板被收录，是因为它是真实、仍在维护、可以工作的代码，而且已经有人认得它、实际在用它；一句话描述与上游仓库相符；分类按它实际做的事来定。收录不是质量排名，也不是永久的。仓库消失、已归档或长期停更的条目，会在复核后移除。
 
 完整规则、卡片格式与分类见 [contributing.md](contributing.md)。
 
-## 声明
-
-收录不是质量排名，不是安全审查，也不是永久资格。这些模板是第三方项目。部署之前请先阅读上游仓库。
+</details>
 
 <a id="templates"></a>
 
@@ -549,6 +539,16 @@ Read [contributing.md](contributing.md) first. It is the maintenance guide for t
 ## About Vectoree
 
 [Vectoree](https://vectoree.ai/) provides infrastructure for building and running AI agents, including model access, authentication, database, storage, and other backend capabilities.
+
+## Disclaimer
+
+A listing is not a quality ranking, not a security review, and not permanent. These templates are third-party projects. Read the upstream repository before you deploy one.
+
+Listed projects may show a badge that points back at this list:
+
+[![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
+
+> Generated from [`data/templates/`](data/templates/). Do not hand-edit this file. Edit a data file and run `python3 scripts/generate_readmes.py`.
 """
     return """## 社区模板
 
@@ -565,6 +565,16 @@ Read [contributing.md](contributing.md) first. It is the maintenance guide for t
 ## 关于 Vectoree
 
 [Vectoree](https://vectoree.ai/) 为构建和运行 AI Agent 提供基础设施，包括模型访问、身份认证、数据库、存储以及其他后端能力。
+
+## 声明
+
+收录不是质量排名，不是安全审查，也不是永久资格。这些模板是第三方项目。部署之前请先阅读上游仓库。
+
+已收录的项目可以使用一枚指向本列表的徽章：
+
+[![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
+
+> 由 [`data/templates/`](data/templates/) 生成。不要手改本文件。请修改数据文件并运行 `python3 scripts/generate_readmes.py`。
 """
 
 
