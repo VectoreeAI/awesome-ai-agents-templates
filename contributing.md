@@ -24,9 +24,9 @@ README 头图在 [`assets/`](assets/)（`banner-en.png`、`banner-zh.png`），�
 
 ## What this list is / 这个列表是什么
 
-A curated collection of AI agent templates for developers. Each entry is a card: the project name, one sentence on what it does, the category, tags, and how it connects to Vectoree.
+A curated collection of AI agent templates for developers. Each entry is a `###` card: the project name and one sentence on what it does. Do not flatten a card into a one-line awesome-list bullet. The category is the `##` section the card sits under. Tags, the Vectoree sentence, and the Get started link stay in the data file and are not printed on the card.
 
-面向开发者精选的 AI Agent 模板。每条都是一张卡片：项目名、一句话说明它做什么、分类、标签，以及它如何接入 Vectoree。
+面向开发者精选的 AI Agent 模板。每条都是一张 `###` 卡片：项目名，以及一句话说明它做什么。不要把卡片压成经典 awesome list 的一行链接。分类是卡片所在的 `##` 小节。标签、Vectoree 那一句和「开始使用」链接留在数据文件里，不印在卡片上。
 
 Being listed means the entry met the rules below. It is not a quality ranking, and it is not a security review. Plenty of good software will never appear here, and a slot here proves nothing beyond those rules. We are not interested in being the judge of whose project is better in the abstract. The rules exist so that a developer who opens a category can trust the sentence and find a project people actually use.
 
@@ -102,9 +102,9 @@ If you are updating your own entry, change only that entry's file.
 
 `README.zh.md` 与 `README.md` 对照：同样的条目、同样的分类、同样的顺序，正文为中文，链接相同。
 
-**If you cannot write the Chinese translation, leave it for the maintainers.** Omit `description.zh` (and `license_line.zh` or `note.zh` if you have those) and say so in the pull request. A missing translation is our work, not a reason to bounce the entry. Until a maintainer adds it, the generator uses the English sentence in the Chinese card so the two READMEs do not drop the entry. Tags and the known Vectoree sentences have a fixed Chinese wording; you do not translate those yourself.
+**If you cannot write the Chinese translation, leave it for the maintainers.** Omit `description.zh` (and `license_line.zh` or `note.zh` if you have those) and say so in the pull request. A missing translation is our work, not a reason to bounce the entry. Until a maintainer adds it, the generator uses the English sentence in the Chinese card so the two READMEs do not drop the entry. Tags, `vectoree`, and `get_started` stay in the data file and are not shown on the card. A known Vectoree sentence already has a fixed `vectoree.zh` in the file; do not invent a different one.
 
-**如果写不了中文翻译，就留给维护者。** 省略 `description.zh`（如果有 `license_line.zh` 或 `note.zh` 也一并省略），并在 pull request 里说明。缺翻译是我们的工作，不是退回这条的理由。维护者补上之前，生成器会在中文卡片里用英文句子，这样两个 README 都不会丢掉这条。标签和已知的 Vectoree 句子有固定中文，不用自己翻译。
+**如果写不了中文翻译，就留给维护者。** 省略 `description.zh`（如果有 `license_line.zh` 或 `note.zh` 也一并省略），并在 pull request 里说明。缺翻译是我们的工作，不是退回这条的理由。维护者补上之前，生成器会在中文卡片里用英文句子，这样两个 README 都不会丢掉这条。标签、`vectoree` 和 `get_started` 留在数据文件里，不显示在卡片上。已知的 Vectoree 句子在文件里已有固定的 `vectoree.zh`，不要另写一句。
 
 When you can write both, put `description.en` and `description.zh` in the same data file and run the generator once.
 
@@ -112,9 +112,9 @@ When you can write both, put `description.en` and `description.zh` in the same d
 
 ## Card format / 卡片格式
 
-Category sections are `## Category Name`. Each template is a `### Name` card under exactly one category. Do not flatten a card into a one-line awesome-list bullet. Do not invent a second heading level for groups inside a category.
+Category sections are `## Category Name`. Each template is a `### Name` card under exactly one category. The category is that `##` section and the YAML `category` field; it is not repeated on the card. Do not flatten a card into a one-line awesome-list bullet (`- [name](url) - description`). Do not invent a second heading level for groups inside a category.
 
-分类是 `## 分类名`。每个模板是其下的一张 `### 名称` 卡片，且只出现在一个分类里。不要把卡片压成经典 awesome list 的一行链接。不要在分类内部再发明一层分组标题。
+分类是 `## 分类名`。每个模板是其下的一张 `### 名称` 卡片，且只出现在一个分类里。分类就是这个 `##` 小节，也是 YAML 里的 `category` 字段，不在卡片上再写一行。不要把卡片压成经典 awesome list 的一行链接（`- [名称](url) - 描述`）。不要在分类内部再发明一层分组标题。
 
 Add a file at `data/templates/<slug>.yml`. The slug is the project name in lowercase, with every run of characters other than letters and digits turned into one hyphen: `Open WebUI` is `open-webui.yml`. To place the card at the end of its category, omit `order`. Entries that set `order` sort first, by that number; entries without it sort after them, by name.
 
@@ -144,40 +144,26 @@ A value that contains a colon plus a space must be quoted, or the file will not 
 
 含有冒号加空格的值必须加引号，否则文件无法解析。
 
-The generator writes cards in this shape. Keep reading it so you know what a reader sees. Do not paste this markdown into the README yourself.
+The generator writes cards in this shape. A card stays a `###` heading. It is not flattened into a one-line bullet. Keep reading it so you know what a reader sees. Do not paste this markdown into the README yourself.
 
-生成器写出的卡片是下面的形状。读一下，就知道读者会看到什么。不要自己把这段 Markdown 贴进 README。
+生成器写出的卡片是下面的形状。卡片仍然是 `###` 标题，不会被压成一行链接。读一下，就知道读者会看到什么。不要自己把这段 Markdown 贴进 README。
 
 ```markdown
 ### Project Name
 
-One sentence on what the project does, ending with based on [owner/repo](https://github.com/owner/repo).
-
-- Category: Coding Agents
-- Tags: AI · Functions
-
-Vectoree provides the backend for model serving and related agent capabilities.
-
-Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/templates)
+One sentence on what the project does based on [owner/repo](https://github.com/owner/repo).
 
 ---
 ```
 
-The Chinese card in `README.zh.md` uses the same project name as the `###` heading, the same links, the same Get started URL, and the Chinese category name. The description is the same claim, in Chinese, and still ends by pointing at the upstream repository.
+The Chinese card in `README.zh.md` uses the same `###` project name and the same upstream link. The description is the same claim, in Chinese, and still ends by pointing at the upstream repository. The card does not print a category line, tags, a Vectoree sentence, or a Get started link.
 
-`README.zh.md` 里的中文卡片使用相同的 `###` 项目名、相同的链接、相同的「开始使用」地址，以及中文分类名。描述是同一句话的中文，结尾同样指向上游仓库。
+`README.zh.md` 里的中文卡片使用相同的 `###` 项目名和相同的上游链接。描述是同一句话的中文，结尾同样指向上游仓库。卡片上不印分类、标签、Vectoree 那一句，或「开始使用」链接。
 
 ```markdown
 ### Project Name
 
 一句话说明这个项目做什么，基于 [owner/repo](https://github.com/owner/repo)。
-
-- 分类：编程 Agent
-- 标签：AI · 函数
-
-Vectoree 提供模型服务及相关 Agent 能力的后端。
-
-开始使用：[在 Vectoree 上查看模板](https://vectoree.ai/dashboard/templates)
 
 ---
 ```
@@ -185,11 +171,11 @@ Vectoree 提供模型服务及相关 Agent 能力的后端。
 Notes on the fields / 关于各字段：
 
 - **Description.** One sentence. What the project does. No superlatives, no marketing. The upstream link is the project's own GitHub address, taken from `repo` and written as `[owner/repo](https://github.com/owner/repo)`. A card that does not link an upstream repository (the official Vectoree starter, and a few cards whose sentence does not point at a GitHub repo) omits `repo` and keeps the full sentence in `description`. New submissions have a `repo`. Match the sentence to the source, including numbers. / **描述。** 一句话。说明项目做什么。不用最高级，不用营销用语。上游链接是项目自己的 GitHub 地址，来自 `repo`，写成 `[owner/repo](https://github.com/owner/repo)`。不链上游仓库的卡片（Vectoree 官方入门模板，以及少数句子里没有 GitHub 仓库的卡片）省略 `repo`，把整句放在 `description` 里。新投稿要有 `repo`。句子要与源码一致，包括数字。
-- **A second paragraph** is only for a fact the reader needs before the category line: the license line below (`license_line`), or a short maintenance caveat such as a developer-preview warning that the upstream README itself states (`note`). It is not a place for a pitch. / **第二段**只用于分类行之前读者需要知道的事实：下面的许可证一行（`license_line`），或上游 README 自己写明的简短维护说明（`note`，例如开发者预览、会有破坏兼容性的变更）。这里不是写宣传语的地方。
-- **Category.** Exactly one name from the list below, identical to the `##` heading. The Chinese heading is filled from that table. / **分类。** 必须是下面列表中的一个名字，与 `##` 标题完全一致。中文标题由那张表填上。
-- **Tags.** `AI`, plus `Auth`, `Database`, `Storage`, or `Functions` only when that capability is part of how the template is wired. Do not invent new tag names in a submission; ask a maintainer if none of these fit. Chinese tag names are fixed: 认证, 数据库, 存储, 函数. / **标签。** 写上 `AI`，仅当模板确实接了身份认证、数据库、存储或函数时，再加 `Auth`、`Database`、`Storage` 或 `Functions`。投稿时不要自造标签名；如果这些都不合适，请询问维护者。中文标签是固定的：认证、数据库、存储、函数。
-- **Vectoree sentence.** State the backend capabilities this template actually uses. The usual sentence is `Vectoree provides the backend for model serving and related agent capabilities.` Name authentication, database, storage, or search only when the card's template uses them. If `vectoree.zh` is omitted and the English sentence is one of the known sentences, the generator fills the Chinese line. / **Vectoree 那一句。** 写这个模板实际用到的后端能力。常用的一句是 `Vectoree provides the backend for model serving and related agent capabilities.` 只有模板确实用到身份认证、数据库、存储或搜索时，才点出它们。如果省略了 `vectoree.zh`，而英文句子是已知的一句，生成器会补上中文。
-- **Get started.** Keep this URL: `https://vectoree.ai/dashboard/templates`. / **开始使用。** 保留这个地址：`https://vectoree.ai/dashboard/templates`。
+- **A second paragraph** is only for a fact the reader needs with the description: the license line (`license_line`), or a short maintenance caveat such as a developer-preview warning that the upstream README itself states (`note`). When that field is set, the paragraph sits between the description and `---`. It is not a place for a pitch. / **第二段**只用于和描述放在一起、读者需要知道的事实：许可证一行（`license_line`），或上游 README 自己写明的简短维护说明（`note`，例如开发者预览、会有破坏兼容性的变更）。设置了该字段时，这一段写在描述和 `---` 之间。这里不是写宣传语的地方。
+- **Category.** Exactly one name from the list below, identical to the `##` heading the card sits under. The Chinese heading is filled from that table. Category stays the YAML `category` field and the section heading. It is not repeated on the card. / **分类。** 必须是下面列表中的一个名字，与卡片所在的 `##` 标题完全一致。中文标题由那张表填上。分类仍是 YAML 的 `category` 字段和小节标题，不在卡片上重复。
+- **Tags.** Required in the YAML. `AI`, plus `Auth`, `Database`, `Storage`, or `Functions` only when that capability is part of how the template is wired. Do not invent new tag names in a submission; ask a maintainer if none of these fit. Tags stay in the data file and are not shown on the card. / **标签。** YAML 里仍然必填。写上 `AI`，仅当模板确实接了身份认证、数据库、存储或函数时，再加 `Auth`、`Database`、`Storage` 或 `Functions`。投稿时不要自造标签名；如果这些都不合适，请询问维护者。标签留在数据文件里，不显示在卡片上。
+- **Vectoree sentence.** Required in the YAML as `vectoree`, and not shown on the card. State the backend capabilities this template actually uses. The usual sentence is `Vectoree provides the backend for model serving and related agent capabilities.` Name authentication, database, storage, or search only when the template uses them. If `vectoree.zh` is omitted and the English sentence is one of the known sentences, validation accepts that. An English sentence that is not one of those still needs `vectoree.zh` in the file. / **Vectoree 那一句。** YAML 里的 `vectoree` 仍然必填，不显示在卡片上。写这个模板实际用到的后端能力。常用的一句是 `Vectoree provides the backend for model serving and related agent capabilities.` 只有模板确实用到身份认证、数据库、存储或搜索时，才点出它们。如果省略了 `vectoree.zh`，而英文句子是已知的一句，校验会通过。不在那些句子里的英文，文件里仍要写 `vectoree.zh`。
+- **Get started.** Required in the YAML as `get_started`. Keep this URL: `https://vectoree.ai/dashboard/templates`. It is not shown on the card. The About Vectoree footer links the official starter docs and the dashboard. / **开始使用。** YAML 里的 `get_started` 仍然必填。保留这个地址：`https://vectoree.ai/dashboard/templates`。它不显示在卡片上。页脚「关于 Vectoree」链到官方入门文档和控制台。
 - End the card with `---`. The generator does this. / 卡片以 `---` 结束。生成器会写上。
 
 Add the category to the Contents list only if you are adding a category, which maintainers do, not submissions. A category with no entries is left out of the generated Contents.
@@ -204,7 +190,6 @@ Use these names. English heading in `README.md`, Chinese heading in `README.zh.m
 
 | English heading | 中文标题 |
 | --- | --- |
-| Getting Started | 入门 |
 | Coding Agents | 编程 Agent |
 | Coding Agent Workspaces | 编程 Agent 工作台 |
 | Desktop Cowork | 桌面协作 |
@@ -226,10 +211,11 @@ Use these names. English heading in `README.md`, Chinese heading in `README.zh.m
 | Career | 职业 |
 | Social and Scheduling | 社交与排期 |
 | General Agents | 通用 Agent |
+| Getting Started | 入门 |
 
-`Getting Started` is for the official Vectoree starter, not a shelf for other projects.
+`Getting Started` is for the official Vectoree starter, not a shelf for other projects. It is the last category section, after General Agents.
 
-`入门` 只放 Vectoree 官方入门模板，不是给其他项目用的架子。
+`入门` 只放 Vectoree 官方入门模板，不是给其他项目用的架子。它是最后一个分类小节，排在通用 Agent 之后。
 
 ## License line / 许可证一行
 
