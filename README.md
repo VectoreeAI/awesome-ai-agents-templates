@@ -3,9 +3,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Templates](https://img.shields.io/badge/templates-115-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+[![Templates](https://img.shields.io/badge/templates-116-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
 
-A curated collection of 115 AI agent templates for developers.
+A curated collection of 116 AI agent templates for developers.
 
 [中文](README.zh.md)
 
@@ -499,6 +499,19 @@ Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/template
 ### OpenWorker
 
 Desktop AI coworker app that researches, writes, and reviews code on your machine, with approvals, sandboxing, and Slack or MCP integrations based on [andrewyng/openworker](https://github.com/andrewyng/openworker).
+
+- Category: Desktop Cowork
+- Tags: AI · Functions
+
+Vectoree provides the backend for model serving and related agent capabilities.
+
+Get started: [View Templates on Vectoree](https://vectoree.ai/dashboard/templates)
+
+---
+
+### Munder Difflin
+
+Desktop app that runs a visual AI office on your computer, where you assign each agent a role and model, reuse existing Claude Code, Codex, Gemini CLI, OpenCode or Pi subscriptions, and have an orchestrator named Michael dispatch work based on [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin).
 
 - Category: Desktop Cowork
 - Tags: AI · Functions

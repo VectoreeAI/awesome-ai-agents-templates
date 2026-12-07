@@ -1,0 +1,15 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Munder Difflin
+category: Desktop Cowork
+order: 8
+repo: HarnessMD/munder-difflin
+description:
+  en: Desktop app that runs a visual AI office on your computer, where you assign each agent a role and model, reuse existing Claude Code, Codex, Gemini CLI, OpenCode or Pi subscriptions, and have an orchestrator named Michael dispatch work
+  zh: 在自己电脑上运行的可视化 AI 办公室桌面应用：给每个 Agent 分配角色和模型，复用已有的 Claude Code、Codex、Gemini CLI、OpenCode 或 Pi 等订阅，由编排器 Michael 分派任务
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

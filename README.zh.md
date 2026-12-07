@@ -3,9 +3,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Templates](https://img.shields.io/badge/templates-115-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+[![Templates](https://img.shields.io/badge/templates-116-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
 
-面向开发者精选的 115 个 AI Agent 模板。
+面向开发者精选的 116 个 AI Agent 模板。
 
 [English](README.md)
 
@@ -499,6 +499,19 @@ Vectoree 提供模型服务及相关 Agent 能力的后端。
 ### OpenWorker
 
 桌面 AI 同事应用，在你的机器上研究、撰写并评审代码，带有审批、沙箱，以及 Slack 或 MCP 集成，基于 [andrewyng/openworker](https://github.com/andrewyng/openworker)。
+
+- 分类：桌面协作
+- 标签：AI · 函数
+
+Vectoree 提供模型服务及相关 Agent 能力的后端。
+
+开始使用：[在 Vectoree 上查看模板](https://vectoree.ai/dashboard/templates)
+
+---
+
+### Munder Difflin
+
+在自己电脑上运行的可视化 AI 办公室桌面应用：给每个 Agent 分配角色和模型，复用已有的 Claude Code、Codex、Gemini CLI、OpenCode 或 Pi 等订阅，由编排器 Michael 分派任务，基于 [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin)。
 
 - 分类：桌面协作
 - 标签：AI · 函数
