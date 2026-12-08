@@ -120,6 +120,10 @@ Add a file at `data/templates/<slug>.yml`. The slug is the project name in lower
 
 在 `data/templates/<slug>.yml` 新增文件。slug 是项目名的小写，连续的非字母数字字符变成一个连字符：`Open WebUI` 就是 `open-webui.yml`。想把卡片放在该分类末尾，就不要写 `order`。写了 `order` 的条目按数字排在前面；没写的排在它们后面，再按名字。
 
+Optional `added: YYYY-MM-DD` overrides the date used for **Recently Added** / **最近收录**. When omitted, the generator derives the date from git history (first `### Name` in `README.md`, else the commit that first added the YAML file). Do not backfill `added` on existing entries unless you are correcting a wrong date.
+
+可选的 `added: YYYY-MM-DD` 会覆盖 **Recently Added** / **最近收录** 用的日期。省略时，生成器从 git 历史推导（`README.md` 里第一次出现 `### Name` 的提交，否则是首次加入该 YAML 文件的提交）。不要给已有条目批量补 `added`，除非在纠正错误日期。
+
 ```yaml
 name: Project Name
 category: Coding Agents
@@ -178,9 +182,9 @@ Notes on the fields / 关于各字段：
 - **Get started.** Required in the YAML as `get_started`. Keep this URL: `https://vectoree.ai/dashboard/templates`. It is not shown on the card. The About Vectoree footer links the official starter docs and the dashboard. / **开始使用。** YAML 里的 `get_started` 仍然必填。保留这个地址：`https://vectoree.ai/dashboard/templates`。它不显示在卡片上。页脚「关于 Vectoree」链到官方入门文档和控制台。
 - End the card with `---`. The generator does this. / 卡片以 `---` 结束。生成器会写上。
 
-Add the category to the Contents list only if you are adding a category, which maintainers do, not submissions. A category with no entries is left out of the generated Contents.
+Add the category to the Contents list only if you are adding a category, which maintainers do, not submissions. A category with no entries is left out of the generated Contents. The generator prints each Contents / 目录 line with that category's entry count. **Recently Added** / **最近收录** and **Related lists** / **相关列表** are also generated — do not hand-edit them in the README.
 
-只有在新增分类时才改目录，而新增分类是维护者的事，不是投稿的事。没有条目的分类不会出现在生成的目录里。
+只有在新增分类时才改目录，而新增分类是维护者的事，不是投稿的事。没有条目的分类不会出现在生成的目录里。生成器会在 Contents / 目录每一行带上该类目的条目数。**Recently Added** / **最近收录** 和 **Related lists** / **相关列表** 也由生成器写出——不要在 README 里手改。
 
 ## Categories / 分类
 
