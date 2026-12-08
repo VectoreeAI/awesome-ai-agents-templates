@@ -11,6 +11,8 @@ English | [中文](README.zh.md)
 
 A curated collection of open-source AI agent templates for developers, drawn from projects people already use and grouped by what they do — coding, RAG, desktop cowork, video, and more. You can browse the list here, and optionally run a template with Vectoree as the backend.
 
+Blog (opinionated notes on agents, models, gateways): [blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
+
 A listing is not a security review. Read the upstream repository before you deploy one.
 
 <details>

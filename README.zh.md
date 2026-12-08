@@ -11,6 +11,8 @@
 
 面向开发者精选的开源 AI Agent 模板，来自人们已经在用的项目，并按它们实际做的事分组：编程、RAG、桌面协作、视频，以及更多。你可以在这里浏览这份列表，也可以选用 Vectoree 作为后端来运行某个模板。
 
+博客（关于 Agent、模型与网关的观点笔记）：[blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
+
 收录不是安全审查。部署之前请先阅读上游仓库。
 
 <details>
