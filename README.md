@@ -24,32 +24,43 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 </details>
 
+## Recently Added
+
+- [Munder Difflin](#munder-difflin) · 2026-12-07
+- [Horizon](#horizon) · 2026-12-04
+- [Postiz](#postiz) · 2026-12-04
+- [NanoClaw](#nanoclaw) · 2026-12-03
+- [Toonflow](#toonflow) · 2026-12-03
+- [AutoClip](#autoclip) · 2026-12-02
+- [OpenWorker](#openworker) · 2026-12-02
+- [LearnHarness](#learnharness) · 2026-12-01
+
 <a id="templates"></a>
 
 ## Contents
 
-- [Coding Agents](#coding-agents)
-- [Coding Agent Workspaces](#coding-agent-workspaces)
-- [Desktop Cowork](#desktop-cowork)
-- [Personal Assistants](#personal-assistants)
-- [Chat and Web UI](#chat-and-web-ui)
-- [Agent Platforms](#agent-platforms)
-- [Workflow and Automation](#workflow-and-automation)
-- [RAG and Knowledge](#rag-and-knowledge)
-- [Research and Briefing](#research-and-briefing)
-- [Browser Agents](#browser-agents)
-- [Voice](#voice)
-- [Video and Media](#video-and-media)
-- [Design and Office](#design-and-office)
-- [Team Workspaces](#team-workspaces)
-- [Model Gateways](#model-gateways)
-- [Finance and Trading](#finance-and-trading)
-- [Education](#education)
-- [Security](#security)
-- [Career](#career)
-- [Social and Scheduling](#social-and-scheduling)
-- [General Agents](#general-agents)
-- [Getting Started](#getting-started)
+- [Coding Agents](#coding-agents) (21)
+- [Coding Agent Workspaces](#coding-agent-workspaces) (5)
+- [Desktop Cowork](#desktop-cowork) (8)
+- [Personal Assistants](#personal-assistants) (14)
+- [Chat and Web UI](#chat-and-web-ui) (8)
+- [Agent Platforms](#agent-platforms) (10)
+- [Workflow and Automation](#workflow-and-automation) (3)
+- [RAG and Knowledge](#rag-and-knowledge) (9)
+- [Research and Briefing](#research-and-briefing) (3)
+- [Browser Agents](#browser-agents) (3)
+- [Voice](#voice) (2)
+- [Video and Media](#video-and-media) (6)
+- [Design and Office](#design-and-office) (3)
+- [Team Workspaces](#team-workspaces) (6)
+- [Model Gateways](#model-gateways) (2)
+- [Finance and Trading](#finance-and-trading) (3)
+- [Education](#education) (3)
+- [Security](#security) (1)
+- [Career](#career) (1)
+- [Social and Scheduling](#social-and-scheduling) (1)
+- [General Agents](#general-agents) (3)
+- [Getting Started](#getting-started) (1)
 
 ## Coding Agents
 
@@ -838,6 +849,18 @@ Upstream license is GPL-3.0.
 Official starter template for building AI agents on Vectoree ([docs](https://docs.vectoree.ai/templates)).
 
 ---
+
+## Related lists
+
+Other curated lists in the same neighborhood — agents, skills, and templates people already use. Complementary reading, not a ranking.
+
+- [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — classic awesome list of AI agents and agent frameworks
+- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — Claude Code resources, commands, and workflows
+- [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) — installable agent skills
+- [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) — OpenClaw-oriented agent templates
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — Model Context Protocol servers
+- [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) — Claude Code subagents
+- [kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) — LLM agents and multi-agent frameworks
 
 ## Contributing
 

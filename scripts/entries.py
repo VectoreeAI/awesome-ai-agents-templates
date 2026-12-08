@@ -8,7 +8,9 @@ shared list.
 from __future__ import annotations
 
 import re
+import subprocess
 import sys
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 try:
@@ -77,10 +79,13 @@ ENTRY_KEYS = {
     "tags",
     "vectoree",
     "get_started",
+    "added",
     "file",
 }
 LOCALE_KEYS = {"en", "zh"}
 REPO_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+ADDED_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+RECENTLY_ADDED_LIMIT = 8
 PLAIN_LICENSE_CORES = {
     "mit",
     "apache-2.0",
@@ -279,6 +284,22 @@ def validate_entries(entries: list[dict]) -> list[str]:
             problems.append(f"{at}: 'order' must be an integer")
         elif "order" in entry and entry["order"] < 1:
             problems.append(f"{at}: 'order' must be 1 or greater")
+        if "added" in entry:
+            added = entry.get("added")
+            if isinstance(added, date) and not isinstance(added, datetime):
+                entry["added"] = added.isoformat()
+            elif isinstance(added, datetime):
+                entry["added"] = added.date().isoformat()
+            elif not isinstance(added, str) or not ADDED_RE.fullmatch(added.strip()):
+                problems.append(
+                    f"{at}: 'added' must be an ISO date YYYY-MM-DD (got {added!r})"
+                )
+            else:
+                entry["added"] = added.strip()
+                try:
+                    date.fromisoformat(entry["added"])
+                except ValueError:
+                    problems.append(f"{at}: 'added' is not a real calendar date")
         repo = entry.get("repo")
         if repo is not None:
             if not isinstance(repo, str) or not REPO_RE.fullmatch(repo):
@@ -409,17 +430,132 @@ def render_body(entries: list[dict], lang: str) -> str:
 
 
 def render_toc(entries: list[dict], lang: str) -> str:
-    present = {category for category, _rows in entries_by_category(entries)}
     lines = []
-    for en, zh in CATEGORIES:
-        if en not in present:
-            continue
-        heading = en if lang == "en" else zh
-        lines.append(f"- [{heading}](#{anchor(heading)})")
+    for en, rows in entries_by_category(entries):
+        heading = en if lang == "en" else CATEGORY_ZH[en]
+        lines.append(f"- [{heading}](#{anchor(heading)}) ({len(rows)})")
     return "\n".join(lines)
 
 
-def _front(lang: str, count: int, toc: str) -> str:
+def _git_output(args: list[str]) -> str:
+    try:
+        return subprocess.check_output(
+            args,
+            cwd=ROOT,
+            text=True,
+            stderr=subprocess.DEVNULL,
+        ).strip()
+    except (OSError, subprocess.CalledProcessError):
+        return ""
+
+
+def first_readme_heading_dates() -> dict[str, str]:
+    """Map card name -> YYYY-MM-DD when ### Name first appeared in README.md.
+
+    This is the factual list-membership date. The YAML migration added almost
+    every data/templates/*.yml on one day, so the README history is the source
+    of truth for older entries. Optional YAML `added:` overrides this.
+    """
+    log = _git_output(
+        ["git", "log", "--reverse", "--format=COMMIT %cI", "-p", "--", "README.md"]
+    )
+    first: dict[str, str] = {}
+    current_date: str | None = None
+    for line in log.splitlines():
+        if line.startswith("COMMIT "):
+            current_date = line[7:17]
+            continue
+        if current_date and line.startswith("+### ") and not line.startswith("+++"):
+            name = line[5:].strip()
+            if name and name not in first:
+                first[name] = current_date
+    return first
+
+
+def first_yml_add_date(slug: str) -> str | None:
+    path = f"data/templates/{slug}.yml"
+    out = _git_output(
+        ["git", "log", "--diff-filter=A", "--reverse", "--format=%cI", "--", path]
+    )
+    if not out:
+        return None
+    return out.splitlines()[0][:10]
+
+
+def resolve_added_date(entry: dict, readme_dates: dict[str, str]) -> str | None:
+    raw = entry.get("added")
+    if isinstance(raw, str) and ADDED_RE.fullmatch(raw):
+        return raw
+    name = entry.get("name")
+    if isinstance(name, str) and name in readme_dates:
+        return readme_dates[name]
+    if isinstance(name, str):
+        yml_date = first_yml_add_date(slugify(name))
+        if yml_date:
+            return yml_date
+    return None
+
+
+def recently_added_entries(
+    entries: list[dict], *, limit: int = RECENTLY_ADDED_LIMIT
+) -> list[tuple[str, dict]]:
+    """Return up to `limit` (date, entry) pairs, newest first.
+
+    Undated working-tree entries (not yet in git history) sort as UTC today so
+    a local regenerate before commit still matches same-day CI.
+    """
+    readme_dates = first_readme_heading_dates()
+    today = datetime.now(timezone.utc).date().isoformat()
+    rows: list[tuple[str, str, dict]] = []
+    for entry in entries:
+        added = resolve_added_date(entry, readme_dates) or today
+        rows.append((added, entry["name"].casefold(), entry))
+    rows.sort(key=lambda row: row[1])
+    rows.sort(key=lambda row: row[0], reverse=True)
+    return [(added, entry) for added, _name, entry in rows[:limit]]
+
+
+def render_recently_added(entries: list[dict], lang: str) -> str:
+    rows = recently_added_entries(entries)
+    if not rows:
+        return ""
+    lines = []
+    for added, entry in rows:
+        name = entry["name"]
+        lines.append(f"- [{name}](#{anchor(name)}) · {added}")
+    body = "\n".join(lines)
+    if lang == "en":
+        return f"## Recently Added\n\n{body}"
+    return f"## 最近收录\n\n{body}"
+
+
+def render_related_lists(lang: str) -> str:
+    if lang == "en":
+        return """## Related lists
+
+Other curated lists in the same neighborhood — agents, skills, and templates people already use. Complementary reading, not a ranking.
+
+- [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — classic awesome list of AI agents and agent frameworks
+- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — Claude Code resources, commands, and workflows
+- [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) — installable agent skills
+- [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) — OpenClaw-oriented agent templates
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — Model Context Protocol servers
+- [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) — Claude Code subagents
+- [kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) — LLM agents and multi-agent frameworks"""
+    return """## 相关列表
+
+同一片邻域里的其他精选列表——人们已经在用的 Agent、技能与模板。互补阅读，不是排名。
+
+- [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — 经典的 AI Agent 与 Agent 框架 awesome 列表
+- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — Claude Code 资源、命令与工作流
+- [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) — 可安装的 Agent 技能
+- [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) — 偏 OpenClaw 的 Agent 模板
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — Model Context Protocol 服务器
+- [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) — Claude Code 子 Agent
+- [kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) — LLM Agent 与多智能体框架"""
+
+
+def _front(lang: str, count: int, toc: str, recently: str) -> str:
     badge = (
         f"[![Templates](https://img.shields.io/badge/templates-{count}-blue)]"
         "(https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)"
@@ -456,6 +592,8 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 </details>
 
+{recently}
+
 <a id="templates"></a>
 
 ## Contents
@@ -484,6 +622,8 @@ The full rules, card format, and categories are in [contributing.md](contributin
 完整规则、卡片格式与分类见 [contributing.md](contributing.md)。
 
 </details>
+
+{recently}
 
 <a id="templates"></a>
 
@@ -544,10 +684,12 @@ Listed projects may show a badge that points back at this list:
 def render_readme(entries: list[dict], lang: str) -> str:
     count = len(entries)
     toc = render_toc(entries, lang)
-    front = _front(lang, count, toc).rstrip("\n")
+    recently = render_recently_added(entries, lang).rstrip("\n")
+    front = _front(lang, count, toc, recently).rstrip("\n")
     body = render_body(entries, lang)
+    related = render_related_lists(lang).rstrip("\n")
     back = _back(lang).rstrip("\n")
-    return f"{front}\n\n{body}\n\n{back}\n"
+    return f"{front}\n\n{body}\n\n{related}\n\n{back}\n"
 
 
 def check_contributing_docs() -> list[str]:
@@ -582,6 +724,8 @@ def dump_entry(entry: dict) -> str:
         doc["order"] = entry["order"]
     if entry.get("repo"):
         doc["repo"] = entry["repo"]
+    if entry.get("added"):
+        doc["added"] = entry["added"]
     doc["description"] = {k: v for k, v in entry["description"].items() if k in LOCALE_KEYS}
     if entry.get("license_line"):
         doc["license_line"] = {k: v for k, v in entry["license_line"].items() if k in LOCALE_KEYS}

@@ -24,32 +24,43 @@
 
 </details>
 
+## 最近收录
+
+- [Munder Difflin](#munder-difflin) · 2026-12-07
+- [Horizon](#horizon) · 2026-12-04
+- [Postiz](#postiz) · 2026-12-04
+- [NanoClaw](#nanoclaw) · 2026-12-03
+- [Toonflow](#toonflow) · 2026-12-03
+- [AutoClip](#autoclip) · 2026-12-02
+- [OpenWorker](#openworker) · 2026-12-02
+- [LearnHarness](#learnharness) · 2026-12-01
+
 <a id="templates"></a>
 
 ## 目录
 
-- [编程 Agent](#编程-agent)
-- [编程 Agent 工作台](#编程-agent-工作台)
-- [桌面协作](#桌面协作)
-- [个人助手](#个人助手)
-- [对话与 Web 界面](#对话与-web-界面)
-- [Agent 平台](#agent-平台)
-- [工作流与自动化](#工作流与自动化)
-- [RAG 与知识库](#rag-与知识库)
-- [研究与简报](#研究与简报)
-- [浏览器 Agent](#浏览器-agent)
-- [语音](#语音)
-- [视频与媒体](#视频与媒体)
-- [设计与办公](#设计与办公)
-- [团队工作区](#团队工作区)
-- [模型网关](#模型网关)
-- [金融与交易](#金融与交易)
-- [教育](#教育)
-- [安全](#安全)
-- [职业](#职业)
-- [社交与排期](#社交与排期)
-- [通用 Agent](#通用-agent)
-- [入门](#入门)
+- [编程 Agent](#编程-agent) (21)
+- [编程 Agent 工作台](#编程-agent-工作台) (5)
+- [桌面协作](#桌面协作) (8)
+- [个人助手](#个人助手) (14)
+- [对话与 Web 界面](#对话与-web-界面) (8)
+- [Agent 平台](#agent-平台) (10)
+- [工作流与自动化](#工作流与自动化) (3)
+- [RAG 与知识库](#rag-与知识库) (9)
+- [研究与简报](#研究与简报) (3)
+- [浏览器 Agent](#浏览器-agent) (3)
+- [语音](#语音) (2)
+- [视频与媒体](#视频与媒体) (6)
+- [设计与办公](#设计与办公) (3)
+- [团队工作区](#团队工作区) (6)
+- [模型网关](#模型网关) (2)
+- [金融与交易](#金融与交易) (3)
+- [教育](#教育) (3)
+- [安全](#安全) (1)
+- [职业](#职业) (1)
+- [社交与排期](#社交与排期) (1)
+- [通用 Agent](#通用-agent) (3)
+- [入门](#入门) (1)
 
 ## 编程 Agent
 
@@ -838,6 +849,18 @@ YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://git
 在 Vectoree 上构建 AI Agent 的官方入门模板（[文档](https://docs.vectoree.ai/templates)）。
 
 ---
+
+## 相关列表
+
+同一片邻域里的其他精选列表——人们已经在用的 Agent、技能与模板。互补阅读，不是排名。
+
+- [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — 经典的 AI Agent 与 Agent 框架 awesome 列表
+- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — Claude Code 资源、命令与工作流
+- [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) — 可安装的 Agent 技能
+- [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) — 偏 OpenClaw 的 Agent 模板
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — Model Context Protocol 服务器
+- [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) — Claude Code 子 Agent
+- [kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) — LLM Agent 与多智能体框架
 
 ## 贡献
 
