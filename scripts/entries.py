@@ -443,6 +443,8 @@ English | [中文](README.zh.md)
 
 A curated collection of open-source AI agent templates for developers, drawn from projects people already use and grouped by what they do — coding, RAG, desktop cowork, video, and more. You can browse the list here, and optionally run a template with Vectoree as the backend.
 
+Blog (opinionated notes on agents, models, gateways): [blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
+
 A listing is not a security review. Read the upstream repository before you deploy one.
 
 <details>
@@ -469,6 +471,8 @@ The full rules, card format, and categories are in [contributing.md](contributin
 [English](README.md) | 中文
 
 面向开发者精选的开源 AI Agent 模板，来自人们已经在用的项目，并按它们实际做的事分组：编程、RAG、桌面协作、视频，以及更多。你可以在这里浏览这份列表，也可以选用 Vectoree 作为后端来运行某个模板。
+
+博客（关于 Agent、模型与网关的观点笔记）：[blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
 
 收录不是安全审查。部署之前请先阅读上游仓库。
 
