@@ -9,6 +9,11 @@
 
 English | [中文](README.zh.md)
 
+**3-minute start** — people star things they can clone and run in minutes, not link dumps or half-finished concepts.
+
+- Run with Vectoree: [docs.vectoree.ai/templates](https://docs.vectoree.ai/templates) · [Vectoree Starter](#vectoree-starter)
+- Cursor / Claude Code / MCP examples in this list: [T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
+
 A curated collection of open-source AI agent templates for developers, drawn from projects people already use and grouped by what they do — coding, RAG, desktop cowork, video, and more. You can browse the list here, and optionally run a template with Vectoree as the backend.
 
 Blog (opinionated notes on agents, models, gateways): [blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)

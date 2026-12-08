@@ -555,6 +555,26 @@ Other curated lists in the same neighborhood — agents, skills, and templates p
 - [kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) — LLM Agent 与多智能体框架"""
 
 
+def _three_minute_start(lang: str) -> str:
+    """Compact first-screen block under the banner. Not a full Getting Started move."""
+    if lang == "en":
+        return (
+            "**3-minute start** — people star things they can clone and run in minutes, "
+            "not link dumps or half-finished concepts.\n\n"
+            "- Run with Vectoree: [docs.vectoree.ai/templates](https://docs.vectoree.ai/templates) "
+            "· [Vectoree Starter](#vectoree-starter)\n"
+            "- Cursor / Claude Code / MCP examples in this list: [T3 Code](#t3-code) "
+            "· [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)"
+        )
+    return (
+        "**3 分钟上手** — 真正愿意点 Star 的，往往是 clone 下来几分钟就能跑通的项目，而不是一堆链接或半成品概念。\n\n"
+        "- 用 Vectoree 跑起来：[docs.vectoree.ai/templates](https://docs.vectoree.ai/templates) "
+        "· [Vectoree Starter](#vectoree-starter)\n"
+        "- 本列表里贴合 Cursor / Claude Code / MCP 的可跑条目：[T3 Code](#t3-code) "
+        "· [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)"
+    )
+
+
 def _front(lang: str, count: int, toc: str, recently: str) -> str:
     badge = (
         f"[![Templates](https://img.shields.io/badge/templates-{count}-blue)]"
@@ -568,6 +588,7 @@ def _front(lang: str, count: int, toc: str, recently: str) -> str:
             badge,
         ]
     )
+    three = _three_minute_start(lang)
     if lang == "en":
         return f"""# Awesome AI Agent Templates
 
@@ -576,6 +597,8 @@ def _front(lang: str, count: int, toc: str, recently: str) -> str:
 [![Awesome AI Agent Templates](assets/banner-en.png)](#templates)
 
 English | [中文](README.zh.md)
+
+{three}
 
 A curated collection of open-source AI agent templates for developers, drawn from projects people already use and grouped by what they do — coding, RAG, desktop cowork, video, and more. You can browse the list here, and optionally run a template with Vectoree as the backend.
 
@@ -607,6 +630,8 @@ The full rules, card format, and categories are in [contributing.md](contributin
 [![精选 AI Agent 模板](assets/banner-zh.png)](#templates)
 
 [English](README.md) | 中文
+
+{three}
 
 面向开发者精选的开源 AI Agent 模板，来自人们已经在用的项目，并按它们实际做的事分组：编程、RAG、桌面协作、视频，以及更多。你可以在这里浏览这份列表，也可以选用 Vectoree 作为后端来运行某个模板。
 

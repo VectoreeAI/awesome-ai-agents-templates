@@ -9,6 +9,11 @@
 
 [English](README.md) | 中文
 
+**3 分钟上手** — 真正愿意点 Star 的，往往是 clone 下来几分钟就能跑通的项目，而不是一堆链接或半成品概念。
+
+- 用 Vectoree 跑起来：[docs.vectoree.ai/templates](https://docs.vectoree.ai/templates) · [Vectoree Starter](#vectoree-starter)
+- 本列表里贴合 Cursor / Claude Code / MCP 的可跑条目：[T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
+
 面向开发者精选的开源 AI Agent 模板，来自人们已经在用的项目，并按它们实际做的事分组：编程、RAG、桌面协作、视频，以及更多。你可以在这里浏览这份列表，也可以选用 Vectoree 作为后端来运行某个模板。
 
 博客（关于 Agent、模型与网关的观点笔记）：[blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
