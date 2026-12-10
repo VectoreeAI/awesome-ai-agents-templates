@@ -3,7 +3,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Templates](https://img.shields.io/badge/templates-116-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+[![Templates](https://img.shields.io/badge/templates-117-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
 
 [![精选 AI Agent 模板](assets/banner-zh.png)](#templates)
 
@@ -31,6 +31,7 @@
 
 ## 最近收录
 
+- [Page Agent](#page-agent) · 2026-12-10
 - [Munder Difflin](#munder-difflin) · 2026-12-07
 - [Horizon](#horizon) · 2026-12-04
 - [Postiz](#postiz) · 2026-12-04
@@ -38,7 +39,6 @@
 - [Toonflow](#toonflow) · 2026-12-03
 - [AutoClip](#autoclip) · 2026-12-02
 - [OpenWorker](#openworker) · 2026-12-02
-- [LearnHarness](#learnharness) · 2026-12-01
 
 <a id="templates"></a>
 
@@ -53,7 +53,7 @@
 - [工作流与自动化](#工作流与自动化) (3)
 - [RAG 与知识库](#rag-与知识库) (9)
 - [研究与简报](#研究与简报) (3)
-- [浏览器 Agent](#浏览器-agent) (3)
+- [浏览器 Agent](#浏览器-agent) (4)
 - [语音](#语音) (2)
 - [视频与媒体](#视频与媒体) (6)
 - [设计与办公](#设计与办公) (3)
@@ -624,6 +624,12 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 ### Magentic-UI
 
 微软的实验性人在回路 Agent，可在浏览器与本地文件系统上工作（现名 MagenticLite），基于 [microsoft/magentic-ui](https://github.com/microsoft/magentic-ui)。
+
+---
+
+### Page Agent
+
+运行在网页内的 JavaScript GUI Agent，一行脚本即可嵌入页面，用自然语言操作页面界面，基于 [alibaba/page-agent](https://github.com/alibaba/page-agent)。
 
 ---
 
