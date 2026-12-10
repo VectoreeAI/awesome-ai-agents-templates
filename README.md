@@ -3,7 +3,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Templates](https://img.shields.io/badge/templates-116-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+[![Templates](https://img.shields.io/badge/templates-117-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
 
 [![Awesome AI Agent Templates](assets/banner-en.png)](#templates)
 
@@ -31,6 +31,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 ## Recently Added
 
+- [Page Agent](#page-agent) · 2026-12-10
 - [Munder Difflin](#munder-difflin) · 2026-12-07
 - [Horizon](#horizon) · 2026-12-04
 - [Postiz](#postiz) · 2026-12-04
@@ -38,7 +39,6 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Toonflow](#toonflow) · 2026-12-03
 - [AutoClip](#autoclip) · 2026-12-02
 - [OpenWorker](#openworker) · 2026-12-02
-- [LearnHarness](#learnharness) · 2026-12-01
 
 <a id="templates"></a>
 
@@ -53,7 +53,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Workflow and Automation](#workflow-and-automation) (3)
 - [RAG and Knowledge](#rag-and-knowledge) (9)
 - [Research and Briefing](#research-and-briefing) (3)
-- [Browser Agents](#browser-agents) (3)
+- [Browser Agents](#browser-agents) (4)
 - [Voice](#voice) (2)
 - [Video and Media](#video-and-media) (6)
 - [Design and Office](#design-and-office) (3)
@@ -624,6 +624,12 @@ Upstream license is AGPL-3.0.
 ### Magentic-UI
 
 Microsoft's experimental human-in-the-loop agent that works across the browser and local file system (now called MagenticLite) based on [microsoft/magentic-ui](https://github.com/microsoft/magentic-ui).
+
+---
+
+### Page Agent
+
+In-page JavaScript GUI agent that is embedded in a web page with one script and controls the page's interface with natural language based on [alibaba/page-agent](https://github.com/alibaba/page-agent).
 
 ---
 

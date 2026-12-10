@@ -1,0 +1,14 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Page Agent
+category: Browser Agents
+repo: alibaba/page-agent
+description:
+  en: In-page JavaScript GUI agent that is embedded in a web page with one script and controls the page's interface with natural language
+  zh: 运行在网页内的 JavaScript GUI Agent，一行脚本即可嵌入页面，用自然语言操作页面界面
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates
