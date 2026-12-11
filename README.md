@@ -9,7 +9,7 @@
 
 English | [中文](README.zh.md)
 
-**3-minute start** — people star things they can clone and run in minutes, not link dumps or half-finished concepts.
+**3-minute start** — Pick a template below and run it, or jump to a category.
 
 - Run with Vectoree: [docs.vectoree.ai/templates](https://docs.vectoree.ai/templates) · [Vectoree Starter](#vectoree-starter)
 - Cursor / Claude Code / MCP examples in this list: [T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
