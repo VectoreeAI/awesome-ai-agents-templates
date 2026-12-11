@@ -9,7 +9,7 @@
 
 [English](README.md) | 中文
 
-**3 分钟上手** — 真正愿意点 Star 的，往往是 clone 下来几分钟就能跑通的项目，而不是一堆链接或半成品概念。
+**3 分钟上手** — 从下面挑一个模板跑起来，或者直接进某个分类。
 
 - 用 Vectoree 跑起来：[docs.vectoree.ai/templates](https://docs.vectoree.ai/templates) · [Vectoree Starter](#vectoree-starter)
 - 本列表里贴合 Cursor / Claude Code / MCP 的可跑条目：[T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
