@@ -3,7 +3,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Templates](https://img.shields.io/badge/templates-117-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+[![Templates](https://img.shields.io/badge/templates-119-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
 
 [![精选 AI Agent 模板](assets/banner-zh.png)](#templates)
 
@@ -31,14 +31,14 @@
 
 ## 最近收录
 
+- [AiToEarn](#aitoearn) · 2026-12-11
+- [Onlook](#onlook) · 2026-12-11
 - [Page Agent](#page-agent) · 2026-12-10
 - [Munder Difflin](#munder-difflin) · 2026-12-07
 - [Horizon](#horizon) · 2026-12-04
 - [Postiz](#postiz) · 2026-12-04
 - [NanoClaw](#nanoclaw) · 2026-12-03
 - [Toonflow](#toonflow) · 2026-12-03
-- [AutoClip](#autoclip) · 2026-12-02
-- [OpenWorker](#openworker) · 2026-12-02
 
 <a id="templates"></a>
 
@@ -56,14 +56,14 @@
 - [浏览器 Agent](#浏览器-agent) (4)
 - [语音](#语音) (2)
 - [视频与媒体](#视频与媒体) (6)
-- [设计与办公](#设计与办公) (3)
+- [设计与办公](#设计与办公) (4)
 - [团队工作区](#团队工作区) (6)
 - [模型网关](#模型网关) (2)
 - [金融与交易](#金融与交易) (3)
 - [教育](#教育) (3)
 - [安全](#安全) (1)
 - [职业](#职业) (1)
-- [社交与排期](#社交与排期) (1)
+- [社交与排期](#社交与排期) (2)
 - [通用 Agent](#通用-agent) (3)
 - [入门](#入门) (1)
 
@@ -707,6 +707,12 @@ AI 绘图应用与 MCP 服务器，可通过对话在 Web 和桌面上创建、�
 
 ---
 
+### Onlook
+
+本地优先的桌面编辑器，打开电脑上的 Git 仓库并运行其开发服务器，在画布上展示实时应用以进行可视化设计，由接入的 Claude Code 或 ChatGPT/Codex Agent 修改项目代码，基于 [onlook-dev/onlook](https://github.com/onlook-dev/onlook)。
+
+---
+
 ## 团队工作区
 
 ### Paperclip
@@ -828,6 +834,12 @@ YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://git
 可自托管的社交媒体管理平台，用于排期、自动化与分析帖子，带有 Smart Agent 以及 MCP 和 CLI，可用 Docker 运行，基于 [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)。
 
 上游许可证为 AGPL-3.0。
+
+---
+
+### AiToEarn
+
+AI 内容营销 Agent，可生成视频与图文内容，排期并发布到国内外社交平台，并提供 MCP 工具，可用 Docker Compose 自托管，基于 [yikart/AiToEarn](https://github.com/yikart/AiToEarn)。
 
 ---
 

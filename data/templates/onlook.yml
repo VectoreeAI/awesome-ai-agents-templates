@@ -1,0 +1,14 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Onlook
+category: Design and Office
+repo: onlook-dev/onlook
+description:
+  en: Local-first desktop editor that opens a Git repository on your computer, runs its dev server, and shows the live app on a canvas for visual design, with a connected Claude Code or ChatGPT/Codex agent editing the project's code
+  zh: 本地优先的桌面编辑器，打开电脑上的 Git 仓库并运行其开发服务器，在画布上展示实时应用以进行可视化设计，由接入的 Claude Code 或 ChatGPT/Codex Agent 修改项目代码
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates
