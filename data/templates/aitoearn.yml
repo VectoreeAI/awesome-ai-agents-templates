@@ -1,0 +1,14 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: AiToEarn
+category: Social and Scheduling
+repo: yikart/AiToEarn
+description:
+  en: AI content marketing agent that generates video and image posts, schedules and publishes them to Chinese and international social platforms, and can be used through MCP or self-hosted with Docker Compose
+  zh: AI 内容营销 Agent，可生成视频与图文内容，排期并发布到国内外社交平台，并提供 MCP 工具，可用 Docker Compose 自托管
+tags:
+- AI
+- Functions
+vectoree:
+  en: Vectoree provides the backend for model serving and related agent capabilities.
+  zh: Vectoree 提供模型服务及相关 Agent 能力的后端。
+get_started: https://vectoree.ai/dashboard/templates

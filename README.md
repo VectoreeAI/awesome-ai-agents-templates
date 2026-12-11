@@ -3,7 +3,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Templates](https://img.shields.io/badge/templates-117-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+[![Templates](https://img.shields.io/badge/templates-119-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
 
 [![Awesome AI Agent Templates](assets/banner-en.png)](#templates)
 
@@ -31,14 +31,14 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 ## Recently Added
 
+- [AiToEarn](#aitoearn) · 2026-12-11
+- [Onlook](#onlook) · 2026-12-11
 - [Page Agent](#page-agent) · 2026-12-10
 - [Munder Difflin](#munder-difflin) · 2026-12-07
 - [Horizon](#horizon) · 2026-12-04
 - [Postiz](#postiz) · 2026-12-04
 - [NanoClaw](#nanoclaw) · 2026-12-03
 - [Toonflow](#toonflow) · 2026-12-03
-- [AutoClip](#autoclip) · 2026-12-02
-- [OpenWorker](#openworker) · 2026-12-02
 
 <a id="templates"></a>
 
@@ -56,14 +56,14 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Browser Agents](#browser-agents) (4)
 - [Voice](#voice) (2)
 - [Video and Media](#video-and-media) (6)
-- [Design and Office](#design-and-office) (3)
+- [Design and Office](#design-and-office) (4)
 - [Team Workspaces](#team-workspaces) (6)
 - [Model Gateways](#model-gateways) (2)
 - [Finance and Trading](#finance-and-trading) (3)
 - [Education](#education) (3)
 - [Security](#security) (1)
 - [Career](#career) (1)
-- [Social and Scheduling](#social-and-scheduling) (1)
+- [Social and Scheduling](#social-and-scheduling) (2)
 - [General Agents](#general-agents) (3)
 - [Getting Started](#getting-started) (1)
 
@@ -707,6 +707,12 @@ AI diagramming app and MCP server that creates and edits draw.io flowcharts and 
 
 ---
 
+### Onlook
+
+Local-first desktop editor that opens a Git repository on your computer, runs its dev server, and shows the live app on a canvas for visual design, with a connected Claude Code or ChatGPT/Codex agent editing the project's code based on [onlook-dev/onlook](https://github.com/onlook-dev/onlook).
+
+---
+
 ## Team Workspaces
 
 ### Paperclip
@@ -828,6 +834,12 @@ Open-source job search agent that scans listings, scores jobs against a resume, 
 Self-hosted social media management platform for scheduling, automating, and analyzing posts, with a Smart Agent plus MCP and CLI, that you can run with Docker based on [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app).
 
 Upstream license is AGPL-3.0.
+
+---
+
+### AiToEarn
+
+AI content marketing agent that generates video and image posts, schedules and publishes them to Chinese and international social platforms, and can be used through MCP or self-hosted with Docker Compose based on [yikart/AiToEarn](https://github.com/yikart/AiToEarn).
 
 ---
 
