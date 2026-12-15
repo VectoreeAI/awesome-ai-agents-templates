@@ -1,0 +1,16 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: TrendRadar
+category: Research and Briefing
+repo: sansan0/TrendRadar
+description:
+  en: Trend monitor that filters trending topics and RSS feeds by keyword or AI and sends scheduled alerts
+  zh: 用关键词或 AI 筛选多平台热榜和 RSS 订阅内容、定时推送提醒的热点监测工具
+license_line:
+  en: Upstream license is GPL-3.0.
+  zh: 上游许可证为 GPL-3.0。
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Presenton
+category: Design and Office
+repo: presenton/presenton
+description:
+  en: AI presentation generator that turns prompts or documents into slide decks and exports editable PowerPoint files or PDFs
+  zh: AI 演示稿生成工具，可将提示词或文档转成可编辑的 PowerPoint 演示稿或 PDF
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

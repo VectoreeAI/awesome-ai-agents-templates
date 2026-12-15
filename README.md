@@ -3,13 +3,13 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-119-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-122-blue)](#templates)
 
 [![Awesome AI Agent Templates](assets/banner-en.png)](#templates)
 
 English | [中文](README.zh.md)
 
-[Browse 119 AI agent projects across 22 categories](#templates), from coding and research to document Q&A and video.
+[Browse 122 AI agent projects across 22 categories](#templates), from coding and research to document Q&A and video.
 
 **Start with one of 6 Vectoree templates** or explore the original source code.
 
@@ -56,14 +56,14 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 ## Recently Added
 
+- [Data Formulator](#data-formulator) · 2026-12-15
+- [Presenton](#presenton) · 2026-12-15
+- [TrendRadar](#trendradar) · 2026-12-15
 - [AiToEarn](#aitoearn) · 2026-12-11
 - [Onlook](#onlook) · 2026-12-11
 - [Page Agent](#page-agent) · 2026-12-10
 - [Munder Difflin](#munder-difflin) · 2026-12-07
 - [Horizon](#horizon) · 2026-12-04
-- [Postiz](#postiz) · 2026-12-04
-- [NanoClaw](#nanoclaw) · 2026-12-03
-- [Toonflow](#toonflow) · 2026-12-03
 
 <a id="templates"></a>
 
@@ -77,11 +77,11 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Agent Platforms](#agent-platforms) (10)
 - [Workflow and Automation](#workflow-and-automation) (3)
 - [RAG and Knowledge](#rag-and-knowledge) (9)
-- [Research and Briefing](#research-and-briefing) (3)
+- [Research and Briefing](#research-and-briefing) (4)
 - [Browser Agents](#browser-agents) (4)
 - [Voice](#voice) (2)
 - [Video and Media](#video-and-media) (6)
-- [Design and Office](#design-and-office) (4)
+- [Design and Office](#design-and-office) (6)
 - [Team Workspaces](#team-workspaces) (6)
 - [Model Gateways](#model-gateways) (2)
 - [Finance and Trading](#finance-and-trading) (3)
@@ -632,6 +632,14 @@ Open-source AI news radar that collects sources by interest, deduplicates them, 
 
 ---
 
+### TrendRadar
+
+Trend monitor that filters trending topics and RSS feeds by keyword or AI and sends scheduled alerts based on [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar).
+
+Upstream license is GPL-3.0.
+
+---
+
 ## Browser Agents
 
 ### Browser Use
@@ -734,9 +742,21 @@ AI diagramming app and MCP server that creates and edits draw.io flowcharts and 
 
 ---
 
+### Data Formulator
+
+AI data analysis workspace for asking questions about tables, comparing charts and sharing reports based on [microsoft/data-formulator](https://github.com/microsoft/data-formulator).
+
+---
+
 ### Onlook
 
 Local-first desktop editor that opens a Git repository on your computer, runs its dev server, and shows the live app on a canvas for visual design, with a connected Claude Code or ChatGPT/Codex agent editing the project's code based on [onlook-dev/onlook](https://github.com/onlook-dev/onlook).
+
+---
+
+### Presenton
+
+AI presentation generator that turns prompts or documents into slide decks and exports editable PowerPoint files or PDFs based on [presenton/presenton](https://github.com/presenton/presenton).
 
 ---
 

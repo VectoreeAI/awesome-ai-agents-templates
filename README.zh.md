@@ -3,13 +3,13 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-119-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-122-blue)](#templates)
 
 [![精选 AI Agent 模板](assets/banner-zh.png)](#templates)
 
 [English](README.md) | 中文
 
-[浏览全部 119 个 AI Agent 项目](#templates)，涵盖编程、调研、文档问答、视频创作等 22 个分类。
+[浏览全部 122 个 AI Agent 项目](#templates)，涵盖编程、调研、文档问答、视频创作等 22 个分类。
 
 其中 **6 个项目有 Vectoree 适配版**，也可以直接查看上游源码。
 
@@ -56,14 +56,14 @@ npm run dev
 
 ## 最近收录
 
+- [Data Formulator](#data-formulator) · 2026-12-15
+- [Presenton](#presenton) · 2026-12-15
+- [TrendRadar](#trendradar) · 2026-12-15
 - [AiToEarn](#aitoearn) · 2026-12-11
 - [Onlook](#onlook) · 2026-12-11
 - [Page Agent](#page-agent) · 2026-12-10
 - [Munder Difflin](#munder-difflin) · 2026-12-07
 - [Horizon](#horizon) · 2026-12-04
-- [Postiz](#postiz) · 2026-12-04
-- [NanoClaw](#nanoclaw) · 2026-12-03
-- [Toonflow](#toonflow) · 2026-12-03
 
 <a id="templates"></a>
 
@@ -77,11 +77,11 @@ npm run dev
 - [Agent 平台](#agent-平台) (10)
 - [工作流与自动化](#工作流与自动化) (3)
 - [RAG 与知识库](#rag-与知识库) (9)
-- [研究与简报](#研究与简报) (3)
+- [研究与简报](#研究与简报) (4)
 - [浏览器 Agent](#浏览器-agent) (4)
 - [语音](#语音) (2)
 - [视频与媒体](#视频与媒体) (6)
-- [设计与办公](#设计与办公) (4)
+- [设计与办公](#设计与办公) (6)
 - [团队工作区](#团队工作区) (6)
 - [模型网关](#模型网关) (2)
 - [金融与交易](#金融与交易) (3)
@@ -632,6 +632,14 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ---
 
+### TrendRadar
+
+用关键词或 AI 筛选多平台热榜和 RSS 订阅内容、定时推送提醒的热点监测工具，基于 [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar)。
+
+上游许可证为 GPL-3.0。
+
+---
+
 ## 浏览器 Agent
 
 ### Browser Use
@@ -734,9 +742,21 @@ AI 绘图应用与 MCP 服务器，可通过对话在 Web 和桌面上创建、�
 
 ---
 
+### Data Formulator
+
+支持用自然语言查询表格数据、对比图表和分享报告的 AI 数据分析工作区，基于 [microsoft/data-formulator](https://github.com/microsoft/data-formulator)。
+
+---
+
 ### Onlook
 
 本地优先的桌面编辑器，打开电脑上的 Git 仓库并运行其开发服务器，在画布上展示实时应用以进行可视化设计，由接入的 Claude Code 或 ChatGPT/Codex Agent 修改项目代码，基于 [onlook-dev/onlook](https://github.com/onlook-dev/onlook)。
+
+---
+
+### Presenton
+
+AI 演示稿生成工具，可将提示词或文档转成可编辑的 PowerPoint 演示稿或 PDF，基于 [presenton/presenton](https://github.com/presenton/presenton)。
 
 ---
 
