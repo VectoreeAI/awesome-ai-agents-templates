@@ -73,6 +73,7 @@ ENTRY_KEYS = {
     "category",
     "order",
     "repo",
+    "edition",
     "description",
     "license_line",
     "note",
@@ -251,6 +252,7 @@ def validate_entries(entries: list[dict]) -> list[str]:
     problems = license_rule_self_check()
     seen_names: dict[str, str] = {}
     seen_slugs: dict[str, str] = {}
+    edition_slugs: set[str] = set()
     for entry in entries:
         at = entry.get("file", "(unknown)")
         extra = [k for k in entry if k not in ENTRY_KEYS]
@@ -301,9 +303,28 @@ def validate_entries(entries: list[dict]) -> list[str]:
                 except ValueError:
                     problems.append(f"{at}: 'added' is not a real calendar date")
         repo = entry.get("repo")
-        if repo is not None:
-            if not isinstance(repo, str) or not REPO_RE.fullmatch(repo):
-                problems.append(f"{at}: 'repo' must be owner/repo (got {repo!r})")
+        if not isinstance(repo, str) or not REPO_RE.fullmatch(repo):
+            problems.append(f"{at}: 'repo' must be owner/repo (got {repo!r})")
+        if "edition" in entry:
+            edition = entry["edition"]
+            if not isinstance(edition, dict) or set(edition) != {"slug", "order", "task"}:
+                problems.append(f"{at}: 'edition' must contain slug, order and task")
+            else:
+                page = edition["slug"]
+                if not isinstance(page, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", page):
+                    problems.append(f"{at}: invalid edition.slug")
+                elif page in edition_slugs:
+                    problems.append(f"{at}: duplicate edition.slug {page!r}")
+                else:
+                    edition_slugs.add(page)
+                if not is_int(edition["order"]) or edition["order"] < 1:
+                    problems.append(f"{at}: edition.order must be a positive integer")
+                task = edition["task"]
+                if not isinstance(task, dict) or set(task) != LOCALE_KEYS or any(
+                    not isinstance(s, str) or not s.strip() or re.search(r"[\r\n|]", s)
+                    for s in task.values()
+                ):
+                    problems.append(f"{at}: edition.task needs single-line en and zh labels without pipes")
         problems.extend(_locale_block(entry, "description", require_en=True))
         description = entry.get("description") if isinstance(entry.get("description"), dict) else {}
         for loc, text in description.items():
@@ -385,14 +406,12 @@ def entries_by_category(entries: list[dict]) -> list[tuple[str, list[dict]]]:
 
 def _description_line(entry: dict, lang: str) -> str:
     description = entry["description"]
-    repo = entry.get("repo")
+    repo = entry["repo"]
     if lang == "zh" and not description.get("zh"):
         # Maintainer fills description.zh later. Keep the English sentence,
         # including its "based on" ending, so the claim is not dropped.
         return _description_line(entry, "en")
     text = description["zh"] if lang == "zh" else description["en"]
-    if not repo:
-        return text
     if lang == "zh" and description.get("zh"):
         return f"{text}，基于 [{repo}](https://github.com/{repo})。"
     if lang == "en":
@@ -425,6 +444,17 @@ def render_body(entries: list[dict], lang: str) -> str:
     for category, rows in entries_by_category(entries):
         heading = category if lang == "en" else CATEGORY_ZH[category]
         cards = "\n\n".join(render_card(row, lang) for row in rows)
+        if category == "RAG and Knowledge" and {"RAGFlow", "AnythingLLM", "FastGPT"} <= {r["name"] for r in rows}:
+            guide = (
+                "Start with [RAGFlow](#ragflow) for complex documents and citations, "
+                "[AnythingLLM](#anythingllm) for a local-first workspace, or "
+                "[FastGPT](#fastgpt) to build visual workflows around a knowledge base."
+                if lang == "en" else
+                "需要解析复杂文档、核对引用，先看 [RAGFlow](#ragflow)；"
+                "想在本地管理知识库，先看 [AnythingLLM](#anythingllm)；"
+                "想把知识库接入可视化工作流，先看 [FastGPT](#fastgpt)。"
+            )
+            cards = f"{guide}\n\n{cards}"
         sections.append(f"## {heading}\n\n{cards}")
     return "\n\n".join(sections)
 
@@ -555,29 +585,68 @@ Other curated lists in the same neighborhood — agents, skills, and templates p
 - [kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) — LLM Agent 与多智能体框架"""
 
 
-def _three_minute_start(lang: str) -> str:
-    """Compact first-screen block under the banner. Not a full Getting Started move."""
-    if lang == "en":
-        return (
-            "**3-minute start** — Pick a template below and run it, or jump to a category.\n\n"
-            "- Run with Vectoree: [docs.vectoree.ai/templates](https://docs.vectoree.ai/templates) "
-            "· [Vectoree Starter](#vectoree-starter)\n"
-            "- Cursor / Claude Code / MCP examples in this list: [T3 Code](#t3-code) "
-            "· [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)"
-        )
-    return (
-        "**3 分钟上手** — 从下面挑一个模板跑起来，或者直接进某个分类。\n\n"
-        "- 用 Vectoree 跑起来：[docs.vectoree.ai/templates](https://docs.vectoree.ai/templates) "
-        "· [Vectoree Starter](#vectoree-starter)\n"
-        "- 本列表里贴合 Cursor / Claude Code / MCP 的可跑条目：[T3 Code](#t3-code) "
-        "· [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)"
+def _quickstart(entries: list[dict], lang: str) -> str:
+    editions = sorted(
+        (e for e in entries if "edition" in e),
+        key=lambda e: (e["edition"]["order"], e["name"]),
     )
+    categories = len(entries_by_category(entries))
+    if lang == "en":
+        intro = f"[Browse {len(entries)} AI agent projects across {categories} categories](#templates), from coding and research to document Q&A and video."
+        heading = f"**Start with one of {len(editions)} Vectoree templates** or explore the original source code."
+        columns = "| I want to… | Vectoree edition | Upstream source |"
+    else:
+        intro = f"[浏览全部 {len(entries)} 个 AI Agent 项目](#templates)，涵盖编程、调研、文档问答、视频创作等 {categories} 个分类。"
+        heading = f"其中 **{len(editions)} 个项目有 Vectoree 适配版**，也可以直接查看上游源码。"
+        columns = "| 我想做什么 | Vectoree 适配版 | 上游源码 |"
+    if not editions:
+        return intro
+    lines = [intro, "", heading, "", columns, "| --- | --- | --- |"]
+    for entry in editions:
+        edition = entry["edition"]
+        slug = edition["slug"]
+        url = (
+            f"https://vectoree.ai/templates/{slug}?utm_source=github&utm_medium=referral"
+            f"&utm_campaign=awesome_ai_agents&utm_content=readme_{lang}_{slug}"
+        )
+        repo = entry["repo"]
+        lines.append(
+            f"| {edition['task'][lang]} | [{entry['name']}]({url}) | [{repo}](https://github.com/{repo}) |"
+        )
+    if any(e["repo"] == "VectoreeAI/vectoree-starter" for e in editions):
+        summary = "Run Vectoree Starter locally" if lang == "en" else "在本地运行 Vectoree Starter"
+        requirements = (
+            "You'll need Git, Node.js 20+ and a Vectoree account with a project."
+            if lang == "en" else "准备好 Git、Node.js 20+ 和一个已创建项目的 Vectoree 账号。"
+        )
+        steps = (
+            "1. Open `http://127.0.0.1:5173`, sign in to Vectoree and select **Link** for your project.\n"
+            "2. Sign up or sign in to the local app. Ask `What is 12 × 7?` and look for `84` in the reply."
+            if lang == "en" else
+            "1. 打开 `http://127.0.0.1:5173`，登录 Vectoree，选中项目并点击 **Link**。\n"
+            "2. 在本地应用中注册或登录，发送 `12 × 7 等于多少？`，检查回复中是否包含 `84`。"
+        )
+        lines.extend(["", f"""<details>
+<summary>{summary}</summary>
+
+{requirements}
+
+```sh
+git clone https://github.com/VectoreeAI/vectoree-starter.git
+cd vectoree-starter
+npm install
+npm run dev
+```
+
+{steps}
+
+</details>"""])
+    return "\n".join(lines)
 
 
-def _front(lang: str, count: int, toc: str, recently: str) -> str:
+def _front(lang: str, entries: list[dict], toc: str, recently: str) -> str:
     badge = (
-        f"[![Templates](https://img.shields.io/badge/templates-{count}-blue)]"
-        "(https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)"
+        f"[![Projects](https://img.shields.io/badge/projects-{len(entries)}-blue)](#templates)"
     )
     badges = "\n".join(
         [
@@ -587,7 +656,7 @@ def _front(lang: str, count: int, toc: str, recently: str) -> str:
             badge,
         ]
     )
-    three = _three_minute_start(lang)
+    quickstart = _quickstart(entries, lang)
     if lang == "en":
         return f"""# Awesome AI Agent Templates
 
@@ -597,11 +666,11 @@ def _front(lang: str, count: int, toc: str, recently: str) -> str:
 
 English | [中文](README.zh.md)
 
-{three}
+{quickstart}
 
-A curated collection of open-source AI agent templates for developers, drawn from projects people already use and grouped by what they do — coding, RAG, desktop cowork, video, and more. You can browse the list here, and optionally run a template with Vectoree as the backend.
+[Connect a template with Cursor, Claude Code or Codex](https://docs.vectoree.ai/templates) · [Compare RAG tools](#rag-and-knowledge)
 
-Blog (opinionated notes on agents, models, gateways): [blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
+Coding agent and MCP examples: [T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
 
 A listing is not a security review. Read the upstream repository before you deploy one.
 
@@ -630,11 +699,11 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 [English](README.md) | 中文
 
-{three}
+{quickstart}
 
-面向开发者精选的开源 AI Agent 模板，来自人们已经在用的项目，并按它们实际做的事分组：编程、RAG、桌面协作、视频，以及更多。你可以在这里浏览这份列表，也可以选用 Vectoree 作为后端来运行某个模板。
+[用 Cursor、Claude Code 或 Codex 接入模板](https://docs.vectoree.ai/templates) · [如何选择 RAG 工具](#rag-与知识库)
 
-博客（关于 Agent、模型与网关的观点笔记）：[blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
+编程 Agent 与 MCP 示例：[T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
 
 收录不是安全审查。部署之前请先阅读上游仓库。
 
@@ -671,6 +740,8 @@ Read [contributing.md](contributing.md) first. It is the maintenance guide for t
 
 Official starter docs are at [docs.vectoree.ai/templates](https://docs.vectoree.ai/templates). Templates in the dashboard are at [vectoree.ai/dashboard/templates](https://vectoree.ai/dashboard/templates).
 
+Blog: [blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
+
 ## Disclaimer
 
 A listing is not a quality ranking, not a security review, and not permanent. These templates are third-party projects. Read the upstream repository before you deploy one.
@@ -693,6 +764,8 @@ Listed projects may show a badge that points back at this list:
 
 官方入门文档在 [docs.vectoree.ai/templates](https://docs.vectoree.ai/templates)。控制台里的模板在 [vectoree.ai/dashboard/templates](https://vectoree.ai/dashboard/templates)。
 
+博客：[blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
+
 ## 声明
 
 收录不是质量排名，不是安全审查，也不是永久资格。这些模板是第三方项目。部署之前请先阅读上游仓库。
@@ -706,10 +779,9 @@ Listed projects may show a badge that points back at this list:
 
 
 def render_readme(entries: list[dict], lang: str) -> str:
-    count = len(entries)
     toc = render_toc(entries, lang)
     recently = render_recently_added(entries, lang).rstrip("\n")
-    front = _front(lang, count, toc, recently).rstrip("\n")
+    front = _front(lang, entries, toc, recently).rstrip("\n")
     body = render_body(entries, lang)
     related = render_related_lists(lang).rstrip("\n")
     back = _back(lang).rstrip("\n")
@@ -748,6 +820,8 @@ def dump_entry(entry: dict) -> str:
         doc["order"] = entry["order"]
     if entry.get("repo"):
         doc["repo"] = entry["repo"]
+    if "edition" in entry:
+        doc["edition"] = entry["edition"]
     if entry.get("added"):
         doc["added"] = entry["added"]
     doc["description"] = {k: v for k, v in entry["description"].items() if k in LOCALE_KEYS}

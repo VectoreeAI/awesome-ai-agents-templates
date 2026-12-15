@@ -2,9 +2,16 @@
 name: LibreChat
 category: Chat and Web UI
 order: 1
+repo: danny-avila/LibreChat
+edition:
+  slug: librechat
+  order: 4
+  task:
+    en: Self-host a chat interface
+    zh: 自托管多模型聊天界面
 description:
-  en: Self-hosted ChatGPT-style UI — connect its AI backend, auth, and storage to Vectoree.
-  zh: 可自托管的 ChatGPT 风格界面——将其 AI 后端、身份认证与存储接到 Vectoree。
+  en: Self-hosted chat interface for multiple model providers
+  zh: 支持多家模型提供商的自托管聊天界面
 tags:
 - AI
 - Auth

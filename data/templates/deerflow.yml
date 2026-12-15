@@ -2,9 +2,16 @@
 name: DeerFlow
 category: General Agents
 order: 1
+repo: bytedance/deer-flow
+edition:
+  slug: deer-flow
+  order: 3
+  task:
+    en: Run a multi-step research project
+    zh: 把一项调研拆成多个步骤执行
 description:
-  en: Long-horizon super agent harness for research, coding, and creation, with Vectoree as the backend.
-  zh: 面向研究、编程与创作的长程超级 Agent 框架，并以 Vectoree 作为后端。
+  en: Multi-agent framework for research, coding and content creation
+  zh: 面向调研、编程和内容创作的多 Agent 框架
 tags:
 - AI
 - Functions

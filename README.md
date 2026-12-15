@@ -3,20 +3,45 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Templates](https://img.shields.io/badge/templates-119-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+[![Projects](https://img.shields.io/badge/projects-119-blue)](#templates)
 
 [![Awesome AI Agent Templates](assets/banner-en.png)](#templates)
 
 English | [中文](README.zh.md)
 
-**3-minute start** — Pick a template below and run it, or jump to a category.
+[Browse 119 AI agent projects across 22 categories](#templates), from coding and research to document Q&A and video.
 
-- Run with Vectoree: [docs.vectoree.ai/templates](https://docs.vectoree.ai/templates) · [Vectoree Starter](#vectoree-starter)
-- Cursor / Claude Code / MCP examples in this list: [T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
+**Start with one of 6 Vectoree templates** or explore the original source code.
 
-A curated collection of open-source AI agent templates for developers, drawn from projects people already use and grouped by what they do — coding, RAG, desktop cowork, video, and more. You can browse the list here, and optionally run a template with Vectoree as the backend.
+| I want to… | Vectoree edition | Upstream source |
+| --- | --- | --- |
+| Build a chat app with sign-in | [Vectoree Starter](https://vectoree.ai/templates/vectoree-starter?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_vectoree-starter) | [VectoreeAI/vectoree-starter](https://github.com/VectoreeAI/vectoree-starter) |
+| Answer questions using your documents | [RAGFlow](https://vectoree.ai/templates/ragflow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_ragflow) | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) |
+| Run a multi-step research project | [DeerFlow](https://vectoree.ai/templates/deer-flow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_deer-flow) | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) |
+| Self-host a chat interface | [LibreChat](https://vectoree.ai/templates/librechat?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_librechat) | [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat) |
+| Create an AI tutoring workspace | [DeepTutor](https://vectoree.ai/templates/deeptutor?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_deeptutor) | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
+| Build an agent in a visual editor | [Coze Studio](https://vectoree.ai/templates/coze-studio?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_coze-studio) | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) |
 
-Blog (opinionated notes on agents, models, gateways): [blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
+<details>
+<summary>Run Vectoree Starter locally</summary>
+
+You'll need Git, Node.js 20+ and a Vectoree account with a project.
+
+```sh
+git clone https://github.com/VectoreeAI/vectoree-starter.git
+cd vectoree-starter
+npm install
+npm run dev
+```
+
+1. Open `http://127.0.0.1:5173`, sign in to Vectoree and select **Link** for your project.
+2. Sign up or sign in to the local app. Ask `What is 12 × 7?` and look for `84` in the reply.
+
+</details>
+
+[Connect a template with Cursor, Claude Code or Codex](https://docs.vectoree.ai/templates) · [Compare RAG tools](#rag-and-knowledge)
+
+Coding agent and MCP examples: [T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
 
 A listing is not a security review. Read the upstream repository before you deploy one.
 
@@ -375,7 +400,7 @@ Self-hosted always-on personal assistant that runs each agent in its own contain
 
 ### LibreChat
 
-Self-hosted ChatGPT-style UI — connect its AI backend, auth, and storage to Vectoree.
+Self-hosted chat interface for multiple model providers based on [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat).
 
 ---
 
@@ -435,7 +460,7 @@ Upstream license is mixed: Apache-2.0 for the core, with the OpenMausBot Enterpr
 
 ### Coze Studio
 
-Visual no/low-code agent studio — power models, auth, and tools through Vectoree.
+Visual development environment for building agents and workflows based on [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio).
 
 ---
 
@@ -525,9 +550,11 @@ Official n8n starter kit for spinning up a local, self-hosted AI and automation 
 
 ## RAG and Knowledge
 
+Start with [RAGFlow](#ragflow) for complex documents and citations, [AnythingLLM](#anythingllm) for a local-first workspace, or [FastGPT](#fastgpt) to build visual workflows around a knowledge base.
+
 ### RAGFlow
 
-Open-source RAG engine for document understanding — replace model, search, DB, and storage with Vectoree.
+RAG engine for parsing complex documents and citing sources in answers based on [infiniflow/ragflow](https://github.com/infiniflow/ragflow).
 
 ---
 
@@ -847,7 +874,7 @@ AI content marketing agent that generates video and image posts, schedules and p
 
 ### DeerFlow
 
-Long-horizon super agent harness for research, coding, and creation, with Vectoree as the backend.
+Multi-agent framework for research, coding and content creation based on [bytedance/deer-flow](https://github.com/bytedance/deer-flow).
 
 ---
 
@@ -869,7 +896,7 @@ Upstream license is GPL-3.0.
 
 ### Vectoree Starter
 
-Official starter template for building AI agents on Vectoree ([docs](https://docs.vectoree.ai/templates)).
+Local chat app with user accounts, image uploads and conversation history based on [VectoreeAI/vectoree-starter](https://github.com/VectoreeAI/vectoree-starter).
 
 ---
 
@@ -896,6 +923,8 @@ Read [contributing.md](contributing.md) first. It is the maintenance guide for t
 [Vectoree](https://vectoree.ai/) provides infrastructure for building and running AI agents, including model access, authentication, database, storage, and other backend capabilities.
 
 Official starter docs are at [docs.vectoree.ai/templates](https://docs.vectoree.ai/templates). Templates in the dashboard are at [vectoree.ai/dashboard/templates](https://vectoree.ai/dashboard/templates).
+
+Blog: [blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
 
 ## Disclaimer
 
