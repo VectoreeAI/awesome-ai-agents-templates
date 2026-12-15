@@ -2,9 +2,16 @@
 name: Coze Studio
 category: Agent Platforms
 order: 1
+repo: coze-dev/coze-studio
+edition:
+  slug: coze-studio
+  order: 6
+  task:
+    en: Build an agent in a visual editor
+    zh: 用可视化编辑器搭建 Agent
 description:
-  en: Visual no/low-code agent studio — power models, auth, and tools through Vectoree.
-  zh: 可视化的无代码/低代码 Agent 工作室——通过 Vectoree 提供模型、身份认证与工具。
+  en: Visual development environment for building agents and workflows
+  zh: 用于搭建 Agent 和工作流的可视化开发环境
 tags:
 - AI
 - Auth

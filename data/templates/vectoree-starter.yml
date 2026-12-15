@@ -2,9 +2,16 @@
 name: Vectoree Starter
 category: Getting Started
 order: 1
+repo: VectoreeAI/vectoree-starter
+edition:
+  slug: vectoree-starter
+  order: 1
+  task:
+    en: Build a chat app with sign-in
+    zh: 搭建带登录功能的聊天应用
 description:
-  en: Official starter template for building AI agents on Vectoree ([docs](https://docs.vectoree.ai/templates)).
-  zh: 在 Vectoree 上构建 AI Agent 的官方入门模板（[文档](https://docs.vectoree.ai/templates)）。
+  en: Local chat app with user accounts, image uploads and conversation history
+  zh: 支持用户登录、上传图片和保存对话记录的本地聊天应用
 tags:
 - AI
 - Auth

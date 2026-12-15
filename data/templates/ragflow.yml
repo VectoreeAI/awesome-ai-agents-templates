@@ -2,9 +2,16 @@
 name: RAGFlow
 category: RAG and Knowledge
 order: 1
+repo: infiniflow/ragflow
+edition:
+  slug: ragflow
+  order: 2
+  task:
+    en: Answer questions using your documents
+    zh: 根据自己的文档回答问题
 description:
-  en: Open-source RAG engine for document understanding — replace model, search, DB, and storage with Vectoree.
-  zh: 面向文档理解的开源 RAG 引擎——用 Vectoree 替换模型、搜索、数据库与存储。
+  en: RAG engine for parsing complex documents and citing sources in answers
+  zh: 解析复杂文档并在回答中标注出处的 RAG 引擎
 tags:
 - AI
 - Database

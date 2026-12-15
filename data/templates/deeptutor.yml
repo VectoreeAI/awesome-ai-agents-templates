@@ -3,6 +3,12 @@ name: DeepTutor
 category: Education
 order: 1
 repo: HKUDS/DeepTutor
+edition:
+  slug: deeptutor
+  order: 5
+  task:
+    en: Create an AI tutoring workspace
+    zh: 搭建 AI 辅导工作区
 description:
   en: Agent-native AI tutoring workspace
   zh: 以 Agent 为核心的 AI 辅导工作区

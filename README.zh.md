@@ -3,20 +3,45 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Templates](https://img.shields.io/badge/templates-119-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+[![Projects](https://img.shields.io/badge/projects-119-blue)](#templates)
 
 [![精选 AI Agent 模板](assets/banner-zh.png)](#templates)
 
 [English](README.md) | 中文
 
-**3 分钟上手** — 从下面挑一个模板跑起来，或者直接进某个分类。
+[浏览全部 119 个 AI Agent 项目](#templates)，涵盖编程、调研、文档问答、视频创作等 22 个分类。
 
-- 用 Vectoree 跑起来：[docs.vectoree.ai/templates](https://docs.vectoree.ai/templates) · [Vectoree Starter](#vectoree-starter)
-- 本列表里贴合 Cursor / Claude Code / MCP 的可跑条目：[T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
+其中 **6 个项目有 Vectoree 适配版**，也可以直接查看上游源码。
 
-面向开发者精选的开源 AI Agent 模板，来自人们已经在用的项目，并按它们实际做的事分组：编程、RAG、桌面协作、视频，以及更多。你可以在这里浏览这份列表，也可以选用 Vectoree 作为后端来运行某个模板。
+| 我想做什么 | Vectoree 适配版 | 上游源码 |
+| --- | --- | --- |
+| 搭建带登录功能的聊天应用 | [Vectoree Starter](https://vectoree.ai/templates/vectoree-starter?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_vectoree-starter) | [VectoreeAI/vectoree-starter](https://github.com/VectoreeAI/vectoree-starter) |
+| 根据自己的文档回答问题 | [RAGFlow](https://vectoree.ai/templates/ragflow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_ragflow) | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) |
+| 把一项调研拆成多个步骤执行 | [DeerFlow](https://vectoree.ai/templates/deer-flow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_deer-flow) | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) |
+| 自托管多模型聊天界面 | [LibreChat](https://vectoree.ai/templates/librechat?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_librechat) | [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat) |
+| 搭建 AI 辅导工作区 | [DeepTutor](https://vectoree.ai/templates/deeptutor?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_deeptutor) | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
+| 用可视化编辑器搭建 Agent | [Coze Studio](https://vectoree.ai/templates/coze-studio?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_coze-studio) | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) |
 
-博客（关于 Agent、模型与网关的观点笔记）：[blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
+<details>
+<summary>在本地运行 Vectoree Starter</summary>
+
+准备好 Git、Node.js 20+ 和一个已创建项目的 Vectoree 账号。
+
+```sh
+git clone https://github.com/VectoreeAI/vectoree-starter.git
+cd vectoree-starter
+npm install
+npm run dev
+```
+
+1. 打开 `http://127.0.0.1:5173`，登录 Vectoree，选中项目并点击 **Link**。
+2. 在本地应用中注册或登录，发送 `12 × 7 等于多少？`，检查回复中是否包含 `84`。
+
+</details>
+
+[用 Cursor、Claude Code 或 Codex 接入模板](https://docs.vectoree.ai/templates) · [如何选择 RAG 工具](#rag-与知识库)
+
+编程 Agent 与 MCP 示例：[T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
 
 收录不是安全审查。部署之前请先阅读上游仓库。
 
@@ -375,7 +400,7 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### LibreChat
 
-可自托管的 ChatGPT 风格界面——将其 AI 后端、身份认证与存储接到 Vectoree。
+支持多家模型提供商的自托管聊天界面，基于 [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat)。
 
 ---
 
@@ -435,7 +460,7 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### Coze Studio
 
-可视化的无代码/低代码 Agent 工作室——通过 Vectoree 提供模型、身份认证与工具。
+用于搭建 Agent 和工作流的可视化开发环境，基于 [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio)。
 
 ---
 
@@ -525,9 +550,11 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ## RAG 与知识库
 
+需要解析复杂文档、核对引用，先看 [RAGFlow](#ragflow)；想在本地管理知识库，先看 [AnythingLLM](#anythingllm)；想把知识库接入可视化工作流，先看 [FastGPT](#fastgpt)。
+
 ### RAGFlow
 
-面向文档理解的开源 RAG 引擎——用 Vectoree 替换模型、搜索、数据库与存储。
+解析复杂文档并在回答中标注出处的 RAG 引擎，基于 [infiniflow/ragflow](https://github.com/infiniflow/ragflow)。
 
 ---
 
@@ -847,7 +874,7 @@ AI 内容营销 Agent，可生成视频与图文内容，排期并发布到国�
 
 ### DeerFlow
 
-面向研究、编程与创作的长程超级 Agent 框架，并以 Vectoree 作为后端。
+面向调研、编程和内容创作的多 Agent 框架，基于 [bytedance/deer-flow](https://github.com/bytedance/deer-flow)。
 
 ---
 
@@ -869,7 +896,7 @@ AI 内容营销 Agent，可生成视频与图文内容，排期并发布到国�
 
 ### Vectoree Starter
 
-在 Vectoree 上构建 AI Agent 的官方入门模板（[文档](https://docs.vectoree.ai/templates)）。
+支持用户登录、上传图片和保存对话记录的本地聊天应用，基于 [VectoreeAI/vectoree-starter](https://github.com/VectoreeAI/vectoree-starter)。
 
 ---
 
@@ -896,6 +923,8 @@ AI 内容营销 Agent，可生成视频与图文内容，排期并发布到国�
 [Vectoree](https://vectoree.ai/) 为构建和运行 AI Agent 提供基础设施，包括模型访问、身份认证、数据库、存储以及其他后端能力。
 
 官方入门文档在 [docs.vectoree.ai/templates](https://docs.vectoree.ai/templates)。控制台里的模板在 [vectoree.ai/dashboard/templates](https://vectoree.ai/dashboard/templates)。
+
+博客：[blog.vectoree.ai](https://blog.vectoree.ai) · [VectoreeAI/blog](https://github.com/VectoreeAI/blog)
 
 ## 声明
 
