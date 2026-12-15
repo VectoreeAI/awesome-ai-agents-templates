@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Data Formulator
+category: Design and Office
+repo: microsoft/data-formulator
+description:
+  en: AI data analysis workspace for asking questions about tables, comparing charts and sharing reports
+  zh: 支持用自然语言查询表格数据、对比图表和分享报告的 AI 数据分析工作区
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
