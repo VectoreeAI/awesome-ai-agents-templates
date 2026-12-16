@@ -3,13 +3,13 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-122-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-125-blue)](#templates)
 
 [![Awesome AI Agent Templates](assets/banner-en.png)](#templates)
 
 English | [中文](README.zh.md)
 
-[Browse 122 AI agent projects across 22 categories](#templates), from coding and research to document Q&A and video.
+[Browse 125 AI agent projects across 22 categories](#templates), from coding and research to document Q&A and video.
 
 **Start with one of 6 Vectoree templates** or explore the original source code.
 
@@ -56,14 +56,14 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 ## Recently Added
 
+- [Handy](#handy) · 2026-12-16
+- [Meetily](#meetily) · 2026-12-16
+- [Podcastfy](#podcastfy) · 2026-12-16
 - [Data Formulator](#data-formulator) · 2026-12-15
 - [Presenton](#presenton) · 2026-12-15
 - [TrendRadar](#trendradar) · 2026-12-15
 - [AiToEarn](#aitoearn) · 2026-12-11
 - [Onlook](#onlook) · 2026-12-11
-- [Page Agent](#page-agent) · 2026-12-10
-- [Munder Difflin](#munder-difflin) · 2026-12-07
-- [Horizon](#horizon) · 2026-12-04
 
 <a id="templates"></a>
 
@@ -79,7 +79,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [RAG and Knowledge](#rag-and-knowledge) (9)
 - [Research and Briefing](#research-and-briefing) (4)
 - [Browser Agents](#browser-agents) (4)
-- [Voice](#voice) (2)
+- [Voice](#voice) (5)
 - [Video and Media](#video-and-media) (6)
 - [Design and Office](#design-and-office) (6)
 - [Team Workspaces](#team-workspaces) (6)
@@ -679,6 +679,26 @@ Open-source framework for realtime voice and multimodal agents based on [pipecat
 ### Airi
 
 Self-hosted digital companion with real-time voice chat and cross-platform web, macOS, and Windows clients based on [moeru-ai/airi](https://github.com/moeru-ai/airi).
+
+---
+
+### Handy
+
+Desktop dictation app with a global shortcut, offline speech recognition and automatic text insertion into the active field based on [cjpais/Handy](https://github.com/cjpais/Handy).
+
+---
+
+### Meetily
+
+Meeting assistant with live on-device transcription and AI summaries of meetings or imported recordings based on [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily).
+
+---
+
+### Podcastfy
+
+Python toolkit for turning web pages, PDFs and images into conversational podcasts in multiple languages based on [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy).
+
+Upstream license is Apache-2.0; the maintainers request attribution in software that uses Podcastfy.
 
 ---
 

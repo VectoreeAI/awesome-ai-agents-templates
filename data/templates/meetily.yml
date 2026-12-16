@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Meetily
+category: Voice
+repo: Zackriya-Solutions/meetily
+description:
+  en: Meeting assistant with live on-device transcription and AI summaries of meetings or imported recordings
+  zh: 会议助手，可在本地实时转写会议语音，也能导入已有录音并生成会议摘要
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

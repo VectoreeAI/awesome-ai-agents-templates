@@ -3,13 +3,13 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-122-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-125-blue)](#templates)
 
 [![精选 AI Agent 模板](assets/banner-zh.png)](#templates)
 
 [English](README.md) | 中文
 
-[浏览全部 122 个 AI Agent 项目](#templates)，涵盖编程、调研、文档问答、视频创作等 22 个分类。
+[浏览全部 125 个 AI Agent 项目](#templates)，涵盖编程、调研、文档问答、视频创作等 22 个分类。
 
 其中 **6 个项目有 Vectoree 适配版**，也可以直接查看上游源码。
 
@@ -56,14 +56,14 @@ npm run dev
 
 ## 最近收录
 
+- [Handy](#handy) · 2026-12-16
+- [Meetily](#meetily) · 2026-12-16
+- [Podcastfy](#podcastfy) · 2026-12-16
 - [Data Formulator](#data-formulator) · 2026-12-15
 - [Presenton](#presenton) · 2026-12-15
 - [TrendRadar](#trendradar) · 2026-12-15
 - [AiToEarn](#aitoearn) · 2026-12-11
 - [Onlook](#onlook) · 2026-12-11
-- [Page Agent](#page-agent) · 2026-12-10
-- [Munder Difflin](#munder-difflin) · 2026-12-07
-- [Horizon](#horizon) · 2026-12-04
 
 <a id="templates"></a>
 
@@ -79,7 +79,7 @@ npm run dev
 - [RAG 与知识库](#rag-与知识库) (9)
 - [研究与简报](#研究与简报) (4)
 - [浏览器 Agent](#浏览器-agent) (4)
-- [语音](#语音) (2)
+- [语音](#语音) (5)
 - [视频与媒体](#视频与媒体) (6)
 - [设计与办公](#设计与办公) (6)
 - [团队工作区](#团队工作区) (6)
@@ -679,6 +679,26 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 ### Airi
 
 可自托管的数字伴侣，支持实时语音对话，并提供跨平台的 Web、macOS 与 Windows 客户端，基于 [moeru-ai/airi](https://github.com/moeru-ai/airi)。
+
+---
+
+### Handy
+
+桌面听写工具，按快捷键即可离线识别语音并将文字填入当前输入框，基于 [cjpais/Handy](https://github.com/cjpais/Handy)。
+
+---
+
+### Meetily
+
+会议助手，可在本地实时转写会议语音，也能导入已有录音并生成会议摘要，基于 [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily)。
+
+---
+
+### Podcastfy
+
+将网页、PDF 和图片转成对谈式播客的 Python 工具包，支持多种语言，基于 [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy)。
+
+上游许可证为 Apache-2.0；维护者希望使用 Podcastfy 的软件注明出处。
 
 ---
 

@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Handy
+category: Voice
+repo: cjpais/Handy
+description:
+  en: Desktop dictation app with a global shortcut, offline speech recognition and automatic text insertion into the active field
+  zh: 桌面听写工具，按快捷键即可离线识别语音并将文字填入当前输入框
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
