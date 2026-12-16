@@ -1,0 +1,16 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Podcastfy
+category: Voice
+repo: souzatharsis/podcastfy
+description:
+  en: Python toolkit for turning web pages, PDFs and images into conversational podcasts in multiple languages
+  zh: 将网页、PDF 和图片转成对谈式播客的 Python 工具包，支持多种语言
+license_line:
+  en: Upstream license is Apache-2.0; the maintainers request attribution in software that uses Podcastfy.
+  zh: 上游许可证为 Apache-2.0；维护者希望使用 Podcastfy 的软件注明出处。
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
