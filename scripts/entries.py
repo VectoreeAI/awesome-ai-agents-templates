@@ -7,10 +7,12 @@ shared list.
 
 from __future__ import annotations
 
+import json
 import re
 import subprocess
 import sys
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
+from html import escape
 from pathlib import Path
 
 try:
@@ -23,6 +25,7 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATES_DIR = ROOT / "data" / "templates"
+STARS_FILE = ROOT / "data" / "stars.json"
 GET_STARTED_URL = "https://vectoree.ai/dashboard/templates"
 
 # English heading, Chinese heading. Order is the README section order.
@@ -431,19 +434,91 @@ def _second_paragraphs(entry: dict, lang: str) -> list[str]:
     return lines
 
 
-def render_card(entry: dict, lang: str) -> str:
-    parts = [f"### {entry['name']}", "", _description_line(entry, lang), ""]
+def read_stars() -> dict[str, dict[str, int]]:
+    if not STARS_FILE.exists():
+        return {}
+    history = json.loads(STARS_FILE.read_text(encoding="utf-8"))
+    for day, totals in history.items():
+        if date.fromisoformat(day).isoformat() != day or not totals:
+            raise ValueError(f"Invalid star snapshot: {day}")
+        for repo, total in totals.items():
+            if not REPO_RE.fullmatch(repo) or not is_int(total) or total < 0:
+                raise ValueError(f"Invalid star total for {repo} on {day}")
+    return history
+
+
+def record_stars(history: dict, day: date, totals: dict[str, int]) -> dict:
+    """Bound history and allow a same-day retry without losing earlier successes."""
+    key = day.isoformat()
+    if history and max(history) > key:
+        raise ValueError("Refusing to replace a newer snapshot")
+    cutoff = (day - timedelta(days=13)).isoformat()
+    result = {d: row for d, row in history.items() if d >= cutoff}
+    result[key] = {**history.get(key, {}), **totals}
+    return result
+
+
+def weekly_gains(entries: list[dict], history: dict) -> tuple[list[tuple[int, str]], int]:
+    """Rank positive net changes only for repos seen on both exact UTC dates."""
+    end = max(history)
+    start = (date.fromisoformat(end) - timedelta(days=7)).isoformat()
+    before, after = history.get(start, {}), history[end]
+    names = {e["repo"]: e["name"] for e in entries}
+    paired = names.keys() & before.keys() & after.keys()
+    gains = [(after[r] - before[r], names[r]) for r in paired if after[r] > before[r]]
+    gains.sort(key=lambda row: (-row[0], row[1].casefold()))
+    return gains[:5], len(paired)
+
+
+def render_weekly(entries: list[dict], lang: str, history: dict) -> str:
+    zh = lang == "zh"
+    title = "本周增长" if zh else "Trending this week"
+    lines = ['<a id="weekly"></a>', "", f"## {title}", ""]
+    if not history:
+        lines.append("暂无 GitHub Star 快照。" if zh else "No GitHub star snapshots yet.")
+        return "\n".join(lines)
+    end = max(history)
+    gains, paired = weekly_gains(entries, history)
+    if not paired:
+        lines.append(
+            f"数据截至 {end} UTC。周榜需要两次间隔 7 天的记录。"
+            if zh else
+            f"Snapshot: {end} UTC. Weekly gains need two readings seven days apart."
+        )
+        totals = history[end]
+        top = sorted((e for e in entries if e["repo"] in totals),
+                     key=lambda e: (-totals[e["repo"]], e["name"].casefold()))[:3]
+        if top:
+            label = "当前累计 Star 前三（非周增量）" if zh else "Most starred overall (not weekly gains)"
+            links = [f"[{e['name']}](#{anchor(e['name'])}) ★ {totals[e['repo']]:,}" for e in top]
+            lines.extend(["", f"**{label}** — " + " · ".join(links)])
+    else:
+        start = date.fromisoformat(end) - timedelta(days=7)
+        label = f"{paired} 个项目可比，按 GitHub Star 净增量排序" if zh else f"Net GitHub stars gained across {paired} comparable projects"
+        lines.extend([f"{start} → {end} UTC · {label}", ""])
+        for index, (gain, name) in enumerate(gains, 1):
+            lines.append(f"{index}. [{name}](#{anchor(name)}) · **+{gain:,}** ★")
+        if not gains:
+            lines.append("本期没有项目净增长。" if zh else "No positive net gains this week.")
+    return "\n".join(lines)
+
+
+def render_card(entry: dict, lang: str, stars: int | None = None) -> str:
+    text = _description_line(entry, lang)
+    if stars is not None:
+        text += f" <sub>★ {stars:,}</sub>"
+    parts = [f"### {entry['name']}", "", text, ""]
     for paragraph in _second_paragraphs(entry, lang):
         parts.extend([paragraph, ""])
     parts.append("---")
     return "\n".join(parts)
 
 
-def render_body(entries: list[dict], lang: str) -> str:
+def render_body(entries: list[dict], lang: str, totals: dict[str, int]) -> str:
     sections = []
     for category, rows in entries_by_category(entries):
         heading = category if lang == "en" else CATEGORY_ZH[category]
-        cards = "\n\n".join(render_card(row, lang) for row in rows)
+        cards = "\n\n".join(render_card(row, lang, totals.get(row["repo"])) for row in rows)
         if category == "RAG and Knowledge" and {"RAGFlow", "AnythingLLM", "FastGPT"} <= {r["name"] for r in rows}:
             guide = (
                 "Start with [RAGFlow](#ragflow) for complex documents and citations, "
@@ -585,23 +660,82 @@ Other curated lists in the same neighborhood — agents, skills, and templates p
 - [kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) — LLM Agent 与多智能体框架"""
 
 
+# Curated shortcuts refer to existing cards, never additional catalog entries.
+PICKS = (
+    ("DeerFlow", "Research a topic", "多步骤调研"),
+    ("OpenClaw", "Chat across apps", "跨平台个人助手"),
+    ("RAGFlow", "Ask your documents", "文档问答"),
+    ("TrendRadar", "Track industry news", "行业热点追踪"),
+    ("Presenton", "Draft a slide deck", "生成演示稿"),
+    ("Meetily", "Summarize a meeting", "整理会议纪要"),
+)
+
+TASKS = (
+    ("research", "Research a market", "做市场调研", ("DeerFlow", "GPT-Researcher", "Vane")),
+    ("monitor", "Monitor competitors and news", "关注竞品与行业动态", ("TrendRadar", "Horizon")),
+    ("video", "Make short videos", "制作短视频", ("AutoClip", "MoneyPrinterTurbo", "Toonflow")),
+    ("slides", "Create a presentation", "做演示稿", ("Presenton", "GenOffice")),
+    ("knowledge", "Build a knowledge base", "搭建知识库", ("RAGFlow", "AnythingLLM", "FastGPT")),
+    ("meetings", "Transcribe meetings or dictate notes", "转写会议或口述笔记", ("Meetily", "Handy")),
+    ("coding", "Write and review code", "编写和审查代码", ("OpenHands", "Cline", "Codex", "OpenCode")),
+    ("automation", "Automate recurring work", "自动处理重复任务", ("n8n", "Activepieces", "Coze Studio")),
+)
+
+
+def render_picks(entries: list[dict], lang: str) -> str:
+    names = {e["name"] for e in entries}
+    cells = []
+    for name, en, zh in PICKS:
+        if name not in names:
+            continue
+        image = f"assets/picks/{slugify(name)}.webp"
+        if not (ROOT / image).is_file():
+            raise ValueError(f"Missing preview for {name}: {image}")
+        label = escape(zh if lang == "zh" else en)
+        cells.append(
+            f'<td width="33%" align="center"><a href="#{anchor(name)}">'
+            f'<img src="{image}" alt="{escape(name)}: {label}"><br>'
+            f'<strong>{escape(name)}</strong></a><br>{label}</td>'
+        )
+    if not cells:
+        return ""
+    title = "编辑精选" if lang == "zh" else "Editor’s picks"
+    credit = "截图来源" if lang == "zh" else "Image credits"
+    rows = ["<tr>\n" + "\n".join(cells[i:i + 3]) + "\n</tr>" for i in range(0, len(cells), 3)]
+    return "\n".join(['<a id="picks"></a>', "", f"## {title}", "", "<table>", *rows,
+                      "</table>", "", f"[{credit}](assets/picks/README.md)"])
+
+
+def render_tasks(entries: list[dict], lang: str) -> str:
+    names = {e["name"] for e in entries}
+    title = "按任务找工具" if lang == "zh" else "Find a tool by task"
+    lines = ['<a id="tasks"></a>', "", f"## {title}", ""]
+    for slug, en, zh, projects in TASKS:
+        links = [f"[{name}](#{anchor(name)})" for name in projects if name in names]
+        if links:
+            label = zh if lang == "zh" else en
+            lines.append(f'- <a id="task-{slug}"></a>**{label}** — ' + " · ".join(links))
+    return "\n".join(lines)
+
+
 def _quickstart(entries: list[dict], lang: str) -> str:
     editions = sorted(
         (e for e in entries if "edition" in e),
         key=lambda e: (e["edition"]["order"], e["name"]),
     )
-    categories = len(entries_by_category(entries))
     if lang == "en":
-        intro = f"[Browse {len(entries)} AI agent projects across {categories} categories](#templates), from coding and research to document Q&A and video."
-        heading = f"**Start with one of {len(editions)} Vectoree templates** or explore the original source code."
+        title = "Optional: start with Vectoree"
+        heading = f"These {len(editions)} projects have editions you can clone and connect to Vectoree. The upstream source is available separately."
+        docs = "Connect a template with Cursor, Claude Code or Codex"
         columns = "| I want to… | Vectoree edition | Upstream source |"
     else:
-        intro = f"[浏览全部 {len(entries)} 个 AI Agent 项目](#templates)，涵盖编程、调研、文档问答、视频创作等 {categories} 个分类。"
-        heading = f"其中 **{len(editions)} 个项目有 Vectoree 适配版**，也可以直接查看上游源码。"
+        title = "可选：从 Vectoree 适配版开始"
+        heading = f"以下 {len(editions)} 个项目有 Vectoree 适配版，可以克隆到本地并关联你的项目。也可以直接使用右栏的上游源码。"
+        docs = "用 Cursor、Claude Code 或 Codex 接入模板"
         columns = "| 我想做什么 | Vectoree 适配版 | 上游源码 |"
     if not editions:
-        return intro
-    lines = [intro, "", heading, "", columns, "| --- | --- | --- |"]
+        return ""
+    lines = ['<a id="start"></a>', "", f"## {title}", "", heading, "", columns, "| --- | --- | --- |"]
     for entry in editions:
         edition = entry["edition"]
         slug = edition["slug"]
@@ -613,6 +747,7 @@ def _quickstart(entries: list[dict], lang: str) -> str:
         lines.append(
             f"| {edition['task'][lang]} | [{entry['name']}]({url}) | [{repo}](https://github.com/{repo}) |"
         )
+    lines.extend(["", f"[{docs}](https://docs.vectoree.ai/templates)"])
     if any(e["repo"] == "VectoreeAI/vectoree-starter" for e in editions):
         summary = "Run Vectoree Starter locally" if lang == "en" else "在本地运行 Vectoree Starter"
         requirements = (
@@ -644,7 +779,7 @@ npm run dev
     return "\n".join(lines)
 
 
-def _front(lang: str, entries: list[dict], toc: str, recently: str) -> str:
+def _front(lang: str, entries: list[dict], history: dict) -> str:
     badge = (
         f"[![Projects](https://img.shields.io/badge/projects-{len(entries)}-blue)](#templates)"
     )
@@ -656,21 +791,47 @@ def _front(lang: str, entries: list[dict], toc: str, recently: str) -> str:
             badge,
         ]
     )
+    picks = render_picks(entries, lang)
+    tasks = render_tasks(entries, lang)
+    weekly = render_weekly(entries, lang, history)
+    recently = render_recently_added(entries, lang)
+    categories = len(entries_by_category(entries))
+    toc = render_toc(entries, lang)
     quickstart = _quickstart(entries, lang)
+    jump = " · [Vectoree](#start)" if quickstart else ""
+    if picks:
+        jump = (" · [编辑精选](#picks)" if lang == "zh" else " · [Picks](#picks)") + jump
+    snapshot = f"★ GitHub · {max(history)} UTC · " if history else ""
     if lang == "en":
-        return f"""# Awesome AI Agent Templates
+        return f"""# Awesome AI Agents & Templates
 
 {badges}
 
-[![Awesome AI Agent Templates](assets/banner-en.png)](#templates)
-
 English | [中文](README.zh.md)
+
+Find an AI agent for your next task. Explore **{len(entries)} projects across {categories} categories**, from researching a market to turning meeting notes into slides.
+
+[By task](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added){jump}
+
+{picks}
+
+Found a tool worth revisiting? Star this repository to keep the list handy.
+
+{tasks}
+
+[Compare RAG tools](#rag-and-knowledge) · Coding agent and MCP examples: [T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
+
+{weekly}
+
+{recently}
 
 {quickstart}
 
-[Connect a template with Cursor, Claude Code or Codex](https://docs.vectoree.ai/templates) · [Compare RAG tools](#rag-and-knowledge)
+<a id="templates"></a>
 
-Coding agent and MCP examples: [T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
+## Contents
+
+{snapshot}Counts are for the upstream repositories. [How the rankings work](contributing.md#star-counts)
 
 A listing is not a security review. Read the upstream repository before you deploy one.
 
@@ -683,27 +844,37 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 </details>
 
-{recently}
-
-<a id="templates"></a>
-
-## Contents
-
 {toc}
 """
-    return f"""# Awesome AI Agent Templates
+    return f"""# AI Agent 与模板精选
 
 {badges}
 
-[![精选 AI Agent 模板](assets/banner-zh.png)](#templates)
-
 [English](README.md) | 中文
+
+要做市场调研，还是把会议记录做成演示稿？从 **{categories} 个分类、{len(entries)} 个项目** 里按任务挑选 AI 工具。
+
+[按任务找工具](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录){jump}
+
+{picks}
+
+找到想留着下次用的工具？点右上角的 **Star**，收藏这份清单。
+
+{tasks}
+
+[如何选择 RAG 工具](#rag-与知识库) · 编程 Agent 与 MCP 示例：[T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
+
+{weekly}
+
+{recently}
 
 {quickstart}
 
-[用 Cursor、Claude Code 或 Codex 接入模板](https://docs.vectoree.ai/templates) · [如何选择 RAG 工具](#rag-与知识库)
+<a id="templates"></a>
 
-编程 Agent 与 MCP 示例：[T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
+## 目录
+
+{snapshot}星标数来自各项目的上游仓库。[统计口径](contributing.md#star-counts)
 
 收录不是安全审查。部署之前请先阅读上游仓库。
 
@@ -716,12 +887,6 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 </details>
 
-{recently}
-
-<a id="templates"></a>
-
-## 目录
-
 {toc}
 """
 
@@ -730,7 +895,7 @@ def _back(lang: str) -> str:
     if lang == "en":
         return """## Contributing
 
-Have an AI agent template worth sharing? Open a pull request.
+Star the list to save it, [share the task guide](https://github.com/VectoreeAI/awesome-ai-agents-templates#tasks), or [suggest a project](https://github.com/VectoreeAI/awesome-ai-agents-templates/issues/new?template=propose-template.md).
 
 Read [contributing.md](contributing.md) first. It is the maintenance guide for this list: what gets listed, how a card is written, which category it belongs in, and the limit of three new entries in one pull request. The same file includes the Chinese guide.
 
@@ -754,7 +919,7 @@ Listed projects may show a badge that points back at this list:
 """
     return """## 贡献
 
-有值得分享的 AI Agent 模板？欢迎提交 pull request。
+点 **Star** 收藏清单，也可以[分享中文任务导航](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/README.zh.md#tasks)，或[推荐新项目](https://github.com/VectoreeAI/awesome-ai-agents-templates/issues/new?template=propose-template.md)。
 
 请先阅读 [contributing.md](contributing.md)。其中有本列表的维护与投稿规则（中英对照）：怎样才会被收录、卡片怎么写、归到哪个分类，以及一个 pull request 最多新增三条。
 
@@ -779,10 +944,9 @@ Listed projects may show a badge that points back at this list:
 
 
 def render_readme(entries: list[dict], lang: str) -> str:
-    toc = render_toc(entries, lang)
-    recently = render_recently_added(entries, lang).rstrip("\n")
-    front = _front(lang, entries, toc, recently).rstrip("\n")
-    body = render_body(entries, lang)
+    history = read_stars()
+    front = _front(lang, entries, history).rstrip("\n")
+    body = render_body(entries, lang, history[max(history)] if history else {})
     related = render_related_lists(lang).rstrip("\n")
     back = _back(lang).rstrip("\n")
     return f"{front}\n\n{body}\n\n{related}\n\n{back}\n"

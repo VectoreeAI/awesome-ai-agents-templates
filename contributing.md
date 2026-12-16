@@ -18,9 +18,29 @@ Do not hand-edit `README.md` or `README.zh.md`. PyYAML is required (`pip install
 
 不要手改 `README.md` 或 `README.zh.md`。第一次在没有 PyYAML 的机器上运行生成器时，需要先安装（`pip install -r requirements.txt`）。
 
-README heroes live in [`assets/`](assets/) (`banner-en.png`, `banner-zh.png`) and must be wired through the generator. `social-preview.png` stays in that folder for a maintainer to upload as the GitHub social preview.
+The preview grid replaces the old banners. Edit `PICKS` and `TASKS` in `scripts/entries.py` to change the bilingual selection and task shortcuts. Use an existing card name, add a 640 × 360 WebP under `assets/picks/` and credit the original in [image credits](assets/picks/README.md). These shortcuts do not affect inclusion. `assets/social-preview.png` remains available for GitHub's social preview.
 
-README 头图在 [`assets/`](assets/)（`banner-en.png`、`banner-zh.png`），必须经生成器写入。`social-preview.png` 留在同一目录，供维护者上传为 GitHub 社交预览图。
+首页用精选项目截图代替旧横幅。在 `scripts/entries.py` 的 `PICKS` 和 `TASKS` 里维护双语精选与任务导航，引用已有卡片名。缩略图用 640 × 360 的 WebP，放在 `assets/picks/` 下并[注明图源](assets/picks/README.md)。这些入口不影响收录。GitHub 社交预览仍可使用 `assets/social-preview.png`。
+
+<a id="star-counts"></a>
+
+## Star counts and weekly gains / 星标与本周增长
+
+The [refresh workflow](.github/workflows/update-stars.yml) runs daily at 10:31 UTC on `main` or manually via Actions. It reads public GitHub `stargazers_count` totals, retains 14 UTC dates in [`data/stars.json`](data/stars.json), then regenerates both READMEs. The bot needs permission to push those three files to `main`. Normal PR checks and README generation never fetch counts.
+
+[更新任务](.github/workflows/update-stars.yml)在 `main` 上每天 10:31 UTC（北京时间 18:31）运行，也可以从 Actions 手动触发。它读取 GitHub 公开的 `stargazers_count`，在 [`data/stars.json`](data/stars.json) 中保留最近 14 个自然日的数据，再生成双语 README。机器人需要向 `main` 推送这三个文件的权限。普通投稿检查和文档生成不联网采集星标。
+
+★ is the upstream project's total at the displayed date, not this catalog's. The weekly list shows up to five positive net increases: latest total minus the total exactly seven UTC dates earlier. Ties sort by name. Only repositories present on both dates qualify. Missing observations are not zero; a run covering less than 95% of projects does not publish. Popularity is not a quality or safety rating.
+
+★ 是标注日期当天各上游项目的累计星标数，不是本清单的星标。本周增长取最新快照减去恰好 7 天前的快照，只展示净增为正的前五项，同分按名称排序。两天都有数据才参与计算。缺失值不算零，覆盖率不足 95% 时不发布。热度不代表质量或安全性。
+
+To refresh locally / 本地刷新：
+
+```bash
+python3 scripts/update_stars.py
+python3 scripts/generate_readmes.py
+python3 -m unittest discover -s scripts -p 'test_*.py'
+```
 
 ## What this list is / 这个列表是什么
 
@@ -175,7 +195,7 @@ The Chinese card in `README.zh.md` uses the same `###` project name and the same
 Notes on the fields / 关于各字段：
 
 - **Description.** One sentence on what the project does, with no superlatives or marketing. Check all claims against the source. Every entry requires `repo`, the project's own GitHub address in `owner/repo` form. / **描述。** 用一句话说明项目做什么，不用最高级或营销用语。对照源码核实所有描述。每条必填 `repo`，格式为项目自身的 GitHub 地址 `owner/repo`。
-- **Vectoree edition (maintainers only).** Omit `edition` for ordinary submissions. For a published edition, set `edition.slug` to the verified path segment after `https://vectoree.ai/templates/`, `edition.order` to a positive integer, and `edition.task.en` and `edition.task.zh` to short task labels. These fields populate the introductory table only. The generator adds referral parameters for the language and template. / **Vectoree 适配版（仅维护者填写）。** 普通投稿省略 `edition`。已发布的适配版填写 `edition.slug`（核实过的官网详情页 `/templates/` 后的路径名）、`edition.order`（正整数）及简短的任务说明 `edition.task.en` 和 `edition.task.zh`。这些字段只用于首屏表格，生成器会给详情链接加上区分语言和模板的来源参数。
+- **Vectoree edition (maintainers only).** Omit `edition` for ordinary submissions. For a published edition, set `edition.slug` to the verified path segment after `https://vectoree.ai/templates/`, `edition.order` to a positive integer, and `edition.task.en` and `edition.task.zh` to short task labels. These fields populate the optional Vectoree section only. The generator adds referral parameters for the language and template. / **Vectoree 适配版（仅维护者填写）。** 普通投稿省略 `edition`。已发布的适配版填写 `edition.slug`（核实过的官网详情页 `/templates/` 后的路径名）、`edition.order`（正整数）及简短的任务说明 `edition.task.en` 和 `edition.task.zh`。这些字段只用于可选的 Vectoree 适配区，生成器会给详情链接加上区分语言和模板的来源参数。
 - **A second paragraph** is only for a fact the reader needs with the description: the license line (`license_line`), or a short maintenance caveat such as a developer-preview warning that the upstream README itself states (`note`). When that field is set, the paragraph sits between the description and `---`. It is not a place for a pitch. / **第二段**只用于和描述放在一起、读者需要知道的事实：许可证一行（`license_line`），或上游 README 自己写明的简短维护说明（`note`，例如开发者预览、会有破坏兼容性的变更）。设置了该字段时，这一段写在描述和 `---` 之间。这里不是写宣传语的地方。
 - **Category.** Exactly one name from the list below, identical to the `##` heading the card sits under. The Chinese heading is filled from that table. Category stays the YAML `category` field and the section heading. It is not repeated on the card. / **分类。** 必须是下面列表中的一个名字，与卡片所在的 `##` 标题完全一致。中文标题由那张表填上。分类仍是 YAML 的 `category` 字段和小节标题，不在卡片上重复。
 - **Tags.** Required in the YAML. `AI`, plus `Auth`, `Database`, `Storage`, or `Functions` only when that capability is part of how the template is wired. Do not invent new tag names in a submission; ask a maintainer if none of these fit. Tags stay in the data file and are not shown on the card. / **标签。** YAML 里仍然必填。写上 `AI`，仅当模板确实接了身份认证、数据库、存储或函数时，再加 `Auth`、`Database`、`Storage` 或 `Functions`。投稿时不要自造标签名；如果这些都不合适，请询问维护者。标签留在数据文件里，不显示在卡片上。

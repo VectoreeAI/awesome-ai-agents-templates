@@ -1,7 +1,7 @@
 name: Format check
 
 # Shape only. A green run is a precondition, not the merge decision.
-# This workflow does not look at star counts or repository age.
+# Offline tests only. Star counts and repository age never gate inclusion.
 # Inclusion stays a maintainer reading the upstream repository.
 
 on:
@@ -24,6 +24,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Data files and generated READMEs
         run: python3 scripts/generate_readmes.py --check
+      - name: Offline discovery and ranking tests
+        run: python3 -B -m unittest discover -s scripts -p 'test_*.py'
       - name: At most three new entries
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
