@@ -1,0 +1,43 @@
+name: Refresh GitHub stars
+
+on:
+  schedule:
+    - cron: "31 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-stars
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && github.repository == 'VectoreeAI/awesome-ai-agents-templates'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - name: Read public repository totals
+        run: python -B scripts/update_stars.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Regenerate and verify both languages
+        run: |
+          python -B scripts/generate_readmes.py
+          python -B scripts/generate_readmes.py --check
+          python -B -m unittest discover -s scripts -p 'test_*.py'
+      - name: Publish only the snapshot and generated pages
+        run: |
+          git add -- data/stars.json README.md README.zh.md
+          git diff --cached --check
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh upstream stars and weekly gains'
+          git push origin HEAD:main
