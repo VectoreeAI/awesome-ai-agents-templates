@@ -696,6 +696,11 @@ TASKS = (
         ("Presenton", "Prompt to PowerPoint", "提示词生成 PPT"),
         ("GenOffice", "Work across Office files", "处理多种办公文件"),
     )),
+    ("documents", "Document processing", "文档处理", (
+        ("MarkItDown", "Office files to Markdown", "办公文件转 Markdown"),
+        ("Docling", "Scanned PDFs and tables", "扫描件和表格解析"),
+        ("PageIndex", "Search long PDFs by section", "按章节检索长篇 PDF"),
+    )),
     ("knowledge", "Document Q&A", "文档问答", (
         ("RAGFlow", "Trace citations", "核对引用"),
         ("AnythingLLM", "Local workspace", "本地工作区"),

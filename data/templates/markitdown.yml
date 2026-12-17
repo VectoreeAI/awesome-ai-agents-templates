@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: MarkItDown
+category: RAG and Knowledge
+repo: microsoft/markitdown
+description:
+  en: Python tool for converting PDFs, Word documents, Excel spreadsheets and PowerPoint slides to Markdown for language models
+  zh: Python 文件转换工具，可将 PDF、Word 文档、Excel 表格和 PowerPoint 演示稿转为 Markdown，方便语言模型读取
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
