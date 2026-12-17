@@ -624,11 +624,11 @@ def render_recently_added(entries: list[dict], lang: str) -> str:
     rows = recently_added_entries(entries)
     if not rows:
         return ""
-    lines = []
+    by_date: dict[str, list[str]] = {}
     for added, entry in rows:
         name = entry["name"]
-        lines.append(f"- [{name}](#{anchor(name)}) · {added}")
-    body = "\n".join(lines)
+        by_date.setdefault(added, []).append(f"[{name}](#{anchor(name)})")
+    body = "\n".join(f"- {day} · {' · '.join(links)}" for day, links in by_date.items())
     if lang == "en":
         return f"## Recently Added\n\n{body}"
     return f"## 最近收录\n\n{body}"
@@ -670,15 +670,52 @@ PICKS = (
     ("Meetily", "Summarize a meeting", "整理会议纪要"),
 )
 
+EXAMPLES = (
+    ("pricing", "Compare two quotes", "比较两份报价"),
+    ("policy", "Check policy citations", "核对新旧政策"),
+    ("meeting", "Extract action items", "提取会议待办"),
+    ("python", "Review two lines of Python", "审查两行 Python"),
+)
+
 TASKS = (
-    ("research", "Research a market", "做市场调研", ("DeerFlow", "GPT-Researcher", "Vane")),
-    ("monitor", "Monitor competitors and news", "关注竞品与行业动态", ("TrendRadar", "Horizon")),
-    ("video", "Make short videos", "制作短视频", ("AutoClip", "MoneyPrinterTurbo", "Toonflow")),
-    ("slides", "Create a presentation", "做演示稿", ("Presenton", "GenOffice")),
-    ("knowledge", "Build a knowledge base", "搭建知识库", ("RAGFlow", "AnythingLLM", "FastGPT")),
-    ("meetings", "Transcribe meetings or dictate notes", "转写会议或口述笔记", ("Meetily", "Handy")),
-    ("coding", "Write and review code", "编写和审查代码", ("OpenHands", "Cline", "Codex", "OpenCode")),
-    ("automation", "Automate recurring work", "自动处理重复任务", ("n8n", "Activepieces", "Coze Studio")),
+    ("research", "Research", "市场调研", (
+        ("Vane", "Web Q&A", "搜索问答"),
+        ("GPT-Researcher", "Cited reports", "带引用的报告"),
+        ("DeerFlow", "Delegate subtasks", "多 Agent 分工"),
+    )),
+    ("monitor", "Monitoring", "追踪动态", (
+        ("TrendRadar", "Keyword alerts", "关键词提醒"),
+        ("Horizon", "Bilingual digest", "中英双语日报"),
+    )),
+    ("video", "Short video", "制作短视频", (
+        ("AutoClip", "Cut long footage", "长视频切片"),
+        ("MoneyPrinterTurbo", "Start from a topic", "从选题生成视频"),
+        ("Toonflow", "Storyboard a short", "短剧分镜"),
+    )),
+    ("slides", "Slides", "演示稿", (
+        ("Presenton", "Prompt to PowerPoint", "提示词生成 PPT"),
+        ("GenOffice", "Work across Office files", "处理多种办公文件"),
+    )),
+    ("knowledge", "Document Q&A", "文档问答", (
+        ("RAGFlow", "Trace citations", "核对引用"),
+        ("AnythingLLM", "Local workspace", "本地工作区"),
+        ("FastGPT", "Visual RAG workflows", "可视化知识库流程"),
+    )),
+    ("meetings", "Speech to text", "语音转写", (
+        ("Meetily", "Meeting recordings", "整理会议录音"),
+        ("Handy", "Offline dictation", "离线听写"),
+    )),
+    ("coding", "Coding", "编程", (
+        ("Cline", "VS Code", "VS Code 扩展"),
+        ("Codex", "CLI", "终端"),
+        ("OpenCode", "Desktop app", "桌面应用"),
+        ("OpenHands", "Self-hosted agents", "自托管"),
+    )),
+    ("automation", "Automation", "工作流自动化", (
+        ("n8n", "Mix code and visual steps", "可视化流程加代码"),
+        ("Activepieces", "MCP integrations", "MCP 集成"),
+        ("Coze Studio", "Visual agent builder", "可视化搭建 Agent"),
+    )),
 )
 
 
@@ -706,15 +743,39 @@ def render_picks(entries: list[dict], lang: str) -> str:
                       "</table>", "", f"[{credit}](assets/picks/README.md)"])
 
 
+def render_examples(lang: str) -> str:
+    zh = lang == "zh"
+    suffix = ".zh.md" if zh else ".md"
+    links = [f"[{cn if zh else en}](examples/{slug}{suffix})" for slug, en, cn in EXAMPLES]
+    # Keep the copyable homepage challenge identical to its standalone version.
+    sample = (ROOT / "examples" / f"{EXAMPLES[0][0]}{suffix}").read_text(encoding="utf-8")
+    block = re.search(r"^```text\n.+?\n```$", sample, re.M | re.S)
+    if not block:
+        raise ValueError("Missing introductory prompt in the first example")
+    title = "用同一道题对比 AI 助手" if zh else "Try the same prompt in two assistants"
+    summary = ("试一道：每月 8 美元一定比 12 美元便宜吗？" if zh else
+               "Try one here: is the lower monthly rate always cheaper?")
+    answer = "查看计算过程和参考答案" if zh else "Check the math and see the answer"
+    return "\n\n".join([
+        '<a id="examples"></a>', f"## {title}", " · ".join(links),
+        f"<details>\n<summary>{summary}</summary>", block.group(),
+        f"[{answer}](examples/{EXAMPLES[0][0]}{suffix})", "</details>",
+    ])
+
+
 def render_tasks(entries: list[dict], lang: str) -> str:
     names = {e["name"] for e in entries}
-    title = "按任务找工具" if lang == "zh" else "Find a tool by task"
-    lines = ['<a id="tasks"></a>', "", f"## {title}", ""]
-    for slug, en, zh, projects in TASKS:
-        links = [f"[{name}](#{anchor(name)})" for name in projects if name in names]
+    zh = lang == "zh"
+    title = "同类工具怎么选？" if zh else "Which tool fits your task?"
+    columns = "| 任务 | 按需求选工具 |" if zh else "| Task | Choose by use case |"
+    lines = ['<a id="tasks"></a>', "", f"## {title}", "", columns, "| --- | --- |"]
+    for slug, en, cn, projects in TASKS:
+        links = [
+            (f"{use_zh}：[{name}](#{anchor(name)})" if zh else f"{use_en}: [{name}](#{anchor(name)})")
+            for name, use_en, use_zh in projects if name in names
+        ]
         if links:
-            label = zh if lang == "zh" else en
-            lines.append(f'- <a id="task-{slug}"></a>**{label}** — ' + " · ".join(links))
+            lines.append(f'| <a id="task-{slug}"></a>**{cn if zh else en}** | {" · ".join(links)} |')
     return "\n".join(lines)
 
 
@@ -786,7 +847,7 @@ def _front(lang: str, entries: list[dict], history: dict) -> str:
     badges = "\n".join(
         [
             "[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
-            "[![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)",
+            f"[![Prompt examples](https://img.shields.io/badge/examples-{len(EXAMPLES)}-green)](#examples)",
             "[![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)",
             badge,
         ]
@@ -797,8 +858,7 @@ def _front(lang: str, entries: list[dict], history: dict) -> str:
     recently = render_recently_added(entries, lang)
     categories = len(entries_by_category(entries))
     toc = render_toc(entries, lang)
-    quickstart = _quickstart(entries, lang)
-    jump = " · [Vectoree](#start)" if quickstart else ""
+    jump = " · [Vectoree](#start)" if any("edition" in e for e in entries) else ""
     if picks:
         jump = (" · [编辑精选](#picks)" if lang == "zh" else " · [Picks](#picks)") + jump
     snapshot = f"★ GitHub · {max(history)} UTC · " if history else ""
@@ -809,23 +869,21 @@ def _front(lang: str, entries: list[dict], history: dict) -> str:
 
 English | [中文](README.zh.md)
 
-Find an AI agent for your next task. Explore **{len(entries)} projects across {categories} categories**, from researching a market to turning meeting notes into slides.
+Choose from **{len(entries)} AI projects across {categories} categories**. Compare tools by task, then try {len(EXAMPLES)} prompts with worked answers. No installation needed for the examples.
 
-[By task](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added){jump}
+[Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added){jump}
 
-{picks}
-
-Found a tool worth revisiting? Star this repository to keep the list handy.
+{render_examples(lang)}
 
 {tasks}
 
-[Compare RAG tools](#rag-and-knowledge) · Coding agent and MCP examples: [T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
+{picks}
+
+Star this repository to keep the examples and tool comparisons handy.
 
 {weekly}
 
 {recently}
-
-{quickstart}
 
 <a id="templates"></a>
 
@@ -852,23 +910,21 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 [English](README.md) | 中文
 
-要做市场调研，还是把会议记录做成演示稿？从 **{categories} 个分类、{len(entries)} 个项目** 里按任务挑选 AI 工具。
+这里有 **{len(entries)} 个 AI 项目，分为 {categories} 类**。先按任务选工具，再用 {len(EXAMPLES)} 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
-[按任务找工具](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录){jump}
+[同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录){jump}
 
-{picks}
-
-找到想留着下次用的工具？点右上角的 **Star**，收藏这份清单。
+{render_examples(lang)}
 
 {tasks}
 
-[如何选择 RAG 工具](#rag-与知识库) · 编程 Agent 与 MCP 示例：[T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
+{picks}
+
+点右上角的 **Star**，下次选工具时可以直接回来用这些样题和对照表。
 
 {weekly}
 
 {recently}
-
-{quickstart}
 
 <a id="templates"></a>
 
@@ -915,7 +971,7 @@ Listed projects may show a badge that points back at this list:
 
 [![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
 
-> Generated from [`data/templates/`](data/templates/). Do not hand-edit this file. Edit a data file and run `python3 scripts/generate_readmes.py`.
+> Generated from [`data/templates/`](data/templates/), [`examples/`](examples/) and [`scripts/entries.py`](scripts/entries.py). Run `python3 scripts/generate_readmes.py` instead of editing this file.
 """
     return """## 贡献
 
@@ -939,7 +995,7 @@ Listed projects may show a badge that points back at this list:
 
 [![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
 
-> 由 [`data/templates/`](data/templates/) 生成。不要手改本文件。请修改数据文件并运行 `python3 scripts/generate_readmes.py`。
+> 根据 [`data/templates/`](data/templates/)、[`examples/`](examples/) 和 [`scripts/entries.py`](scripts/entries.py) 生成。请勿手改本文件，修改来源后运行 `python3 scripts/generate_readmes.py`。
 """
 
 
@@ -947,9 +1003,10 @@ def render_readme(entries: list[dict], lang: str) -> str:
     history = read_stars()
     front = _front(lang, entries, history).rstrip("\n")
     body = render_body(entries, lang, history[max(history)] if history else {})
+    quickstart = _quickstart(entries, lang)
     related = render_related_lists(lang).rstrip("\n")
     back = _back(lang).rstrip("\n")
-    return f"{front}\n\n{body}\n\n{related}\n\n{back}\n"
+    return "\n\n".join(part for part in (front, body, quickstart, related, back) if part) + "\n"
 
 
 def check_contributing_docs() -> list[str]:

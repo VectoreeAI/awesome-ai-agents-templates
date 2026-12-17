@@ -1,15 +1,51 @@
 # Awesome AI Agents & Templates
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
+[![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
 [![Projects](https://img.shields.io/badge/projects-125-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Find an AI agent for your next task. Explore **125 projects across 22 categories**, from researching a market to turning meeting notes into slides.
+Choose from **125 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
-[By task](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
+[Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
+
+<a id="examples"></a>
+
+## Try the same prompt in two assistants
+
+[Compare two quotes](examples/pricing.md) · [Check policy citations](examples/policy.md) · [Extract action items](examples/meeting.md) · [Review two lines of Python](examples/python.md)
+
+<details>
+<summary>Try one here: is the lower monthly rate always cheaper?</summary>
+
+```text
+We need 5 seats for exactly 3 months. Compare the total cash
+we must pay for each plan, show the math and recommend one.
+A: USD 8 per seat per month, billed annually up front. No refunds.
+B: USD 12 per seat per month, billed monthly. Cancel any month.
+Ignore taxes and fees. How much do we save with your choice?
+```
+
+[Check the math and see the answer](examples/pricing.md)
+
+</details>
+
+<a id="tasks"></a>
+
+## Which tool fits your task?
+
+| Task | Choose by use case |
+| --- | --- |
+| <a id="task-research"></a>**Research** | Web Q&A: [Vane](#vane) · Cited reports: [GPT-Researcher](#gpt-researcher) · Delegate subtasks: [DeerFlow](#deerflow) |
+| <a id="task-monitor"></a>**Monitoring** | Keyword alerts: [TrendRadar](#trendradar) · Bilingual digest: [Horizon](#horizon) |
+| <a id="task-video"></a>**Short video** | Cut long footage: [AutoClip](#autoclip) · Start from a topic: [MoneyPrinterTurbo](#moneyprinterturbo) · Storyboard a short: [Toonflow](#toonflow) |
+| <a id="task-slides"></a>**Slides** | Prompt to PowerPoint: [Presenton](#presenton) · Work across Office files: [GenOffice](#genoffice) |
+| <a id="task-knowledge"></a>**Document Q&A** | Trace citations: [RAGFlow](#ragflow) · Local workspace: [AnythingLLM](#anythingllm) · Visual RAG workflows: [FastGPT](#fastgpt) |
+| <a id="task-meetings"></a>**Speech to text** | Meeting recordings: [Meetily](#meetily) · Offline dictation: [Handy](#handy) |
+| <a id="task-coding"></a>**Coding** | VS Code: [Cline](#cline) · CLI: [Codex](#codex) · Desktop app: [OpenCode](#opencode) · Self-hosted agents: [OpenHands](#openhands) |
+| <a id="task-automation"></a>**Automation** | Mix code and visual steps: [n8n](#n8n) · MCP integrations: [Activepieces](#activepieces) · Visual agent builder: [Coze Studio](#coze-studio) |
 
 <a id="picks"></a>
 
@@ -30,22 +66,7 @@ Find an AI agent for your next task. Explore **125 projects across 22 categories
 
 [Image credits](assets/picks/README.md)
 
-Found a tool worth revisiting? Star this repository to keep the list handy.
-
-<a id="tasks"></a>
-
-## Find a tool by task
-
-- <a id="task-research"></a>**Research a market** — [DeerFlow](#deerflow) · [GPT-Researcher](#gpt-researcher) · [Vane](#vane)
-- <a id="task-monitor"></a>**Monitor competitors and news** — [TrendRadar](#trendradar) · [Horizon](#horizon)
-- <a id="task-video"></a>**Make short videos** — [AutoClip](#autoclip) · [MoneyPrinterTurbo](#moneyprinterturbo) · [Toonflow](#toonflow)
-- <a id="task-slides"></a>**Create a presentation** — [Presenton](#presenton) · [GenOffice](#genoffice)
-- <a id="task-knowledge"></a>**Build a knowledge base** — [RAGFlow](#ragflow) · [AnythingLLM](#anythingllm) · [FastGPT](#fastgpt)
-- <a id="task-meetings"></a>**Transcribe meetings or dictate notes** — [Meetily](#meetily) · [Handy](#handy)
-- <a id="task-coding"></a>**Write and review code** — [OpenHands](#openhands) · [Cline](#cline) · [Codex](#codex) · [OpenCode](#opencode)
-- <a id="task-automation"></a>**Automate recurring work** — [n8n](#n8n) · [Activepieces](#activepieces) · [Coze Studio](#coze-studio)
-
-[Compare RAG tools](#rag-and-knowledge) · Coding agent and MCP examples: [T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
+Star this repository to keep the examples and tool comparisons handy.
 
 <a id="weekly"></a>
 
@@ -57,48 +78,9 @@ Snapshot: 2026-12-16 UTC. Weekly gains need two readings seven days apart.
 
 ## Recently Added
 
-- [Handy](#handy) · 2026-12-16
-- [Meetily](#meetily) · 2026-12-16
-- [Podcastfy](#podcastfy) · 2026-12-16
-- [Data Formulator](#data-formulator) · 2026-12-15
-- [Presenton](#presenton) · 2026-12-15
-- [TrendRadar](#trendradar) · 2026-12-15
-- [AiToEarn](#aitoearn) · 2026-12-11
-- [Onlook](#onlook) · 2026-12-11
-
-<a id="start"></a>
-
-## Optional: start with Vectoree
-
-These 6 projects have editions you can clone and connect to Vectoree. The upstream source is available separately.
-
-| I want to… | Vectoree edition | Upstream source |
-| --- | --- | --- |
-| Build a chat app with sign-in | [Vectoree Starter](https://vectoree.ai/templates/vectoree-starter?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_vectoree-starter) | [VectoreeAI/vectoree-starter](https://github.com/VectoreeAI/vectoree-starter) |
-| Answer questions using your documents | [RAGFlow](https://vectoree.ai/templates/ragflow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_ragflow) | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) |
-| Run a multi-step research project | [DeerFlow](https://vectoree.ai/templates/deer-flow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_deer-flow) | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) |
-| Self-host a chat interface | [LibreChat](https://vectoree.ai/templates/librechat?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_librechat) | [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat) |
-| Create an AI tutoring workspace | [DeepTutor](https://vectoree.ai/templates/deeptutor?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_deeptutor) | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
-| Build an agent in a visual editor | [Coze Studio](https://vectoree.ai/templates/coze-studio?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_coze-studio) | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) |
-
-[Connect a template with Cursor, Claude Code or Codex](https://docs.vectoree.ai/templates)
-
-<details>
-<summary>Run Vectoree Starter locally</summary>
-
-You'll need Git, Node.js 20+ and a Vectoree account with a project.
-
-```sh
-git clone https://github.com/VectoreeAI/vectoree-starter.git
-cd vectoree-starter
-npm install
-npm run dev
-```
-
-1. Open `http://127.0.0.1:5173`, sign in to Vectoree and select **Link** for your project.
-2. Sign up or sign in to the local app. Ask `What is 12 × 7?` and look for `84` in the reply.
-
-</details>
+- 2026-12-16 · [Handy](#handy) · [Meetily](#meetily) · [Podcastfy](#podcastfy)
+- 2026-12-15 · [Data Formulator](#data-formulator) · [Presenton](#presenton) · [TrendRadar](#trendradar)
+- 2026-12-11 · [AiToEarn](#aitoearn) · [Onlook](#onlook)
 
 <a id="templates"></a>
 
@@ -988,6 +970,40 @@ Local chat app with user accounts, image uploads and conversation history based 
 
 ---
 
+<a id="start"></a>
+
+## Optional: start with Vectoree
+
+These 6 projects have editions you can clone and connect to Vectoree. The upstream source is available separately.
+
+| I want to… | Vectoree edition | Upstream source |
+| --- | --- | --- |
+| Build a chat app with sign-in | [Vectoree Starter](https://vectoree.ai/templates/vectoree-starter?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_vectoree-starter) | [VectoreeAI/vectoree-starter](https://github.com/VectoreeAI/vectoree-starter) |
+| Answer questions using your documents | [RAGFlow](https://vectoree.ai/templates/ragflow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_ragflow) | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) |
+| Run a multi-step research project | [DeerFlow](https://vectoree.ai/templates/deer-flow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_deer-flow) | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) |
+| Self-host a chat interface | [LibreChat](https://vectoree.ai/templates/librechat?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_librechat) | [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat) |
+| Create an AI tutoring workspace | [DeepTutor](https://vectoree.ai/templates/deeptutor?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_deeptutor) | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
+| Build an agent in a visual editor | [Coze Studio](https://vectoree.ai/templates/coze-studio?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_coze-studio) | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) |
+
+[Connect a template with Cursor, Claude Code or Codex](https://docs.vectoree.ai/templates)
+
+<details>
+<summary>Run Vectoree Starter locally</summary>
+
+You'll need Git, Node.js 20+ and a Vectoree account with a project.
+
+```sh
+git clone https://github.com/VectoreeAI/vectoree-starter.git
+cd vectoree-starter
+npm install
+npm run dev
+```
+
+1. Open `http://127.0.0.1:5173`, sign in to Vectoree and select **Link** for your project.
+2. Sign up or sign in to the local app. Ask `What is 12 × 7?` and look for `84` in the reply.
+
+</details>
+
 ## Related lists
 
 Other curated lists in the same neighborhood — agents, skills, and templates people already use. Complementary reading, not a ranking.
@@ -1022,4 +1038,4 @@ Listed projects may show a badge that points back at this list:
 
 [![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
 
-> Generated from [`data/templates/`](data/templates/). Do not hand-edit this file. Edit a data file and run `python3 scripts/generate_readmes.py`.
+> Generated from [`data/templates/`](data/templates/), [`examples/`](examples/) and [`scripts/entries.py`](scripts/entries.py). Run `python3 scripts/generate_readmes.py` instead of editing this file.
