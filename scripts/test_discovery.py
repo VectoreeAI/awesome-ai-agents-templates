@@ -67,6 +67,38 @@ class StarsTest(unittest.TestCase):
 
 
 class PageTest(unittest.TestCase):
+    def test_examples_and_return_links(self):
+        rows = entries.load_entries()
+        for lang, suffix in (("en", ".md"), ("zh", ".zh.md")):
+            page = entries.render_readme(rows, lang)
+            for index, (slug, _, _) in enumerate(entries.EXAMPLES):
+                path = entries.ROOT / "examples" / (slug + suffix)
+                self.assertIn(f"](examples/{path.name})", page)
+                sample = path.read_text(encoding="utf-8")
+                prompt = re.search(r"^```text\n.+?\n```$", sample, re.M | re.S)
+                self.assertIsNotNone(prompt, path)
+                self.assertIn("<details>", sample[prompt.end():])
+                if index == 0:
+                    self.assertIn(prompt.group(), page)
+                self.assertIn(f"](../README{suffix}#examples)", sample)
+                for link in re.findall(r"\]\(([^)]+)\)", sample):
+                    filename, _, fragment = link.partition("#")
+                    if filename.startswith("../README"):
+                        self.assertEqual(filename, f"../README{suffix}")
+                        self.assertIn(f'id="{fragment}"', page)
+                    elif not filename.startswith("https://"):
+                        self.assertTrue((path.parent / filename).is_file(), link)
+
+    def test_task_comparisons(self):
+        rows = entries.load_entries()
+        for lang in ("en", "zh"):
+            section = entries.render_tasks(rows, lang)
+            for slug, _, _, options in entries.TASKS:
+                self.assertEqual(section.count(f'id="task-{slug}"'), 1)
+                for name, en, zh in options:
+                    self.assertIn(f"[{name}](#{entries.anchor(name)})", section)
+                    self.assertIn(zh if lang == "zh" else en, section)
+
     def test_links_assets_and_counts(self):
         rows = entries.load_entries()
         history = entries.read_stars()

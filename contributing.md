@@ -22,6 +22,14 @@ The preview grid replaces the old banners. Edit `PICKS` and `TASKS` in `scripts/
 
 首页用精选项目截图代替旧横幅。在 `scripts/entries.py` 的 `PICKS` 和 `TASKS` 里维护双语精选与任务导航，引用已有卡片名。缩略图用 640 × 360 的 WebP，放在 `assets/picks/` 下并[注明图源](assets/picks/README.md)。这些入口不影响收录。GitHub 社交预览仍可使用 `assets/social-preview.png`。
 
+For each task, explain **when** to pick each project in a few words. Check that distinction against its upstream documentation. Keep `task-…` anchors stable: the [examples](examples/) link back to them.
+
+同一任务下，用几个字说明**什么情况下选哪个项目**，并对照上游文档核实。保留 `task-…` 锚点，方便读者从[样例](examples/)返回对应任务。
+
+Register copyable prompts in `EXAMPLES` in `scripts/entries.py`. Add `examples/<slug>.md` and `examples/<slug>.zh.md` with fictional inputs, a `text` fenced block, a worked answer inside `<details>` and a variation. The generator reuses the first example’s prompt on both homepages. Examples are separate from project cards and do not count as standalone projects.
+
+在 `scripts/entries.py` 的 `EXAMPLES` 中登记样题。成对添加 `examples/<slug>.md` 和 `examples/<slug>.zh.md`，用虚构数据，把完整题目放在 `text` 代码块中，参考答案放在 `<details>` 里，再提供一个变体。生成器会将第一道题的对应语言版本同步到双语首页。样题不计入项目总数。
+
 <a id="star-counts"></a>
 
 ## Star counts and weekly gains / 星标与本周增长

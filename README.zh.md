@@ -1,15 +1,51 @@
 # AI Agent 与模板精选
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
+[![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
 [![Projects](https://img.shields.io/badge/projects-125-blue)](#templates)
 
 [English](README.md) | 中文
 
-要做市场调研，还是把会议记录做成演示稿？从 **22 个分类、125 个项目** 里按任务挑选 AI 工具。
+这里有 **125 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
-[按任务找工具](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
+[同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
+
+<a id="examples"></a>
+
+## 用同一道题对比 AI 助手
+
+[比较两份报价](examples/pricing.zh.md) · [核对新旧政策](examples/policy.zh.md) · [提取会议待办](examples/meeting.zh.md) · [审查两行 Python](examples/python.zh.md)
+
+<details>
+<summary>试一道：每月 8 美元一定比 12 美元便宜吗？</summary>
+
+```text
+我们需要 5 个席位，只用 3 个月。请算出两种方案各要实际支付
+多少钱，列出算式，推荐一种方案，并说明能省多少钱。
+A：每人每月 8 美元，必须一次预付全年，不退款。
+B：每人每月 12 美元，按月付款，每月均可取消。
+不计税费和手续费。
+```
+
+[查看计算过程和参考答案](examples/pricing.zh.md)
+
+</details>
+
+<a id="tasks"></a>
+
+## 同类工具怎么选？
+
+| 任务 | 按需求选工具 |
+| --- | --- |
+| <a id="task-research"></a>**市场调研** | 搜索问答：[Vane](#vane) · 带引用的报告：[GPT-Researcher](#gpt-researcher) · 多 Agent 分工：[DeerFlow](#deerflow) |
+| <a id="task-monitor"></a>**追踪动态** | 关键词提醒：[TrendRadar](#trendradar) · 中英双语日报：[Horizon](#horizon) |
+| <a id="task-video"></a>**制作短视频** | 长视频切片：[AutoClip](#autoclip) · 从选题生成视频：[MoneyPrinterTurbo](#moneyprinterturbo) · 短剧分镜：[Toonflow](#toonflow) |
+| <a id="task-slides"></a>**演示稿** | 提示词生成 PPT：[Presenton](#presenton) · 处理多种办公文件：[GenOffice](#genoffice) |
+| <a id="task-knowledge"></a>**文档问答** | 核对引用：[RAGFlow](#ragflow) · 本地工作区：[AnythingLLM](#anythingllm) · 可视化知识库流程：[FastGPT](#fastgpt) |
+| <a id="task-meetings"></a>**语音转写** | 整理会议录音：[Meetily](#meetily) · 离线听写：[Handy](#handy) |
+| <a id="task-coding"></a>**编程** | VS Code 扩展：[Cline](#cline) · 终端：[Codex](#codex) · 桌面应用：[OpenCode](#opencode) · 自托管：[OpenHands](#openhands) |
+| <a id="task-automation"></a>**工作流自动化** | 可视化流程加代码：[n8n](#n8n) · MCP 集成：[Activepieces](#activepieces) · 可视化搭建 Agent：[Coze Studio](#coze-studio) |
 
 <a id="picks"></a>
 
@@ -30,22 +66,7 @@
 
 [截图来源](assets/picks/README.md)
 
-找到想留着下次用的工具？点右上角的 **Star**，收藏这份清单。
-
-<a id="tasks"></a>
-
-## 按任务找工具
-
-- <a id="task-research"></a>**做市场调研** — [DeerFlow](#deerflow) · [GPT-Researcher](#gpt-researcher) · [Vane](#vane)
-- <a id="task-monitor"></a>**关注竞品与行业动态** — [TrendRadar](#trendradar) · [Horizon](#horizon)
-- <a id="task-video"></a>**制作短视频** — [AutoClip](#autoclip) · [MoneyPrinterTurbo](#moneyprinterturbo) · [Toonflow](#toonflow)
-- <a id="task-slides"></a>**做演示稿** — [Presenton](#presenton) · [GenOffice](#genoffice)
-- <a id="task-knowledge"></a>**搭建知识库** — [RAGFlow](#ragflow) · [AnythingLLM](#anythingllm) · [FastGPT](#fastgpt)
-- <a id="task-meetings"></a>**转写会议或口述笔记** — [Meetily](#meetily) · [Handy](#handy)
-- <a id="task-coding"></a>**编写和审查代码** — [OpenHands](#openhands) · [Cline](#cline) · [Codex](#codex) · [OpenCode](#opencode)
-- <a id="task-automation"></a>**自动处理重复任务** — [n8n](#n8n) · [Activepieces](#activepieces) · [Coze Studio](#coze-studio)
-
-[如何选择 RAG 工具](#rag-与知识库) · 编程 Agent 与 MCP 示例：[T3 Code](#t3-code) · [next-ai-draw-io](#next-ai-draw-io) · [Activepieces](#activepieces)
+点右上角的 **Star**，下次选工具时可以直接回来用这些样题和对照表。
 
 <a id="weekly"></a>
 
@@ -57,48 +78,9 @@
 
 ## 最近收录
 
-- [Handy](#handy) · 2026-12-16
-- [Meetily](#meetily) · 2026-12-16
-- [Podcastfy](#podcastfy) · 2026-12-16
-- [Data Formulator](#data-formulator) · 2026-12-15
-- [Presenton](#presenton) · 2026-12-15
-- [TrendRadar](#trendradar) · 2026-12-15
-- [AiToEarn](#aitoearn) · 2026-12-11
-- [Onlook](#onlook) · 2026-12-11
-
-<a id="start"></a>
-
-## 可选：从 Vectoree 适配版开始
-
-以下 6 个项目有 Vectoree 适配版，可以克隆到本地并关联你的项目。也可以直接使用右栏的上游源码。
-
-| 我想做什么 | Vectoree 适配版 | 上游源码 |
-| --- | --- | --- |
-| 搭建带登录功能的聊天应用 | [Vectoree Starter](https://vectoree.ai/templates/vectoree-starter?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_vectoree-starter) | [VectoreeAI/vectoree-starter](https://github.com/VectoreeAI/vectoree-starter) |
-| 根据自己的文档回答问题 | [RAGFlow](https://vectoree.ai/templates/ragflow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_ragflow) | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) |
-| 把一项调研拆成多个步骤执行 | [DeerFlow](https://vectoree.ai/templates/deer-flow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_deer-flow) | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) |
-| 自托管多模型聊天界面 | [LibreChat](https://vectoree.ai/templates/librechat?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_librechat) | [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat) |
-| 搭建 AI 辅导工作区 | [DeepTutor](https://vectoree.ai/templates/deeptutor?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_deeptutor) | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
-| 用可视化编辑器搭建 Agent | [Coze Studio](https://vectoree.ai/templates/coze-studio?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_coze-studio) | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) |
-
-[用 Cursor、Claude Code 或 Codex 接入模板](https://docs.vectoree.ai/templates)
-
-<details>
-<summary>在本地运行 Vectoree Starter</summary>
-
-准备好 Git、Node.js 20+ 和一个已创建项目的 Vectoree 账号。
-
-```sh
-git clone https://github.com/VectoreeAI/vectoree-starter.git
-cd vectoree-starter
-npm install
-npm run dev
-```
-
-1. 打开 `http://127.0.0.1:5173`，登录 Vectoree，选中项目并点击 **Link**。
-2. 在本地应用中注册或登录，发送 `12 × 7 等于多少？`，检查回复中是否包含 `84`。
-
-</details>
+- 2026-12-16 · [Handy](#handy) · [Meetily](#meetily) · [Podcastfy](#podcastfy)
+- 2026-12-15 · [Data Formulator](#data-formulator) · [Presenton](#presenton) · [TrendRadar](#trendradar)
+- 2026-12-11 · [AiToEarn](#aitoearn) · [Onlook](#onlook)
 
 <a id="templates"></a>
 
@@ -988,6 +970,40 @@ AI 内容营销 Agent，可生成视频与图文内容，排期并发布到国�
 
 ---
 
+<a id="start"></a>
+
+## 可选：从 Vectoree 适配版开始
+
+以下 6 个项目有 Vectoree 适配版，可以克隆到本地并关联你的项目。也可以直接使用右栏的上游源码。
+
+| 我想做什么 | Vectoree 适配版 | 上游源码 |
+| --- | --- | --- |
+| 搭建带登录功能的聊天应用 | [Vectoree Starter](https://vectoree.ai/templates/vectoree-starter?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_vectoree-starter) | [VectoreeAI/vectoree-starter](https://github.com/VectoreeAI/vectoree-starter) |
+| 根据自己的文档回答问题 | [RAGFlow](https://vectoree.ai/templates/ragflow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_ragflow) | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) |
+| 把一项调研拆成多个步骤执行 | [DeerFlow](https://vectoree.ai/templates/deer-flow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_deer-flow) | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) |
+| 自托管多模型聊天界面 | [LibreChat](https://vectoree.ai/templates/librechat?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_librechat) | [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat) |
+| 搭建 AI 辅导工作区 | [DeepTutor](https://vectoree.ai/templates/deeptutor?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_deeptutor) | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
+| 用可视化编辑器搭建 Agent | [Coze Studio](https://vectoree.ai/templates/coze-studio?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_coze-studio) | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) |
+
+[用 Cursor、Claude Code 或 Codex 接入模板](https://docs.vectoree.ai/templates)
+
+<details>
+<summary>在本地运行 Vectoree Starter</summary>
+
+准备好 Git、Node.js 20+ 和一个已创建项目的 Vectoree 账号。
+
+```sh
+git clone https://github.com/VectoreeAI/vectoree-starter.git
+cd vectoree-starter
+npm install
+npm run dev
+```
+
+1. 打开 `http://127.0.0.1:5173`，登录 Vectoree，选中项目并点击 **Link**。
+2. 在本地应用中注册或登录，发送 `12 × 7 等于多少？`，检查回复中是否包含 `84`。
+
+</details>
+
 ## 相关列表
 
 同一片邻域里的其他精选列表——人们已经在用的 Agent、技能与模板。互补阅读，不是排名。
@@ -1022,4 +1038,4 @@ AI 内容营销 Agent，可生成视频与图文内容，排期并发布到国�
 
 [![Listed on Awesome AI Agent Templates](https://img.shields.io/badge/listed%20on-awesome%20ai%20agent%20templates-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates)
 
-> 由 [`data/templates/`](data/templates/) 生成。不要手改本文件。请修改数据文件并运行 `python3 scripts/generate_readmes.py`。
+> 根据 [`data/templates/`](data/templates/)、[`examples/`](examples/) 和 [`scripts/entries.py`](scripts/entries.py) 生成。请勿手改本文件，修改来源后运行 `python3 scripts/generate_readmes.py`。
