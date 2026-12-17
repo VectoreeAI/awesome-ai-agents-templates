@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-125-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-128-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **125 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **128 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -42,6 +42,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 | <a id="task-monitor"></a>**追踪动态** | 关键词提醒：[TrendRadar](#trendradar) · 中英双语日报：[Horizon](#horizon) |
 | <a id="task-video"></a>**制作短视频** | 长视频切片：[AutoClip](#autoclip) · 从选题生成视频：[MoneyPrinterTurbo](#moneyprinterturbo) · 短剧分镜：[Toonflow](#toonflow) |
 | <a id="task-slides"></a>**演示稿** | 提示词生成 PPT：[Presenton](#presenton) · 处理多种办公文件：[GenOffice](#genoffice) |
+| <a id="task-documents"></a>**文档处理** | 办公文件转 Markdown：[MarkItDown](#markitdown) · 扫描件和表格解析：[Docling](#docling) · 按章节检索长篇 PDF：[PageIndex](#pageindex) |
 | <a id="task-knowledge"></a>**文档问答** | 核对引用：[RAGFlow](#ragflow) · 本地工作区：[AnythingLLM](#anythingllm) · 可视化知识库流程：[FastGPT](#fastgpt) |
 | <a id="task-meetings"></a>**语音转写** | 整理会议录音：[Meetily](#meetily) · 离线听写：[Handy](#handy) |
 | <a id="task-coding"></a>**编程** | VS Code 扩展：[Cline](#cline) · 终端：[Codex](#codex) · 桌面应用：[OpenCode](#opencode) · 自托管：[OpenHands](#openhands) |
@@ -78,9 +79,9 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
+- 2026-12-17 · [Docling](#docling) · [MarkItDown](#markitdown) · [PageIndex](#pageindex)
 - 2026-12-16 · [Handy](#handy) · [Meetily](#meetily) · [Podcastfy](#podcastfy)
-- 2026-12-15 · [Data Formulator](#data-formulator) · [Presenton](#presenton) · [TrendRadar](#trendradar)
-- 2026-12-11 · [AiToEarn](#aitoearn) · [Onlook](#onlook)
+- 2026-12-15 · [Data Formulator](#data-formulator) · [Presenton](#presenton)
 
 <a id="templates"></a>
 
@@ -106,7 +107,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 - [对话与 Web 界面](#对话与-web-界面) (8)
 - [Agent 平台](#agent-平台) (10)
 - [工作流与自动化](#工作流与自动化) (3)
-- [RAG 与知识库](#rag-与知识库) (9)
+- [RAG 与知识库](#rag-与知识库) (12)
 - [研究与简报](#研究与简报) (4)
 - [浏览器 Agent](#浏览器-agent) (4)
 - [语音](#语音) (5)
@@ -639,6 +640,24 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 开源的企业 AI 对话与知识检索平台（前身为 Danswer），基于 [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx)。 <sub>★ 33,822</sub>
 
 上游许可证为混合授权：核心为 MIT，`ee/` 目录为 Onyx Enterprise License。
+
+---
+
+### Docling
+
+文档解析工具，支持扫描版 PDF 的 OCR 识别，可分析阅读顺序和表格结构，导出 Markdown 或 JSON，基于 [docling-project/docling](https://github.com/docling-project/docling)。
+
+---
+
+### MarkItDown
+
+Python 文件转换工具，可将 PDF、Word 文档、Excel 表格和 PowerPoint 演示稿转为 Markdown，方便语言模型读取，基于 [microsoft/markitdown](https://github.com/microsoft/markitdown)。
+
+---
+
+### PageIndex
+
+文档检索工具，为文字版 PDF 建立树形索引，让语言模型无需向量数据库就能定位相关章节，基于 [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)。
 
 ---
 

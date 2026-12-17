@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: PageIndex
+category: RAG and Knowledge
+repo: VectifyAI/PageIndex
+description:
+  en: Document retrieval tool that builds a tree index of text-based PDFs so a language model can locate relevant sections without a vector database
+  zh: 文档检索工具，为文字版 PDF 建立树形索引，让语言模型无需向量数据库就能定位相关章节
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

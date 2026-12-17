@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-125-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-128-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **125 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **128 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -42,6 +42,7 @@ Ignore taxes and fees. How much do we save with your choice?
 | <a id="task-monitor"></a>**Monitoring** | Keyword alerts: [TrendRadar](#trendradar) · Bilingual digest: [Horizon](#horizon) |
 | <a id="task-video"></a>**Short video** | Cut long footage: [AutoClip](#autoclip) · Start from a topic: [MoneyPrinterTurbo](#moneyprinterturbo) · Storyboard a short: [Toonflow](#toonflow) |
 | <a id="task-slides"></a>**Slides** | Prompt to PowerPoint: [Presenton](#presenton) · Work across Office files: [GenOffice](#genoffice) |
+| <a id="task-documents"></a>**Document processing** | Office files to Markdown: [MarkItDown](#markitdown) · Scanned PDFs and tables: [Docling](#docling) · Search long PDFs by section: [PageIndex](#pageindex) |
 | <a id="task-knowledge"></a>**Document Q&A** | Trace citations: [RAGFlow](#ragflow) · Local workspace: [AnythingLLM](#anythingllm) · Visual RAG workflows: [FastGPT](#fastgpt) |
 | <a id="task-meetings"></a>**Speech to text** | Meeting recordings: [Meetily](#meetily) · Offline dictation: [Handy](#handy) |
 | <a id="task-coding"></a>**Coding** | VS Code: [Cline](#cline) · CLI: [Codex](#codex) · Desktop app: [OpenCode](#opencode) · Self-hosted agents: [OpenHands](#openhands) |
@@ -78,9 +79,9 @@ Snapshot: 2026-12-16 UTC. Weekly gains need two readings seven days apart.
 
 ## Recently Added
 
+- 2026-12-17 · [Docling](#docling) · [MarkItDown](#markitdown) · [PageIndex](#pageindex)
 - 2026-12-16 · [Handy](#handy) · [Meetily](#meetily) · [Podcastfy](#podcastfy)
-- 2026-12-15 · [Data Formulator](#data-formulator) · [Presenton](#presenton) · [TrendRadar](#trendradar)
-- 2026-12-11 · [AiToEarn](#aitoearn) · [Onlook](#onlook)
+- 2026-12-15 · [Data Formulator](#data-formulator) · [Presenton](#presenton)
 
 <a id="templates"></a>
 
@@ -106,7 +107,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Chat and Web UI](#chat-and-web-ui) (8)
 - [Agent Platforms](#agent-platforms) (10)
 - [Workflow and Automation](#workflow-and-automation) (3)
-- [RAG and Knowledge](#rag-and-knowledge) (9)
+- [RAG and Knowledge](#rag-and-knowledge) (12)
 - [Research and Briefing](#research-and-briefing) (4)
 - [Browser Agents](#browser-agents) (4)
 - [Voice](#voice) (5)
@@ -639,6 +640,24 @@ Open-source LLM knowledge platform that turns documents into a queryable RAG, an
 Open-source enterprise AI chat and knowledge retrieval platform (formerly Danswer) based on [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx). <sub>★ 33,822</sub>
 
 Upstream license is mixed: MIT for the core, with the Onyx Enterprise License for the `ee/` directories.
+
+---
+
+### Docling
+
+Document parser that uses OCR for scanned PDFs, identifies reading order and table structure, and exports Markdown or JSON based on [docling-project/docling](https://github.com/docling-project/docling).
+
+---
+
+### MarkItDown
+
+Python tool for converting PDFs, Word documents, Excel spreadsheets and PowerPoint slides to Markdown for language models based on [microsoft/markitdown](https://github.com/microsoft/markitdown).
+
+---
+
+### PageIndex
+
+Document retrieval tool that builds a tree index of text-based PDFs so a language model can locate relevant sections without a vector database based on [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex).
 
 ---
 

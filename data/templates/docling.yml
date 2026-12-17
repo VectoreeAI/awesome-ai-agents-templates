@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Docling
+category: RAG and Knowledge
+repo: docling-project/docling
+description:
+  en: Document parser that uses OCR for scanned PDFs, identifies reading order and table structure, and exports Markdown or JSON
+  zh: 文档解析工具，支持扫描版 PDF 的 OCR 识别，可分析阅读顺序和表格结构，导出 Markdown 或 JSON
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
