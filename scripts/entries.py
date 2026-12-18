@@ -529,6 +529,16 @@ def render_body(entries: list[dict], lang: str, totals: dict[str, int]) -> str:
                 "想在本地管理知识库，先看 [AnythingLLM](#anythingllm)；"
                 "想把知识库接入可视化工作流，先看 [FastGPT](#fastgpt)。"
             )
+            if {"Mem0", "Graphiti", "Cognee"} <= {r["name"] for r in rows}:
+                guide += (
+                    " To keep what an agent has already learned, use [Mem0](#mem0) for facts from a chat, "
+                    "[Graphiti](#graphiti) when those facts change over time, or "
+                    "[Cognee](#cognee) to search that memory on this computer."
+                    if lang == "en" else
+                    "想记下 Agent 已经学过的内容：对话里的事实看 [Mem0](#mem0)，"
+                    "事实会变看 [Graphiti](#graphiti)，"
+                    "想在本机检索看 [Cognee](#cognee)。"
+                )
             cards = f"{guide}\n\n{cards}"
         sections.append(f"## {heading}\n\n{cards}")
     return "\n\n".join(sections)
@@ -705,6 +715,11 @@ TASKS = (
         ("RAGFlow", "Trace citations", "核对引用"),
         ("AnythingLLM", "Local workspace", "本地工作区"),
         ("FastGPT", "Visual RAG workflows", "可视化知识库流程"),
+    )),
+    ("memory", "Agent memory", "Agent 记忆", (
+        ("Mem0", "Facts from a chat", "记住对话里的事实"),
+        ("Graphiti", "Facts that change", "事实会随时间变化"),
+        ("Cognee", "Search on this computer", "在本机检索记忆"),
     )),
     ("meetings", "Speech to text", "语音转写", (
         ("Meetily", "Meeting recordings", "整理会议录音"),
