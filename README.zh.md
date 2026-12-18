@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-128-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-131-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **128 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **131 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -79,9 +79,9 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
+- 2026-12-18 · [Cognee](#cognee) · [Graphiti](#graphiti) · [Mem0](#mem0)
 - 2026-12-17 · [Docling](#docling) · [MarkItDown](#markitdown) · [PageIndex](#pageindex)
-- 2026-12-16 · [Handy](#handy) · [Meetily](#meetily) · [Podcastfy](#podcastfy)
-- 2026-12-15 · [Data Formulator](#data-formulator) · [Presenton](#presenton)
+- 2026-12-16 · [Handy](#handy) · [Meetily](#meetily)
 
 <a id="templates"></a>
 
@@ -107,7 +107,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 - [对话与 Web 界面](#对话与-web-界面) (8)
 - [Agent 平台](#agent-平台) (10)
 - [工作流与自动化](#工作流与自动化) (3)
-- [RAG 与知识库](#rag-与知识库) (12)
+- [RAG 与知识库](#rag-与知识库) (15)
 - [研究与简报](#研究与简报) (4)
 - [浏览器 Agent](#浏览器-agent) (4)
 - [语音](#语音) (5)
@@ -643,15 +643,33 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ---
 
+### Cognee
+
+Python 包，把文档和对话存成可检索的记忆；未配置语言模型密钥时，可用本机小模型建立并搜索这些记忆，基于 [topoteretes/cognee](https://github.com/topoteretes/cognee)。
+
+---
+
 ### Docling
 
 文档解析工具，支持扫描版 PDF 的 OCR 识别，可分析阅读顺序和表格结构，导出 Markdown 或 JSON，基于 [docling-project/docling](https://github.com/docling-project/docling)。 <sub>★ 72,103</sub>
 
 ---
 
+### Graphiti
+
+为 Agent 构建随时间变化的知识图谱，记录每条事实的有效时间和来源，并按语义、关键词和图关系检索，基于 [getzep/graphiti](https://github.com/getzep/graphiti)。
+
+---
+
 ### MarkItDown
 
 Python 文件转换工具，可将 PDF、Word 文档、Excel 表格和 PowerPoint 演示稿转为 Markdown，方便语言模型读取，基于 [microsoft/markitdown](https://github.com/microsoft/markitdown)。 <sub>★ 202,458</sub>
+
+---
+
+### Mem0
+
+从对话中抽取事实，按用户、会话和 Agent 存入向量库和 SQLite，供 Agent 之后检索，基于 [mem0ai/mem0](https://github.com/mem0ai/mem0)。
 
 ---
 

@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Graphiti
+category: RAG and Knowledge
+repo: getzep/graphiti
+description:
+  en: Builds a temporal knowledge graph for agents, recording when each fact was true and which source it came from, then searches by meaning, keywords, and graph links
+  zh: 为 Agent 构建随时间变化的知识图谱，记录每条事实的有效时间和来源，并按语义、关键词和图关系检索
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
