@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Freefall
+category: Desktop Cowork
+repo: walidboulanouar/freefall
+description:
+  en: Voice and screen desktop agent for macOS, with Windows and Linux previews, that streams voice and screen input to control apps using cloud or local models
+  zh: 语音加屏幕操控桌面 Agent，支持 macOS（含 Windows 和 Linux 预览版），通过实时语音与屏幕流操控应用，可接入云端或本地模型
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

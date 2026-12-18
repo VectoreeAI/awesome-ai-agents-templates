@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-131-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-134-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **131 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **134 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -79,9 +79,8 @@ Snapshot: 2026-12-17 UTC. Weekly gains need two readings seven days apart.
 
 ## Recently Added
 
-- 2026-12-18 · [Cognee](#cognee) · [Graphiti](#graphiti) · [Mem0](#mem0)
-- 2026-12-17 · [Docling](#docling) · [MarkItDown](#markitdown) · [PageIndex](#pageindex)
-- 2026-12-16 · [Handy](#handy) · [Meetily](#meetily)
+- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
+- 2026-12-17 · [Docling](#docling) · [MarkItDown](#markitdown)
 
 <a id="templates"></a>
 
@@ -102,7 +101,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 - [Coding Agents](#coding-agents) (21)
 - [Coding Agent Workspaces](#coding-agent-workspaces) (5)
-- [Desktop Cowork](#desktop-cowork) (8)
+- [Desktop Cowork](#desktop-cowork) (10)
 - [Personal Assistants](#personal-assistants) (14)
 - [Chat and Web UI](#chat-and-web-ui) (8)
 - [Agent Platforms](#agent-platforms) (10)
@@ -112,7 +111,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Browser Agents](#browser-agents) (4)
 - [Voice](#voice) (5)
 - [Video and Media](#video-and-media) (6)
-- [Design and Office](#design-and-office) (6)
+- [Design and Office](#design-and-office) (7)
 - [Team Workspaces](#team-workspaces) (6)
 - [Model Gateways](#model-gateways) (2)
 - [Finance and Trading](#finance-and-trading) (3)
@@ -334,6 +333,18 @@ Desktop AI coworker app that researches, writes, and reviews code on your machin
 ### Munder Difflin
 
 Desktop app that runs a visual AI office on your computer, where you assign each agent a role and model, reuse existing Claude Code, Codex, Gemini CLI, OpenCode or Pi subscriptions, and have an orchestrator named Michael dispatch work based on [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin). <sub>★ 10,656</sub>
+
+---
+
+### Agent S
+
+Open-source computer-use agent and desktop app for macOS, Windows, and Linux that sees the screen and completes tasks by clicking, typing, and scrolling across desktop and web apps, with an optional local sandbox and Ollama mode based on [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S).
+
+---
+
+### Freefall
+
+Voice and screen desktop agent for macOS, with Windows and Linux previews, that streams voice and screen input to control apps using cloud or local models based on [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall).
 
 ---
 
@@ -832,6 +843,14 @@ AI diagramming app and MCP server that creates and edits draw.io flowcharts and 
 ### Data Formulator
 
 AI data analysis workspace for asking questions about tables, comparing charts and sharing reports based on [microsoft/data-formulator](https://github.com/microsoft/data-formulator). <sub>★ 17,772</sub>
+
+---
+
+### InkOS
+
+Story creation AI agent workbench for long-form and short fiction, scripts, interactive film and games, and long-document translation, with a Studio web interface, TUI, and CLI based on [Narcooo/inkos](https://github.com/Narcooo/inkos).
+
+Upstream license is AGPL-3.0.
 
 ---
 

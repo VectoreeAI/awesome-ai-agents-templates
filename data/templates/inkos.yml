@@ -1,0 +1,16 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: InkOS
+category: Design and Office
+repo: Narcooo/inkos
+description:
+  en: Story creation AI agent workbench for long-form and short fiction, scripts, interactive film and games, and long-document translation, with a Studio web interface, TUI, and CLI
+  zh: 故事创作 AI Agent 工作台，覆盖长篇与短篇小说、剧本、互动影游和长文翻译，提供 Studio 网页界面、TUI 和 CLI
+license_line:
+  en: Upstream license is AGPL-3.0.
+  zh: 上游许可证为 AGPL-3.0。
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
