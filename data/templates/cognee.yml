@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Cognee
+category: RAG and Knowledge
+repo: topoteretes/cognee
+description:
+  en: Python package that stores documents and conversations as searchable memory, and can build and search that memory with small on-device models when no language-model key is configured
+  zh: Python 包，把文档和对话存成可检索的记忆；未配置语言模型密钥时，可用本机小模型建立并搜索这些记忆
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Mem0
+category: RAG and Knowledge
+repo: mem0ai/mem0
+description:
+  en: Extracts facts from conversations and stores them by user, session, and agent in a vector store and SQLite so an agent can search them later
+  zh: 从对话中抽取事实，按用户、会话和 Agent 存入向量库和 SQLite，供 Agent 之后检索
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

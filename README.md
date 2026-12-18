@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-128-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-131-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **128 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **131 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -79,9 +79,9 @@ Snapshot: 2026-12-17 UTC. Weekly gains need two readings seven days apart.
 
 ## Recently Added
 
+- 2026-12-18 · [Cognee](#cognee) · [Graphiti](#graphiti) · [Mem0](#mem0)
 - 2026-12-17 · [Docling](#docling) · [MarkItDown](#markitdown) · [PageIndex](#pageindex)
-- 2026-12-16 · [Handy](#handy) · [Meetily](#meetily) · [Podcastfy](#podcastfy)
-- 2026-12-15 · [Data Formulator](#data-formulator) · [Presenton](#presenton)
+- 2026-12-16 · [Handy](#handy) · [Meetily](#meetily)
 
 <a id="templates"></a>
 
@@ -107,7 +107,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Chat and Web UI](#chat-and-web-ui) (8)
 - [Agent Platforms](#agent-platforms) (10)
 - [Workflow and Automation](#workflow-and-automation) (3)
-- [RAG and Knowledge](#rag-and-knowledge) (12)
+- [RAG and Knowledge](#rag-and-knowledge) (15)
 - [Research and Briefing](#research-and-briefing) (4)
 - [Browser Agents](#browser-agents) (4)
 - [Voice](#voice) (5)
@@ -643,15 +643,33 @@ Upstream license is mixed: MIT for the core, with the Onyx Enterprise License fo
 
 ---
 
+### Cognee
+
+Python package that stores documents and conversations as searchable memory, and can build and search that memory with small on-device models when no language-model key is configured based on [topoteretes/cognee](https://github.com/topoteretes/cognee).
+
+---
+
 ### Docling
 
 Document parser that uses OCR for scanned PDFs, identifies reading order and table structure, and exports Markdown or JSON based on [docling-project/docling](https://github.com/docling-project/docling). <sub>★ 72,103</sub>
 
 ---
 
+### Graphiti
+
+Builds a temporal knowledge graph for agents, recording when each fact was true and which source it came from, then searches by meaning, keywords, and graph links based on [getzep/graphiti](https://github.com/getzep/graphiti).
+
+---
+
 ### MarkItDown
 
 Python tool for converting PDFs, Word documents, Excel spreadsheets and PowerPoint slides to Markdown for language models based on [microsoft/markitdown](https://github.com/microsoft/markitdown). <sub>★ 202,458</sub>
+
+---
+
+### Mem0
+
+Extracts facts from conversations and stores them by user, session, and agent in a vector store and SQLite so an agent can search them later based on [mem0ai/mem0](https://github.com/mem0ai/mem0).
 
 ---
 
