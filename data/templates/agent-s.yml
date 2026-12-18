@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Agent S
+category: Desktop Cowork
+repo: simular-ai/Agent-S
+description:
+  en: Open-source computer-use agent and desktop app for macOS, Windows, and Linux that sees the screen and completes tasks by clicking, typing, and scrolling across desktop and web apps, with an optional local sandbox and Ollama mode
+  zh: 开源桌面操控（Computer Use）Agent 与桌面应用，支持 macOS、Windows 和 Linux，通过识别屏幕在桌面和网页应用中点击、输入和滚动以完成任务，可选本地沙盒与 Ollama 离线模式
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

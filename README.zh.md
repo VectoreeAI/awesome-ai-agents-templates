@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-131-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-134-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **131 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **134 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -79,9 +79,8 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
-- 2026-12-18 · [Cognee](#cognee) · [Graphiti](#graphiti) · [Mem0](#mem0)
-- 2026-12-17 · [Docling](#docling) · [MarkItDown](#markitdown) · [PageIndex](#pageindex)
-- 2026-12-16 · [Handy](#handy) · [Meetily](#meetily)
+- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
+- 2026-12-17 · [Docling](#docling) · [MarkItDown](#markitdown)
 
 <a id="templates"></a>
 
@@ -102,7 +101,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 - [编程 Agent](#编程-agent) (21)
 - [编程 Agent 工作台](#编程-agent-工作台) (5)
-- [桌面协作](#桌面协作) (8)
+- [桌面协作](#桌面协作) (10)
 - [个人助手](#个人助手) (14)
 - [对话与 Web 界面](#对话与-web-界面) (8)
 - [Agent 平台](#agent-平台) (10)
@@ -112,7 +111,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 - [浏览器 Agent](#浏览器-agent) (4)
 - [语音](#语音) (5)
 - [视频与媒体](#视频与媒体) (6)
-- [设计与办公](#设计与办公) (6)
+- [设计与办公](#设计与办公) (7)
 - [团队工作区](#团队工作区) (6)
 - [模型网关](#模型网关) (2)
 - [金融与交易](#金融与交易) (3)
@@ -334,6 +333,18 @@ CopilotKit 的可自托管 AI 同事工作区，提供桌面安装包与 Kuberne
 ### Munder Difflin
 
 在自己电脑上运行的可视化 AI 办公室桌面应用：给每个 Agent 分配角色和模型，复用已有的 Claude Code、Codex、Gemini CLI、OpenCode 或 Pi 等订阅，由编排器 Michael 分派任务，基于 [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin)。 <sub>★ 10,656</sub>
+
+---
+
+### Agent S
+
+开源桌面操控（Computer Use）Agent 与桌面应用，支持 macOS、Windows 和 Linux，通过识别屏幕在桌面和网页应用中点击、输入和滚动以完成任务，可选本地沙盒与 Ollama 离线模式，基于 [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)。
+
+---
+
+### Freefall
+
+语音加屏幕操控桌面 Agent，支持 macOS（含 Windows 和 Linux 预览版），通过实时语音与屏幕流操控应用，可接入云端或本地模型，基于 [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)。
 
 ---
 
@@ -832,6 +843,14 @@ AI 绘图应用与 MCP 服务器，可通过对话在 Web 和桌面上创建、�
 ### Data Formulator
 
 支持用自然语言查询表格数据、对比图表和分享报告的 AI 数据分析工作区，基于 [microsoft/data-formulator](https://github.com/microsoft/data-formulator)。 <sub>★ 17,772</sub>
+
+---
+
+### InkOS
+
+故事创作 AI Agent 工作台，覆盖长篇与短篇小说、剧本、互动影游和长文翻译，提供 Studio 网页界面、TUI 和 CLI，基于 [Narcooo/inkos](https://github.com/Narcooo/inkos)。
+
+上游许可证为 AGPL-3.0。
 
 ---
 
