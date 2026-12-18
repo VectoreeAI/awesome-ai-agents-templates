@@ -1,6 +1,7 @@
 # Edit this file, then run: python3 scripts/generate_readmes.py
 name: Mem0
 category: RAG and Knowledge
+order: 10
 repo: mem0ai/mem0
 description:
   en: Extracts facts from conversations and stores them by user, session, and agent in a vector store and SQLite so an agent can search them later

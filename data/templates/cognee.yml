@@ -1,6 +1,7 @@
 # Edit this file, then run: python3 scripts/generate_readmes.py
 name: Cognee
 category: RAG and Knowledge
+order: 12
 repo: topoteretes/cognee
 description:
   en: Python package that stores documents and conversations as searchable memory, and can build and search that memory with small on-device models when no language-model key is configured
