@@ -44,6 +44,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 | <a id="task-slides"></a>**演示稿** | 提示词生成 PPT：[Presenton](#presenton) · 处理多种办公文件：[GenOffice](#genoffice) |
 | <a id="task-documents"></a>**文档处理** | 办公文件转 Markdown：[MarkItDown](#markitdown) · 扫描件和表格解析：[Docling](#docling) · 按章节检索长篇 PDF：[PageIndex](#pageindex) |
 | <a id="task-knowledge"></a>**文档问答** | 核对引用：[RAGFlow](#ragflow) · 本地工作区：[AnythingLLM](#anythingllm) · 可视化知识库流程：[FastGPT](#fastgpt) |
+| <a id="task-memory"></a>**Agent 记忆** | 记住对话里的事实：[Mem0](#mem0) · 事实会随时间变化：[Graphiti](#graphiti) · 在本机检索记忆：[Cognee](#cognee) |
 | <a id="task-meetings"></a>**语音转写** | 整理会议录音：[Meetily](#meetily) · 离线听写：[Handy](#handy) |
 | <a id="task-coding"></a>**编程** | VS Code 扩展：[Cline](#cline) · 终端：[Codex](#codex) · 桌面应用：[OpenCode](#opencode) · 自托管：[OpenHands](#openhands) |
 | <a id="task-automation"></a>**工作流自动化** | 可视化流程加代码：[n8n](#n8n) · MCP 集成：[Activepieces](#activepieces) · 可视化搭建 Agent：[Coze Studio](#coze-studio) |
@@ -592,7 +593,7 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ## RAG 与知识库
 
-需要解析复杂文档、核对引用，先看 [RAGFlow](#ragflow)；想在本地管理知识库，先看 [AnythingLLM](#anythingllm)；想把知识库接入可视化工作流，先看 [FastGPT](#fastgpt)。
+需要解析复杂文档、核对引用，先看 [RAGFlow](#ragflow)；想在本地管理知识库，先看 [AnythingLLM](#anythingllm)；想把知识库接入可视化工作流，先看 [FastGPT](#fastgpt)。想记下 Agent 已经学过的内容：对话里的事实看 [Mem0](#mem0)，事实会变看 [Graphiti](#graphiti)，想在本机检索看 [Cognee](#cognee)。
 
 ### RAGFlow
 
@@ -654,6 +655,18 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ---
 
+### Mem0
+
+从对话中抽取事实，按用户、会话和 Agent 存入向量库和 SQLite，供 Agent 之后检索，基于 [mem0ai/mem0](https://github.com/mem0ai/mem0)。 <sub>★ 70,837</sub>
+
+---
+
+### Graphiti
+
+为 Agent 构建随时间变化的知识图谱，记录每条事实的有效时间和来源，并按语义、关键词和图关系检索，基于 [getzep/graphiti](https://github.com/getzep/graphiti)。 <sub>★ 33,757</sub>
+
+---
+
 ### Cognee
 
 Python 包，把文档和对话存成可检索的记忆；未配置语言模型密钥时，可用本机小模型建立并搜索这些记忆，基于 [topoteretes/cognee](https://github.com/topoteretes/cognee)。 <sub>★ 34,131</sub>
@@ -666,21 +679,9 @@ Python 包，把文档和对话存成可检索的记忆；未配置语言模型�
 
 ---
 
-### Graphiti
-
-为 Agent 构建随时间变化的知识图谱，记录每条事实的有效时间和来源，并按语义、关键词和图关系检索，基于 [getzep/graphiti](https://github.com/getzep/graphiti)。 <sub>★ 33,757</sub>
-
----
-
 ### MarkItDown
 
 Python 文件转换工具，可将 PDF、Word 文档、Excel 表格和 PowerPoint 演示稿转为 Markdown，方便语言模型读取，基于 [microsoft/markitdown](https://github.com/microsoft/markitdown)。 <sub>★ 203,664</sub>
-
----
-
-### Mem0
-
-从对话中抽取事实，按用户、会话和 Agent 存入向量库和 SQLite，供 Agent 之后检索，基于 [mem0ai/mem0](https://github.com/mem0ai/mem0)。 <sub>★ 70,837</sub>
 
 ---
 

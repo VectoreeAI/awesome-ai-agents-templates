@@ -44,6 +44,7 @@ Ignore taxes and fees. How much do we save with your choice?
 | <a id="task-slides"></a>**Slides** | Prompt to PowerPoint: [Presenton](#presenton) · Work across Office files: [GenOffice](#genoffice) |
 | <a id="task-documents"></a>**Document processing** | Office files to Markdown: [MarkItDown](#markitdown) · Scanned PDFs and tables: [Docling](#docling) · Search long PDFs by section: [PageIndex](#pageindex) |
 | <a id="task-knowledge"></a>**Document Q&A** | Trace citations: [RAGFlow](#ragflow) · Local workspace: [AnythingLLM](#anythingllm) · Visual RAG workflows: [FastGPT](#fastgpt) |
+| <a id="task-memory"></a>**Agent memory** | Facts from a chat: [Mem0](#mem0) · Facts that change: [Graphiti](#graphiti) · Search on this computer: [Cognee](#cognee) |
 | <a id="task-meetings"></a>**Speech to text** | Meeting recordings: [Meetily](#meetily) · Offline dictation: [Handy](#handy) |
 | <a id="task-coding"></a>**Coding** | VS Code: [Cline](#cline) · CLI: [Codex](#codex) · Desktop app: [OpenCode](#opencode) · Self-hosted agents: [OpenHands](#openhands) |
 | <a id="task-automation"></a>**Automation** | Mix code and visual steps: [n8n](#n8n) · MCP integrations: [Activepieces](#activepieces) · Visual agent builder: [Coze Studio](#coze-studio) |
@@ -592,7 +593,7 @@ Official n8n starter kit for spinning up a local, self-hosted AI and automation 
 
 ## RAG and Knowledge
 
-Start with [RAGFlow](#ragflow) for complex documents and citations, [AnythingLLM](#anythingllm) for a local-first workspace, or [FastGPT](#fastgpt) to build visual workflows around a knowledge base.
+Start with [RAGFlow](#ragflow) for complex documents and citations, [AnythingLLM](#anythingllm) for a local-first workspace, or [FastGPT](#fastgpt) to build visual workflows around a knowledge base. To keep what an agent has already learned, use [Mem0](#mem0) for facts from a chat, [Graphiti](#graphiti) when those facts change over time, or [Cognee](#cognee) to search that memory on this computer.
 
 ### RAGFlow
 
@@ -654,6 +655,18 @@ Upstream license is mixed: MIT for the core, with the Onyx Enterprise License fo
 
 ---
 
+### Mem0
+
+Extracts facts from conversations and stores them by user, session, and agent in a vector store and SQLite so an agent can search them later based on [mem0ai/mem0](https://github.com/mem0ai/mem0). <sub>★ 70,837</sub>
+
+---
+
+### Graphiti
+
+Builds a temporal knowledge graph for agents, recording when each fact was true and which source it came from, then searches by meaning, keywords, and graph links based on [getzep/graphiti](https://github.com/getzep/graphiti). <sub>★ 33,757</sub>
+
+---
+
 ### Cognee
 
 Python package that stores documents and conversations as searchable memory, and can build and search that memory with small on-device models when no language-model key is configured based on [topoteretes/cognee](https://github.com/topoteretes/cognee). <sub>★ 34,131</sub>
@@ -666,21 +679,9 @@ Document parser that uses OCR for scanned PDFs, identifies reading order and tab
 
 ---
 
-### Graphiti
-
-Builds a temporal knowledge graph for agents, recording when each fact was true and which source it came from, then searches by meaning, keywords, and graph links based on [getzep/graphiti](https://github.com/getzep/graphiti). <sub>★ 33,757</sub>
-
----
-
 ### MarkItDown
 
 Python tool for converting PDFs, Word documents, Excel spreadsheets and PowerPoint slides to Markdown for language models based on [microsoft/markitdown](https://github.com/microsoft/markitdown). <sub>★ 203,664</sub>
-
----
-
-### Mem0
-
-Extracts facts from conversations and stores them by user, session, and agent in a vector store and SQLite so an agent can search them later based on [mem0ai/mem0](https://github.com/mem0ai/mem0). <sub>★ 70,837</sub>
 
 ---
 

@@ -1,6 +1,7 @@
 # Edit this file, then run: python3 scripts/generate_readmes.py
 name: Graphiti
 category: RAG and Knowledge
+order: 11
 repo: getzep/graphiti
 description:
   en: Builds a temporal knowledge graph for agents, recording when each fact was true and which source it came from, then searches by meaning, keywords, and graph links
