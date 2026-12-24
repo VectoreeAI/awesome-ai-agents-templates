@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-134-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-135-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **134 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **135 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -84,8 +84,9 @@ Star this repository to keep the examples and tool comparisons handy.
 
 ## Recently Added
 
+- 2026-12-24 · [OpenJarvis](#openjarvis)
 - 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
-- 2026-12-17 · [Docling](#docling) · [MarkItDown](#markitdown)
+- 2026-12-17 · [Docling](#docling)
 
 <a id="templates"></a>
 
@@ -107,7 +108,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Coding Agents](#coding-agents) (21)
 - [Coding Agent Workspaces](#coding-agent-workspaces) (5)
 - [Desktop Cowork](#desktop-cowork) (10)
-- [Personal Assistants](#personal-assistants) (14)
+- [Personal Assistants](#personal-assistants) (15)
 - [Chat and Web UI](#chat-and-web-ui) (8)
 - [Agent Platforms](#agent-platforms) (10)
 - [Workflow and Automation](#workflow-and-automation) (3)
@@ -440,6 +441,12 @@ On-device AI agent for Android that operates apps and the web to get things done
 ### NanoClaw
 
 Self-hosted always-on personal assistant that runs each agent in its own container and talks over Slack, Telegram, Discord, and WhatsApp based on [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw). <sub>★ 31,349</sub>
+
+---
+
+### OpenJarvis
+
+Local-first personal AI agent from Stanford that runs models on your own device through Ollama, with a CLI, a browser GUI, and desktop apps, and built-in agents for a spoken morning digest, deep research, and scheduled monitoring based on [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis).
 
 ---
 

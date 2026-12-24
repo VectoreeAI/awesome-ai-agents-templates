@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-134-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-135-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **134 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **135 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -84,8 +84,9 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
+- 2026-12-24 · [OpenJarvis](#openjarvis)
 - 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
-- 2026-12-17 · [Docling](#docling) · [MarkItDown](#markitdown)
+- 2026-12-17 · [Docling](#docling)
 
 <a id="templates"></a>
 
@@ -107,7 +108,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 - [编程 Agent](#编程-agent) (21)
 - [编程 Agent 工作台](#编程-agent-工作台) (5)
 - [桌面协作](#桌面协作) (10)
-- [个人助手](#个人助手) (14)
+- [个人助手](#个人助手) (15)
 - [对话与 Web 界面](#对话与-web-界面) (8)
 - [Agent 平台](#agent-平台) (10)
 - [工作流与自动化](#工作流与自动化) (3)
@@ -440,6 +441,12 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 ### NanoClaw
 
 可自托管、始终在线的个人助手，每个 Agent 运行在自己的容器中，并通过 Slack、Telegram、Discord 与 WhatsApp 对话，基于 [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw)。 <sub>★ 31,349</sub>
+
+---
+
+### OpenJarvis
+
+斯坦福推出的本地优先个人 AI Agent，通过 Ollama 在自己的设备上运行模型，提供 CLI、浏览器图形界面和桌面应用，内置语音早间简报、深度研究和定时监控等 Agent，基于 [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis)。
 
 ---
 

@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: OpenJarvis
+category: Personal Assistants
+repo: open-jarvis/OpenJarvis
+description:
+  en: Local-first personal AI agent from Stanford that runs models on your own device through Ollama, with a CLI, a browser GUI, and desktop apps, and built-in agents for a spoken morning digest, deep research, and scheduled monitoring
+  zh: 斯坦福推出的本地优先个人 AI Agent，通过 Ollama 在自己的设备上运行模型，提供 CLI、浏览器图形界面和桌面应用，内置语音早间简报、深度研究和定时监控等 Agent
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
