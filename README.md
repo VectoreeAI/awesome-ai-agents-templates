@@ -74,13 +74,13 @@ Star this repository to keep the examples and tool comparisons handy.
 
 ## Trending this week
 
-2026-12-16 → 2026-12-23 UTC · Net GitHub stars gained across 125 comparable projects
+2026-12-17 → 2026-12-24 UTC · Net GitHub stars gained across 128 comparable projects
 
-1. [Orca](#orca) · **+19,783** ★
-2. [T3 Code](#t3-code) · **+7,263** ★
-3. [HyperFrames](#hyperframes) · **+5,030** ★
-4. [DeepSeek Harness](#deepseek-harness) · **+3,377** ★
-5. [Vibe-Trading](#vibe-trading) · **+2,892** ★
+1. [Orca](#orca) · **+18,908** ★
+2. [T3 Code](#t3-code) · **+6,935** ★
+3. [HyperFrames](#hyperframes) · **+3,812** ★
+4. [DeepSeek Harness](#deepseek-harness) · **+3,192** ★
+5. [Vibe-Trading](#vibe-trading) · **+3,162** ★
 
 ## Recently Added
 
@@ -92,7 +92,7 @@ Star this repository to keep the examples and tool comparisons handy.
 
 ## Contents
 
-★ GitHub · 2026-12-23 UTC · Counts are for the upstream repositories. [How the rankings work](contributing.md#star-counts)
+★ GitHub · 2026-12-24 UTC · Counts are for the upstream repositories. [How the rankings work](contributing.md#star-counts)
 
 A listing is not a security review. Read the upstream repository before you deploy one.
 
@@ -132,127 +132,127 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 ### OpenHands
 
-Self-hosted AI-driven development agent based on [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands). <sub>★ 96,189</sub>
+Self-hosted AI-driven development agent based on [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands). <sub>★ 96,275</sub>
 
 ---
 
 ### Open Interpreter
 
-Local coding agent for open models based on [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter). <sub>★ 69,123</sub>
+Local coding agent for open models based on [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter). <sub>★ 69,124</sub>
 
 ---
 
 ### OpenCode
 
-Open-source coding agent based on [anomalyco/opencode](https://github.com/anomalyco/opencode). <sub>★ 235,582</sub>
+Open-source coding agent based on [anomalyco/opencode](https://github.com/anomalyco/opencode). <sub>★ 235,938</sub>
 
 ---
 
 ### goose
 
-Extensible open-source AI agent that can install, execute, edit, and test with any LLM based on [aaif-goose/goose](https://github.com/aaif-goose/goose). <sub>★ 58,121</sub>
+Extensible open-source AI agent that can install, execute, edit, and test with any LLM based on [aaif-goose/goose](https://github.com/aaif-goose/goose). <sub>★ 58,175</sub>
 
 ---
 
 ### Cline
 
-Autonomous coding agent as an SDK, IDE extension, and CLI based on [cline/cline](https://github.com/cline/cline). <sub>★ 72,316</sub>
+Autonomous coding agent as an SDK, IDE extension, and CLI based on [cline/cline](https://github.com/cline/cline). <sub>★ 72,341</sub>
 
 ---
 
 ### bolt.diy
 
-Prompt-to-full-stack web app builder using any LLM based on [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy). <sub>★ 20,237</sub>
+Prompt-to-full-stack web app builder using any LLM based on [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy). <sub>★ 20,240</sub>
 
 ---
 
 ### Codex
 
-OpenAI's coding agent that runs in your terminal based on [openai/codex](https://github.com/openai/codex). <sub>★ 139,791</sub>
+OpenAI's coding agent that runs in your terminal based on [openai/codex](https://github.com/openai/codex). <sub>★ 139,904</sub>
 
 ---
 
 ### Pi
 
-Installable coding agent CLI/TUI based on [earendil-works/pi](https://github.com/earendil-works/pi). <sub>★ 128,879</sub>
+Installable coding agent CLI/TUI based on [earendil-works/pi](https://github.com/earendil-works/pi). <sub>★ 129,289</sub>
 
 ---
 
 ### Gemini CLI
 
-Google's official terminal coding agent based on [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli). <sub>★ 110,206</sub>
+Google's official terminal coding agent based on [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli). <sub>★ 110,229</sub>
 
 ---
 
 ### Qwen Code
 
-Qwen's official terminal coding agent based on [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code). <sub>★ 31,543</sub>
+Qwen's official terminal coding agent based on [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code). <sub>★ 31,561</sub>
 
 ---
 
 ### Kilo Code
 
-All-in-one open-source coding agent platform based on [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode). <sub>★ 28,385</sub>
+All-in-one open-source coding agent platform based on [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode). <sub>★ 28,398</sub>
 
 ---
 
 ### ChatDev
 
-Multi-agent software development platform based on [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev). <sub>★ 35,004</sub>
+Multi-agent software development platform based on [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev). <sub>★ 35,010</sub>
 
 ---
 
 ### Continue
 
-Open-source coding agent for VS Code, JetBrains, CLI, and CI based on [continuedev/continue](https://github.com/continuedev/continue). <sub>★ 36,722</sub>
+Open-source coding agent for VS Code, JetBrains, CLI, and CI based on [continuedev/continue](https://github.com/continuedev/continue). <sub>★ 36,729</sub>
 
 ---
 
 ### ZCode
 
-Z.ai's official coding agent for terminal, desktop and browser based on [zai-org/ZCode](https://github.com/zai-org/ZCode). <sub>★ 9,270</sub>
+Z.ai's official coding agent for terminal, desktop and browser based on [zai-org/ZCode](https://github.com/zai-org/ZCode). <sub>★ 9,275</sub>
 
 ---
 
 ### Kimi Code
 
-Moonshot AI's official terminal coding agent based on [MoonshotAI/kimi-code](https://github.com/MoonshotAI/kimi-code). <sub>★ 8,480</sub>
+Moonshot AI's official terminal coding agent based on [MoonshotAI/kimi-code](https://github.com/MoonshotAI/kimi-code). <sub>★ 8,484</sub>
 
 ---
 
 ### Codewhale
 
-Rust terminal coding agent that works with any model and can split work across multiple agents based on [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale). <sub>★ 41,311</sub>
+Rust terminal coding agent that works with any model and can split work across multiple agents based on [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale). <sub>★ 41,316</sub>
 
 ---
 
 ### MiMo Code
 
-Xiaomi's official coding agent CLI based on [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code). <sub>★ 13,803</sub>
+Xiaomi's official coding agent CLI based on [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code). <sub>★ 13,801</sub>
 
 ---
 
 ### ThinkRail
 
-JetBrains' agentic IDE that gets better every time you use it based on [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail). <sub>★ 8,633</sub>
+JetBrains' agentic IDE that gets better every time you use it based on [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail). <sub>★ 8,629</sub>
 
 ---
 
 ### jcode
 
-High-performance Rust coding agent harness built for heavy multi-agent development workflows based on [1jehuang/jcode](https://github.com/1jehuang/jcode). <sub>★ 23,911</sub>
+High-performance Rust coding agent harness built for heavy multi-agent development workflows based on [1jehuang/jcode](https://github.com/1jehuang/jcode). <sub>★ 24,000</sub>
 
 ---
 
 ### Archon
 
-Open-source harness builder that makes AI coding deterministic and repeatable based on [coleam00/Archon](https://github.com/coleam00/Archon). <sub>★ 24,189</sub>
+Open-source harness builder that makes AI coding deterministic and repeatable based on [coleam00/Archon](https://github.com/coleam00/Archon). <sub>★ 24,194</sub>
 
 ---
 
 ### Craft Anything
 
-Open-source clean-room studio that studies a website, app, or game and has a coding agent rebuild it, then checks the result against the original based on [storytold/craft-anything](https://github.com/storytold/craft-anything). <sub>★ 55,230</sub>
+Open-source clean-room studio that studies a website, app, or game and has a coding agent rebuild it, then checks the result against the original based on [storytold/craft-anything](https://github.com/storytold/craft-anything). <sub>★ 55,600</sub>
 
 ---
 
@@ -260,13 +260,13 @@ Open-source clean-room studio that studies a website, app, or game and has a cod
 
 ### Orca
 
-Coding-agent fleet workspace for desktop, mobile, and remote runtime based on [stablyai/orca](https://github.com/stablyai/orca). <sub>★ 207,392</sub>
+Coding-agent fleet workspace for desktop, mobile, and remote runtime based on [stablyai/orca](https://github.com/stablyai/orca). <sub>★ 210,329</sub>
 
 ---
 
 ### Paseo
 
-Desktop and mobile workspace for orchestrating multiple coding agents based on [getpaseo/paseo](https://github.com/getpaseo/paseo). <sub>★ 28,736</sub>
+Desktop and mobile workspace for orchestrating multiple coding agents based on [getpaseo/paseo](https://github.com/getpaseo/paseo). <sub>★ 28,813</sub>
 
 Upstream license is Apache-2.0; third-party components retain their own licenses.
 
@@ -274,19 +274,19 @@ Upstream license is Apache-2.0; third-party components retain their own licenses
 
 ### OpenChamber
 
-Agentic development workspace built on OpenCode across desktop, web, VS Code and mobile, with review and release flows based on [openchamber/openchamber](https://github.com/openchamber/openchamber). <sub>★ 13,994</sub>
+Agentic development workspace built on OpenCode across desktop, web, VS Code and mobile, with review and release flows based on [openchamber/openchamber](https://github.com/openchamber/openchamber). <sub>★ 14,011</sub>
 
 ---
 
 ### herdr
 
-Terminal runtime for coding agents: a Rust binary that hosts Claude Code, Codex, and OpenCode sessions with split panes, disconnect recovery, and multi-machine support based on [herdrdev/herdr](https://github.com/herdrdev/herdr). <sub>★ 56,266</sub>
+Terminal runtime for coding agents: a Rust binary that hosts Claude Code, Codex, and OpenCode sessions with split panes, disconnect recovery, and multi-machine support based on [herdrdev/herdr](https://github.com/herdrdev/herdr). <sub>★ 56,339</sub>
 
 ---
 
 ### T3 Code
 
-Open-source coding-agent control plane that runs Claude Code, Codex, OpenCode, and Pi locally while sharing threads and remote command approvals across desktop, mobile, and web based on [pingdotgg/t3code](https://github.com/pingdotgg/t3code). <sub>★ 109,601</sub>
+Open-source coding-agent control plane that runs Claude Code, Codex, OpenCode, and Pi locally while sharing threads and remote command approvals across desktop, mobile, and web based on [pingdotgg/t3code](https://github.com/pingdotgg/t3code). <sub>★ 110,649</sub>
 
 ---
 
@@ -294,7 +294,7 @@ Open-source coding-agent control plane that runs Claude Code, Codex, OpenCode, a
 
 ### Eigent
 
-Open-source Cowork desktop with a multi-agent workforce based on [eigent-ai/eigent](https://github.com/eigent-ai/eigent). <sub>★ 16,061</sub>
+Open-source Cowork desktop with a multi-agent workforce based on [eigent-ai/eigent](https://github.com/eigent-ai/eigent). <sub>★ 16,064</sub>
 
 ---
 
@@ -306,19 +306,19 @@ Unified knowledge-work / Cowork workspace for open-source models based on [minds
 
 ### AionUi
 
-Desktop Cowork workspace that manages OpenClaw, Hermes, Claude Code, Codex, and 20+ other CLI agents from one interface based on [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi). <sub>★ 34,990</sub>
+Desktop Cowork workspace that manages OpenClaw, Hermes, Claude Code, Codex, and 20+ other CLI agents from one interface based on [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi). <sub>★ 35,010</sub>
 
 ---
 
 ### OpenBot
 
-CopilotKit's self-hosted AI coworker workspace, with a desktop installer and Kubernetes deploy option based on [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot). <sub>★ 16,722</sub>
+CopilotKit's self-hosted AI coworker workspace, with a desktop installer and Kubernetes deploy option based on [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot). <sub>★ 16,789</sub>
 
 ---
 
 ### OpenWork
 
-Open-source Claude Cowork alternative built on OpenCode, based on [different-ai/openwork](https://github.com/different-ai/openwork). <sub>★ 24,864</sub>
+Open-source Claude Cowork alternative built on OpenCode, based on [different-ai/openwork](https://github.com/different-ai/openwork). <sub>★ 24,873</sub>
 
 Upstream license is mixed: MIT for the desktop app, with a source-available commercial license for the `ee/` directory.
 
@@ -326,31 +326,31 @@ Upstream license is mixed: MIT for the desktop app, with a source-available comm
 
 ### cc-switch
 
-Cross-platform desktop all-in-one assistant for Claude Code, Codex, OpenCode, DeepSeek Harness, and more, including provider and skills management based on [farion1231/cc-switch](https://github.com/farion1231/cc-switch). <sub>★ 163,492</sub>
+Cross-platform desktop all-in-one assistant for Claude Code, Codex, OpenCode, DeepSeek Harness, and more, including provider and skills management based on [farion1231/cc-switch](https://github.com/farion1231/cc-switch). <sub>★ 163,769</sub>
 
 ---
 
 ### OpenWorker
 
-Desktop AI coworker app that researches, writes, and reviews code on your machine, with approvals, sandboxing, and Slack or MCP integrations based on [andrewyng/openworker](https://github.com/andrewyng/openworker). <sub>★ 24,162</sub>
+Desktop AI coworker app that researches, writes, and reviews code on your machine, with approvals, sandboxing, and Slack or MCP integrations based on [andrewyng/openworker](https://github.com/andrewyng/openworker). <sub>★ 24,190</sub>
 
 ---
 
 ### Munder Difflin
 
-Desktop app that runs a visual AI office on your computer, where you assign each agent a role and model, reuse existing Claude Code, Codex, Gemini CLI, OpenCode or Pi subscriptions, and have an orchestrator named Michael dispatch work based on [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin). <sub>★ 10,724</sub>
+Desktop app that runs a visual AI office on your computer, where you assign each agent a role and model, reuse existing Claude Code, Codex, Gemini CLI, OpenCode or Pi subscriptions, and have an orchestrator named Michael dispatch work based on [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin). <sub>★ 10,732</sub>
 
 ---
 
 ### Agent S
 
-Open-source computer-use agent and desktop app for macOS, Windows, and Linux that sees the screen and completes tasks by clicking, typing, and scrolling across desktop and web apps, with an optional local sandbox and Ollama mode based on [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S). <sub>★ 13,312</sub>
+Open-source computer-use agent and desktop app for macOS, Windows, and Linux that sees the screen and completes tasks by clicking, typing, and scrolling across desktop and web apps, with an optional local sandbox and Ollama mode based on [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S). <sub>★ 13,321</sub>
 
 ---
 
 ### Freefall
 
-Voice and screen desktop agent for macOS, with Windows and Linux previews, that streams voice and screen input to control apps using cloud or local models based on [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall). <sub>★ 41,376</sub>
+Voice and screen desktop agent for macOS, with Windows and Linux previews, that streams voice and screen input to control apps using cloud or local models based on [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall). <sub>★ 42,508</sub>
 
 ---
 
@@ -358,31 +358,31 @@ Voice and screen desktop agent for macOS, with Windows and Linux previews, that 
 
 ### nanobot
 
-Lightweight open-source personal agent based on [HKUDS/nanobot](https://github.com/HKUDS/nanobot). <sub>★ 50,947</sub>
+Lightweight open-source personal agent based on [HKUDS/nanobot](https://github.com/HKUDS/nanobot). <sub>★ 50,974</sub>
 
 ---
 
 ### Hermes Agent
 
-Self-improving personal agent with multi-channel gateway, cron, and memory based on [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent). <sub>★ 275,697</sub>
+Self-improving personal agent with multi-channel gateway, cron, and memory based on [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent). <sub>★ 275,915</sub>
 
 ---
 
 ### Agent Zero
 
-Personal agent with a full Linux desktop sandbox based on [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero). <sub>★ 20,212</sub>
+Personal agent with a full Linux desktop sandbox based on [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero). <sub>★ 20,224</sub>
 
 ---
 
 ### OpenClaw
 
-Multi-channel personal AI assistant with a local gateway for WhatsApp, Telegram, Slack, and Discord based on [openclaw/openclaw](https://github.com/openclaw/openclaw). <sub>★ 396,664</sub>
+Multi-channel personal AI assistant with a local gateway for WhatsApp, Telegram, Slack, and Discord based on [openclaw/openclaw](https://github.com/openclaw/openclaw). <sub>★ 396,729</sub>
 
 ---
 
 ### AstrBot
 
-Agent platform bridging QQ, WeChat Work, Feishu, DingTalk, Telegram, and more based on [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot). <sub>★ 48,736</sub>
+Agent platform bridging QQ, WeChat Work, Feishu, DingTalk, Telegram, and more based on [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot). <sub>★ 48,790</sub>
 
 Upstream license is AGPL-3.0.
 
@@ -390,37 +390,37 @@ Upstream license is AGPL-3.0.
 
 ### CowAgent
 
-Open-source personal AI assistant and agent harness with memory, skills, and multi-channel access based on [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent). <sub>★ 48,471</sub>
+Open-source personal AI assistant and agent harness with memory, skills, and multi-channel access based on [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent). <sub>★ 48,491</sub>
 
 ---
 
 ### QwenPaw
 
-Personal AI assistant that can be deployed locally or in the cloud and connects to multiple chat apps based on [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw). <sub>★ 38,693</sub>
+Personal AI assistant that can be deployed locally or in the cloud and connects to multiple chat apps based on [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw). <sub>★ 38,720</sub>
 
 ---
 
 ### Nod
 
-n8n Labs' personal agent with its own computer and browser that gets tasks done on real websites (research preview) based on [n8n-io/nod](https://github.com/n8n-io/nod). <sub>★ 7,942</sub>
+n8n Labs' personal agent with its own computer and browser that gets tasks done on real websites (research preview) based on [n8n-io/nod](https://github.com/n8n-io/nod). <sub>★ 7,998</sub>
 
 ---
 
 ### ZeroClaw
 
-Lightweight Rust single-binary personal AI assistant runtime supporting 30+ channels based on [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw). <sub>★ 33,897</sub>
+Lightweight Rust single-binary personal AI assistant runtime supporting 30+ channels based on [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw). <sub>★ 33,903</sub>
 
 ---
 
 ### Cindy
 
-Out-of-the-box personal agent that syncs across computer and phone and can remotely operate the desktop based on [makecindy/cindy](https://github.com/makecindy/cindy). <sub>★ 11,442</sub>
+Out-of-the-box personal agent that syncs across computer and phone and can remotely operate the desktop based on [makecindy/cindy](https://github.com/makecindy/cindy). <sub>★ 11,515</sub>
 
 ---
 
 ### OpenHuman
 
-Rust personal agent runtime with desktop, terminal and headless server modes (early beta) based on [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman). <sub>★ 43,300</sub>
+Rust personal agent runtime with desktop, terminal and headless server modes (early beta) based on [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman). <sub>★ 43,310</sub>
 
 Upstream license is GPL-3.0.
 
@@ -434,7 +434,7 @@ Open-source personal assistant based on [leon-ai/leon](https://github.com/leon-a
 
 ### Mika
 
-On-device AI agent for Android that operates apps and the web to get things done based on [wangzan101/Mika](https://github.com/wangzan101/Mika). <sub>★ 12,058</sub>
+On-device AI agent for Android that operates apps and the web to get things done based on [wangzan101/Mika](https://github.com/wangzan101/Mika). <sub>★ 12,105</sub>
 
 ---
 
@@ -446,7 +446,7 @@ Self-hosted always-on personal assistant that runs each agent in its own contain
 
 ### OpenJarvis
 
-Local-first personal AI agent from Stanford that runs models on your own device through Ollama, with a CLI, a browser GUI, and desktop apps, and built-in agents for a spoken morning digest, deep research, and scheduled monitoring based on [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis).
+Local-first personal AI agent from Stanford that runs models on your own device through Ollama, with a CLI, a browser GUI, and desktop apps, and built-in agents for a spoken morning digest, deep research, and scheduled monitoring based on [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis). <sub>★ 23,721</sub>
 
 ---
 
@@ -454,13 +454,13 @@ Local-first personal AI agent from Stanford that runs models on your own device 
 
 ### LibreChat
 
-Self-hosted chat interface for multiple model providers based on [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat). <sub>★ 48,532</sub>
+Self-hosted chat interface for multiple model providers based on [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat). <sub>★ 48,564</sub>
 
 ---
 
 ### Open WebUI
 
-Self-hosted user-friendly AI chat interface (Ollama / OpenAI-compatible) based on [open-webui/open-webui](https://github.com/open-webui/open-webui). <sub>★ 161,847</sub>
+Self-hosted user-friendly AI chat interface (Ollama / OpenAI-compatible) based on [open-webui/open-webui](https://github.com/open-webui/open-webui). <sub>★ 161,952</sub>
 
 Upstream license is custom with branding restrictions.
 
@@ -468,7 +468,7 @@ Upstream license is custom with branding restrictions.
 
 ### Odysseus
 
-Self-hosted AI workspace based on [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus). <sub>★ 96,541</sub>
+Self-hosted AI workspace based on [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus). <sub>★ 96,552</sub>
 
 Upstream license is AGPL-3.0.
 
@@ -476,7 +476,7 @@ Upstream license is AGPL-3.0.
 
 ### Cherry Studio
 
-Desktop AI workspace for models, agents, and productivity based on [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio). <sub>★ 54,745</sub>
+Desktop AI workspace for models, agents, and productivity based on [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio). <sub>★ 54,779</sub>
 
 Upstream license is AGPL-3.0.
 
@@ -484,19 +484,19 @@ Upstream license is AGPL-3.0.
 
 ### Octop
 
-Self-hosted multi-user, multi-agent assistant from Tencent Cloud based on [TencentCloud/Octop](https://github.com/TencentCloud/Octop). <sub>★ 13,871</sub>
+Self-hosted multi-user, multi-agent assistant from Tencent Cloud based on [TencentCloud/Octop](https://github.com/TencentCloud/Octop). <sub>★ 13,967</sub>
 
 ---
 
 ### NextChat
 
-Cross-platform AI chat assistant for web, desktop, and mobile based on [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat). <sub>★ 88,985</sub>
+Cross-platform AI chat assistant for web, desktop, and mobile based on [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat). <sub>★ 88,981</sub>
 
 ---
 
 ### Jan
 
-Open-source ChatGPT alternative that runs 100% offline on your computer based on [janhq/jan](https://github.com/janhq/jan). <sub>★ 46,839</sub>
+Open-source ChatGPT alternative that runs 100% offline on your computer based on [janhq/jan](https://github.com/janhq/jan). <sub>★ 46,857</sub>
 
 Upstream license is Apache-2.0; attribution is requested in user-facing documentation.
 
@@ -504,7 +504,7 @@ Upstream license is Apache-2.0; attribution is requested in user-facing document
 
 ### OpenMausBot
 
-Open-source chat app of AI agent bots that run local Claude or Codex, each with its own model, computer, and approval before actions based on [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot). <sub>★ 33,197</sub>
+Open-source chat app of AI agent bots that run local Claude or Codex, each with its own model, computer, and approval before actions based on [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot). <sub>★ 33,242</sub>
 
 Upstream license is mixed: Apache-2.0 for the core, with the OpenMausBot Enterprise License for the `enterprise/` directory.
 
@@ -520,13 +520,13 @@ Visual development environment for building agents and workflows based on [coze-
 
 ### Langflow
 
-Visual builder for AI agents and workflows based on [langflow-ai/langflow](https://github.com/langflow-ai/langflow). <sub>★ 157,456</sub>
+Visual builder for AI agents and workflows based on [langflow-ai/langflow](https://github.com/langflow-ai/langflow). <sub>★ 157,468</sub>
 
 ---
 
 ### Dify
 
-Production agentic workflow and RAG platform based on [langgenius/dify](https://github.com/langgenius/dify). <sub>★ 163,594</sub>
+Production agentic workflow and RAG platform based on [langgenius/dify](https://github.com/langgenius/dify). <sub>★ 163,660</sub>
 
 Upstream license is modified Apache-2.0 with additional restrictions.
 
@@ -534,19 +534,19 @@ Upstream license is modified Apache-2.0 with additional restrictions.
 
 ### Sim
 
-Collaborative workspace to build, deploy, and monitor AI agents and workflows based on [simstudioai/sim](https://github.com/simstudioai/sim). <sub>★ 30,360</sub>
+Collaborative workspace to build, deploy, and monitor AI agents and workflows based on [simstudioai/sim](https://github.com/simstudioai/sim). <sub>★ 30,366</sub>
 
 ---
 
 ### Eliza
 
-Open-source agentic operating system for autonomous and multi-agent apps based on [elizaOS/eliza](https://github.com/elizaOS/eliza). <sub>★ 20,008</sub>
+Open-source agentic operating system for autonomous and multi-agent apps based on [elizaOS/eliza](https://github.com/elizaOS/eliza). <sub>★ 20,009</sub>
 
 ---
 
 ### AutoGPT
 
-Accessible autonomous agent platform for building and running agents based on [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT). <sub>★ 188,689</sub>
+Accessible autonomous agent platform for building and running agents based on [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT). <sub>★ 188,713</sub>
 
 Upstream is mixed — MIT for much of the repo; `autogpt_platform/` uses Polyform Shield (additional commercial restrictions).
 
@@ -554,7 +554,7 @@ Upstream is mixed — MIT for much of the repo; `autogpt_platform/` uses Polyfor
 
 ### Letta
 
-Platform for stateful agents with advanced memory that learn over time based on [letta-ai/letta](https://github.com/letta-ai/letta). <sub>★ 25,808</sub>
+Platform for stateful agents with advanced memory that learn over time based on [letta-ai/letta](https://github.com/letta-ai/letta). <sub>★ 25,817</sub>
 
 ---
 
@@ -566,7 +566,7 @@ Open platform for building customer-facing chat agents based on [emcie-co/parlan
 
 ### DeepSeek Harness
 
-Plugin-based general-purpose agent harness with a one-command Web UI based on [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness). <sub>★ 299,214</sub>
+Plugin-based general-purpose agent harness with a one-command Web UI based on [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness). <sub>★ 299,772</sub>
 
 This project is a developer preview; the upstream README states there will be compatibility-breaking changes.
 
@@ -574,7 +574,7 @@ This project is a developer preview; the upstream README states there will be co
 
 ### BISHENG
 
-Enterprise agent platform with workflows, RAG and desktop agents based on [dataelement/bisheng](https://github.com/dataelement/bisheng). <sub>★ 12,692</sub>
+Enterprise agent platform with workflows, RAG and desktop agents based on [dataelement/bisheng](https://github.com/dataelement/bisheng). <sub>★ 12,706</sub>
 
 ---
 
@@ -582,7 +582,7 @@ Enterprise agent platform with workflows, RAG and desktop agents based on [datae
 
 ### Activepieces
 
-Open-source AI agents and MCP-centric workflow automation based on [activepieces/activepieces](https://github.com/activepieces/activepieces). <sub>★ 26,267</sub>
+Open-source AI agents and MCP-centric workflow automation based on [activepieces/activepieces](https://github.com/activepieces/activepieces). <sub>★ 26,279</sub>
 
 Core is MIT; packages/ee is separately licensed.
 
@@ -590,7 +590,7 @@ Core is MIT; packages/ee is separately licensed.
 
 ### n8n
 
-Fair-code workflow automation platform with native AI capabilities based on [n8n-io/n8n](https://github.com/n8n-io/n8n). <sub>★ 215,063</sub>
+Fair-code workflow automation platform with native AI capabilities based on [n8n-io/n8n](https://github.com/n8n-io/n8n). <sub>★ 215,375</sub>
 
 Upstream license is Sustainable Use License (fair-code) with additional commercial restrictions.
 
@@ -598,7 +598,7 @@ Upstream license is Sustainable Use License (fair-code) with additional commerci
 
 ### n8n Self-hosted AI Starter Kit
 
-Official n8n starter kit for spinning up a local, self-hosted AI and automation environment based on [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit). <sub>★ 15,454</sub>
+Official n8n starter kit for spinning up a local, self-hosted AI and automation environment based on [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit). <sub>★ 15,458</sub>
 
 ---
 
@@ -608,19 +608,19 @@ Start with [RAGFlow](#ragflow) for complex documents and citations, [AnythingLLM
 
 ### RAGFlow
 
-RAG engine for parsing complex documents and citing sources in answers based on [infiniflow/ragflow](https://github.com/infiniflow/ragflow). <sub>★ 95,829</sub>
+RAG engine for parsing complex documents and citing sources in answers based on [infiniflow/ragflow](https://github.com/infiniflow/ragflow). <sub>★ 95,858</sub>
 
 ---
 
 ### AnythingLLM
 
-Local-first all-in-one LLM workspace with agents and RAG based on [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm). <sub>★ 69,546</sub>
+Local-first all-in-one LLM workspace with agents and RAG based on [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm). <sub>★ 69,574</sub>
 
 ---
 
 ### FastGPT
 
-Knowledge-based RAG and visual AI workflow platform based on [labring/FastGPT](https://github.com/labring/FastGPT). <sub>★ 30,224</sub>
+Knowledge-based RAG and visual AI workflow platform based on [labring/FastGPT](https://github.com/labring/FastGPT). <sub>★ 30,231</sub>
 
 Upstream license is Apache-2.0 with additional restrictions.
 
@@ -628,13 +628,13 @@ Upstream license is Apache-2.0 with additional restrictions.
 
 ### WrenAI
 
-Governed text-to-SQL / GenBI agent stack based on [Canner/WrenAI](https://github.com/Canner/WrenAI). <sub>★ 18,612</sub>
+Governed text-to-SQL / GenBI agent stack based on [Canner/WrenAI](https://github.com/Canner/WrenAI). <sub>★ 18,620</sub>
 
 ---
 
 ### MaxKB
 
-Open-source platform for building enterprise-grade agents with RAG and workflows based on [1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB). <sub>★ 23,731</sub>
+Open-source platform for building enterprise-grade agents with RAG and workflows based on [1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB). <sub>★ 23,741</sub>
 
 Upstream license is GPL-3.0.
 
@@ -642,25 +642,25 @@ Upstream license is GPL-3.0.
 
 ### SurfSense
 
-Privacy-focused, air-gapped NotebookLM alternative and document research agent based on [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense). <sub>★ 17,561</sub>
+Privacy-focused, air-gapped NotebookLM alternative and document research agent based on [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense). <sub>★ 17,570</sub>
 
 ---
 
 ### Open Notebook
 
-Open-source, self-hostable NotebookLM alternative based on [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook). <sub>★ 43,145</sub>
+Open-source, self-hostable NotebookLM alternative based on [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook). <sub>★ 43,201</sub>
 
 ---
 
 ### WeKnora
 
-Open-source LLM knowledge platform that turns documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki based on [Tencent/WeKnora](https://github.com/Tencent/WeKnora). <sub>★ 39,908</sub>
+Open-source LLM knowledge platform that turns documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki based on [Tencent/WeKnora](https://github.com/Tencent/WeKnora). <sub>★ 39,987</sub>
 
 ---
 
 ### Onyx
 
-Open-source enterprise AI chat and knowledge retrieval platform (formerly Danswer) based on [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx). <sub>★ 33,906</sub>
+Open-source enterprise AI chat and knowledge retrieval platform (formerly Danswer) based on [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx). <sub>★ 33,915</sub>
 
 Upstream license is mixed: MIT for the core, with the Onyx Enterprise License for the `ee/` directories.
 
@@ -668,37 +668,37 @@ Upstream license is mixed: MIT for the core, with the Onyx Enterprise License fo
 
 ### Mem0
 
-Extracts facts from conversations and stores them by user, session, and agent in a vector store and SQLite so an agent can search them later based on [mem0ai/mem0](https://github.com/mem0ai/mem0). <sub>★ 70,882</sub>
+Extracts facts from conversations and stores them by user, session, and agent in a vector store and SQLite so an agent can search them later based on [mem0ai/mem0](https://github.com/mem0ai/mem0). <sub>★ 70,932</sub>
 
 ---
 
 ### Graphiti
 
-Builds a temporal knowledge graph for agents, recording when each fact was true and which source it came from, then searches by meaning, keywords, and graph links based on [getzep/graphiti](https://github.com/getzep/graphiti). <sub>★ 33,853</sub>
+Builds a temporal knowledge graph for agents, recording when each fact was true and which source it came from, then searches by meaning, keywords, and graph links based on [getzep/graphiti](https://github.com/getzep/graphiti). <sub>★ 33,878</sub>
 
 ---
 
 ### Cognee
 
-Python package that stores documents and conversations as searchable memory, and can build and search that memory with small on-device models when no language-model key is configured based on [topoteretes/cognee](https://github.com/topoteretes/cognee). <sub>★ 34,154</sub>
+Python package that stores documents and conversations as searchable memory, and can build and search that memory with small on-device models when no language-model key is configured based on [topoteretes/cognee](https://github.com/topoteretes/cognee). <sub>★ 34,159</sub>
 
 ---
 
 ### Docling
 
-Document parser that uses OCR for scanned PDFs, identifies reading order and table structure, and exports Markdown or JSON based on [docling-project/docling](https://github.com/docling-project/docling). <sub>★ 72,360</sub>
+Document parser that uses OCR for scanned PDFs, identifies reading order and table structure, and exports Markdown or JSON based on [docling-project/docling](https://github.com/docling-project/docling). <sub>★ 72,402</sub>
 
 ---
 
 ### MarkItDown
 
-Python tool for converting PDFs, Word documents, Excel spreadsheets and PowerPoint slides to Markdown for language models based on [microsoft/markitdown](https://github.com/microsoft/markitdown). <sub>★ 203,952</sub>
+Python tool for converting PDFs, Word documents, Excel spreadsheets and PowerPoint slides to Markdown for language models based on [microsoft/markitdown](https://github.com/microsoft/markitdown). <sub>★ 204,206</sub>
 
 ---
 
 ### PageIndex
 
-Document retrieval tool that builds a tree index of text-based PDFs so a language model can locate relevant sections without a vector database based on [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex). <sub>★ 41,416</sub>
+Document retrieval tool that builds a tree index of text-based PDFs so a language model can locate relevant sections without a vector database based on [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex). <sub>★ 41,425</sub>
 
 ---
 
@@ -706,25 +706,25 @@ Document retrieval tool that builds a tree index of text-based PDFs so a languag
 
 ### GPT-Researcher
 
-Autonomous deep-research agent for any topic based on [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher). <sub>★ 31,305</sub>
+Autonomous deep-research agent for any topic based on [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher). <sub>★ 31,319</sub>
 
 ---
 
 ### Vane
 
-Open-source AI answer engine and Perplexity alternative, formerly Perplexica, based on [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane). <sub>★ 38,653</sub>
+Open-source AI answer engine and Perplexity alternative, formerly Perplexica, based on [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane). <sub>★ 38,669</sub>
 
 ---
 
 ### Horizon
 
-Open-source AI news radar that collects sources by interest, deduplicates them, and generates daily briefings in English and Chinese, that you can run locally or with Docker based on [Thysrael/Horizon](https://github.com/Thysrael/Horizon). <sub>★ 16,326</sub>
+Open-source AI news radar that collects sources by interest, deduplicates them, and generates daily briefings in English and Chinese, that you can run locally or with Docker based on [Thysrael/Horizon](https://github.com/Thysrael/Horizon). <sub>★ 16,755</sub>
 
 ---
 
 ### TrendRadar
 
-Trend monitor that filters trending topics and RSS feeds by keyword or AI and sends scheduled alerts based on [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar). <sub>★ 64,713</sub>
+Trend monitor that filters trending topics and RSS feeds by keyword or AI and sends scheduled alerts based on [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar). <sub>★ 64,751</sub>
 
 Upstream license is GPL-3.0.
 
@@ -734,13 +734,13 @@ Upstream license is GPL-3.0.
 
 ### Browser Use
 
-Open-source library and harness for AI browser agents based on [browser-use/browser-use](https://github.com/browser-use/browser-use). <sub>★ 124,198</sub>
+Open-source library and harness for AI browser agents based on [browser-use/browser-use](https://github.com/browser-use/browser-use). <sub>★ 124,270</sub>
 
 ---
 
 ### Skyvern
 
-Browser workflow and RPA product driven by vision models based on [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern). <sub>★ 23,744</sub>
+Browser workflow and RPA product driven by vision models based on [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern). <sub>★ 23,750</sub>
 
 Upstream license is AGPL-3.0.
 
@@ -748,13 +748,13 @@ Upstream license is AGPL-3.0.
 
 ### Magentic-UI
 
-Microsoft's experimental human-in-the-loop agent that works across the browser and local file system (now called MagenticLite) based on [microsoft/magentic-ui](https://github.com/microsoft/magentic-ui). <sub>★ 10,143</sub>
+Microsoft's experimental human-in-the-loop agent that works across the browser and local file system (now called MagenticLite) based on [microsoft/magentic-ui](https://github.com/microsoft/magentic-ui). <sub>★ 10,144</sub>
 
 ---
 
 ### Page Agent
 
-In-page JavaScript GUI agent that is embedded in a web page with one script and controls the page's interface with natural language based on [alibaba/page-agent](https://github.com/alibaba/page-agent). <sub>★ 29,809</sub>
+In-page JavaScript GUI agent that is embedded in a web page with one script and controls the page's interface with natural language based on [alibaba/page-agent](https://github.com/alibaba/page-agent). <sub>★ 29,812</sub>
 
 ---
 
@@ -762,31 +762,31 @@ In-page JavaScript GUI agent that is embedded in a web page with one script and 
 
 ### Pipecat
 
-Open-source framework for realtime voice and multimodal agents based on [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat). <sub>★ 18,122</sub>
+Open-source framework for realtime voice and multimodal agents based on [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat). <sub>★ 18,154</sub>
 
 ---
 
 ### Airi
 
-Self-hosted digital companion with real-time voice chat and cross-platform web, macOS, and Windows clients based on [moeru-ai/airi](https://github.com/moeru-ai/airi). <sub>★ 52,556</sub>
+Self-hosted digital companion with real-time voice chat and cross-platform web, macOS, and Windows clients based on [moeru-ai/airi](https://github.com/moeru-ai/airi). <sub>★ 52,571</sub>
 
 ---
 
 ### Handy
 
-Desktop dictation app with a global shortcut, offline speech recognition and automatic text insertion into the active field based on [cjpais/Handy](https://github.com/cjpais/Handy). <sub>★ 43,638</sub>
+Desktop dictation app with a global shortcut, offline speech recognition and automatic text insertion into the active field based on [cjpais/Handy](https://github.com/cjpais/Handy). <sub>★ 43,754</sub>
 
 ---
 
 ### Meetily
 
-Meeting assistant with live on-device transcription and AI summaries of meetings or imported recordings based on [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily). <sub>★ 33,651</sub>
+Meeting assistant with live on-device transcription and AI summaries of meetings or imported recordings based on [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily). <sub>★ 33,689</sub>
 
 ---
 
 ### Podcastfy
 
-Python toolkit for turning web pages, PDFs and images into conversational podcasts in multiple languages based on [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy). <sub>★ 6,903</sub>
+Python toolkit for turning web pages, PDFs and images into conversational podcasts in multiple languages based on [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy). <sub>★ 6,904</sub>
 
 Upstream license is Apache-2.0; the maintainers request attribution in software that uses Podcastfy.
 
@@ -796,13 +796,13 @@ Upstream license is Apache-2.0; the maintainers request attribution in software 
 
 ### MoneyPrinterTurbo
 
-Automated AI workflow that generates HD short videos from a topic or keyword based on [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo). <sub>★ 150,501</sub>
+Automated AI workflow that generates HD short videos from a topic or keyword based on [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo). <sub>★ 150,678</sub>
 
 ---
 
 ### OpenMontage
 
-Agent video production system that turns a coding assistant into a video studio via skills and knowledge files based on [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage). <sub>★ 90,627</sub>
+Agent video production system that turns a coding assistant into a video studio via skills and knowledge files based on [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage). <sub>★ 90,840</sub>
 
 Upstream license is AGPL-3.0.
 
@@ -810,25 +810,25 @@ Upstream license is AGPL-3.0.
 
 ### HyperFrames
 
-Open-source AI video editor from HeyGen, with a free Studio desktop app, that can also render videos from Claude Code or Codex based on [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes). <sub>★ 112,728</sub>
+Open-source AI video editor from HeyGen, with a free Studio desktop app, that can also render videos from Claude Code or Codex based on [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes). <sub>★ 113,313</sub>
 
 ---
 
 ### OpenFilm
 
-Open-source AI video agent studio that turns a coding agent into a filmmaker, with a timeline and picture editor so people and the agent can revise the result together based on [openfilm/openfilm](https://github.com/openfilm/openfilm). <sub>★ 11,158</sub>
+Open-source AI video agent studio that turns a coding agent into a filmmaker, with a timeline and picture editor so people and the agent can revise the result together based on [openfilm/openfilm](https://github.com/openfilm/openfilm). <sub>★ 11,231</sub>
 
 ---
 
 ### AutoClip
 
-Local-first open-source OpusClip alternative that turns long videos or livestreams into short clips, with captions, covers, and post copy based on [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip). <sub>★ 24,922</sub>
+Local-first open-source OpusClip alternative that turns long videos or livestreams into short clips, with captions, covers, and post copy based on [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip). <sub>★ 24,985</sub>
 
 ---
 
 ### Toonflow
 
-Open-source AI short-drama and motion-comic studio with an infinite canvas, storyboarding, image and video generation, and a canvas AI assistant, that you can run locally or with Docker based on [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app). <sub>★ 25,107</sub>
+Open-source AI short-drama and motion-comic studio with an infinite canvas, storyboarding, image and video generation, and a canvas AI assistant, that you can run locally or with Docker based on [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app). <sub>★ 25,185</sub>
 
 ---
 
@@ -836,31 +836,31 @@ Open-source AI short-drama and motion-comic studio with an infinite canvas, stor
 
 ### Open Design
 
-Collaborative AI design agent workspace based on [nexu-io/open-design](https://github.com/nexu-io/open-design). <sub>★ 113,215</sub>
+Collaborative AI design agent workspace based on [nexu-io/open-design](https://github.com/nexu-io/open-design). <sub>★ 113,409</sub>
 
 ---
 
 ### GenOffice
 
-Open-source AI Office suite for Word, Excel, PowerPoint, and PDF, with a built-in agent based on [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice). <sub>★ 15,776</sub>
+Open-source AI Office suite for Word, Excel, PowerPoint, and PDF, with a built-in agent based on [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice). <sub>★ 15,857</sub>
 
 ---
 
 ### next-ai-draw-io
 
-AI diagramming app and MCP server that creates and edits draw.io flowcharts and architecture diagrams through chat on web and desktop based on [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io). <sub>★ 37,684</sub>
+AI diagramming app and MCP server that creates and edits draw.io flowcharts and architecture diagrams through chat on web and desktop based on [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io). <sub>★ 37,698</sub>
 
 ---
 
 ### Data Formulator
 
-AI data analysis workspace for asking questions about tables, comparing charts and sharing reports based on [microsoft/data-formulator](https://github.com/microsoft/data-formulator). <sub>★ 17,795</sub>
+AI data analysis workspace for asking questions about tables, comparing charts and sharing reports based on [microsoft/data-formulator](https://github.com/microsoft/data-formulator). <sub>★ 17,844</sub>
 
 ---
 
 ### InkOS
 
-Story creation AI agent workbench for long-form and short fiction, scripts, interactive film and games, and long-document translation, with a Studio web interface, TUI, and CLI based on [Narcooo/inkos](https://github.com/Narcooo/inkos). <sub>★ 11,862</sub>
+Story creation AI agent workbench for long-form and short fiction, scripts, interactive film and games, and long-document translation, with a Studio web interface, TUI, and CLI based on [Narcooo/inkos](https://github.com/Narcooo/inkos). <sub>★ 11,869</sub>
 
 Upstream license is AGPL-3.0.
 
@@ -868,13 +868,13 @@ Upstream license is AGPL-3.0.
 
 ### Onlook
 
-Local-first desktop editor that opens a Git repository on your computer, runs its dev server, and shows the live app on a canvas for visual design, with a connected Claude Code or ChatGPT/Codex agent editing the project's code based on [onlook-dev/onlook](https://github.com/onlook-dev/onlook). <sub>★ 28,562</sub>
+Local-first desktop editor that opens a Git repository on your computer, runs its dev server, and shows the live app on a canvas for visual design, with a connected Claude Code or ChatGPT/Codex agent editing the project's code based on [onlook-dev/onlook](https://github.com/onlook-dev/onlook). <sub>★ 28,627</sub>
 
 ---
 
 ### Presenton
 
-AI presentation generator that turns prompts or documents into slide decks and exports editable PowerPoint files or PDFs based on [presenton/presenton](https://github.com/presenton/presenton). <sub>★ 12,414</sub>
+AI presentation generator that turns prompts or documents into slide decks and exports editable PowerPoint files or PDFs based on [presenton/presenton](https://github.com/presenton/presenton). <sub>★ 12,429</sub>
 
 ---
 
@@ -882,13 +882,13 @@ AI presentation generator that turns prompts or documents into slide decks and e
 
 ### Paperclip
 
-Open-source app for managing agents at work based on [paperclipai/paperclip](https://github.com/paperclipai/paperclip). <sub>★ 123,917</sub>
+Open-source app for managing agents at work based on [paperclipai/paperclip](https://github.com/paperclipai/paperclip). <sub>★ 124,120</sub>
 
 ---
 
 ### LobeHub
 
-Chief Agent Operator for hiring, scheduling, and reporting on AI agent teams based on [lobehub/lobehub](https://github.com/lobehub/lobehub). <sub>★ 86,875</sub>
+Chief Agent Operator for hiring, scheduling, and reporting on AI agent teams based on [lobehub/lobehub](https://github.com/lobehub/lobehub). <sub>★ 86,896</sub>
 
 Upstream license is Apache-2.0 with additional commercial restrictions for derivatives.
 
@@ -896,19 +896,19 @@ Upstream license is Apache-2.0 with additional commercial restrictions for deriv
 
 ### Orkas
 
-Local-first desktop AI team where a Commander breaks goals into tasks and dispatches built-in specialists plus Claude Code, Codex, OpenCode, OpenClaw and Hermes based on [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas). <sub>★ 6,485</sub>
+Local-first desktop AI team where a Commander breaks goals into tasks and dispatches built-in specialists plus Claude Code, Codex, OpenCode, OpenClaw and Hermes based on [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas). <sub>★ 5,436</sub>
 
 ---
 
 ### qm
 
-YC Labs' multiplayer agent harness for teams based on [yc-software/qm](https://github.com/yc-software/qm). <sub>★ 16,699</sub>
+YC Labs' multiplayer agent harness for teams based on [yc-software/qm](https://github.com/yc-software/qm). <sub>★ 16,708</sub>
 
 ---
 
 ### Multica
 
-Open-source, self-hostable team workspace where humans and AI agents work together based on [multica-ai/multica](https://github.com/multica-ai/multica). <sub>★ 61,513</sub>
+Open-source, self-hostable team workspace where humans and AI agents work together based on [multica-ai/multica](https://github.com/multica-ai/multica). <sub>★ 61,653</sub>
 
 Upstream license is Apache-2.0 with additional commercial and branding restrictions; `ee/` is separately licensed.
 
@@ -916,7 +916,7 @@ Upstream license is Apache-2.0 with additional commercial and branding restricti
 
 ### Buzz
 
-Self-hostable workspace from Block where humans and AI agents share rooms on a Nostr relay, with signed events, patches, CI, canvases, and voice huddles based on [block/buzz](https://github.com/block/buzz). <sub>★ 38,208</sub>
+Self-hostable workspace from Block where humans and AI agents share rooms on a Nostr relay, with signed events, patches, CI, canvases, and voice huddles based on [block/buzz](https://github.com/block/buzz). <sub>★ 38,218</sub>
 
 ---
 
@@ -924,13 +924,13 @@ Self-hostable workspace from Block where humans and AI agents share rooms on a N
 
 ### magpie
 
-Menu-bar local gateway that unifies model and account selection for Claude Code, Codex, Gemini CLI, OpenCode, and similar agents, and fails over when a quota runs out based on [yetone/magpie](https://github.com/yetone/magpie). <sub>★ 51,606</sub>
+Menu-bar local gateway that unifies model and account selection for Claude Code, Codex, Gemini CLI, OpenCode, and similar agents, and fails over when a quota runs out based on [yetone/magpie](https://github.com/yetone/magpie). <sub>★ 51,935</sub>
 
 ---
 
 ### OmniRoute
 
-Self-hostable multi-provider AI gateway for coding agents with quota-aware auto-fallback, token compression, and desktop or PWA management based on [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute). <sub>★ 95,874</sub>
+Self-hostable multi-provider AI gateway for coding agents with quota-aware auto-fallback, token compression, and desktop or PWA management based on [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute). <sub>★ 96,091</sub>
 
 ---
 
@@ -938,19 +938,19 @@ Self-hostable multi-provider AI gateway for coding agents with quota-aware auto-
 
 ### Vibe-Trading
 
-Personal trading agent based on [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading). <sub>★ 43,002</sub>
+Personal trading agent based on [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading). <sub>★ 43,347</sub>
 
 ---
 
 ### TradingAgents
 
-Multi-agent financial trading application based on [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents). <sub>★ 127,157</sub>
+Multi-agent financial trading application based on [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents). <sub>★ 127,246</sub>
 
 ---
 
 ### ai-hedge-fund
 
-Multi-agent AI hedge fund team for investment research and trading decisions based on [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund). <sub>★ 65,252</sub>
+Multi-agent AI hedge fund team for investment research and trading decisions based on [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund). <sub>★ 65,265</sub>
 
 ---
 
@@ -958,19 +958,19 @@ Multi-agent AI hedge fund team for investment research and trading decisions bas
 
 ### DeepTutor
 
-Agent-native AI tutoring workspace based on [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor). <sub>★ 68,910</sub>
+Agent-native AI tutoring workspace based on [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor). <sub>★ 69,049</sub>
 
 ---
 
 ### OpenMAIC
 
-Tsinghua's multi-agent interactive classroom, deployable in one click, based on [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC). <sub>★ 48,907</sub>
+Tsinghua's multi-agent interactive classroom, deployable in one click, based on [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC). <sub>★ 49,047</sub>
 
 ---
 
 ### LearnHarness
 
-Desktop learning agent that measures what you already understand, then plans, teaches, and practices toward a goal, carrying knowledge across sessions with a knowledge graph based on [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness). <sub>★ 18,993</sub>
+Desktop learning agent that measures what you already understand, then plans, teaches, and practices toward a goal, carrying knowledge across sessions with a knowledge graph based on [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness). <sub>★ 19,101</sub>
 
 Upstream license is AGPL-3.0.
 
@@ -980,7 +980,7 @@ Upstream license is AGPL-3.0.
 
 ### PentAGI
 
-Fully autonomous penetration-testing agent system based on [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi). <sub>★ 36,790</sub>
+Fully autonomous penetration-testing agent system based on [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi). <sub>★ 36,855</sub>
 
 ---
 
@@ -988,7 +988,7 @@ Fully autonomous penetration-testing agent system based on [vxcontrol/pentagi](h
 
 ### career-ops
 
-Open-source job search agent that scans listings, scores jobs against a resume, tailors ATS-friendly resumes and cover letters, and prepares interviews based on [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops). <sub>★ 90,246</sub>
+Open-source job search agent that scans listings, scores jobs against a resume, tailors ATS-friendly resumes and cover letters, and prepares interviews based on [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops). <sub>★ 90,461</sub>
 
 ---
 
@@ -996,7 +996,7 @@ Open-source job search agent that scans listings, scores jobs against a resume, 
 
 ### Postiz
 
-Self-hosted social media management platform for scheduling, automating, and analyzing posts, with a Smart Agent plus MCP and CLI, that you can run with Docker based on [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app). <sub>★ 44,401</sub>
+Self-hosted social media management platform for scheduling, automating, and analyzing posts, with a Smart Agent plus MCP and CLI, that you can run with Docker based on [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app). <sub>★ 44,449</sub>
 
 Upstream license is AGPL-3.0.
 
@@ -1004,7 +1004,7 @@ Upstream license is AGPL-3.0.
 
 ### AiToEarn
 
-AI content marketing agent that generates video and image posts, schedules and publishes them to Chinese and international social platforms, and can be used through MCP or self-hosted with Docker Compose based on [yikart/AiToEarn](https://github.com/yikart/AiToEarn). <sub>★ 30,974</sub>
+AI content marketing agent that generates video and image posts, schedules and publishes them to Chinese and international social platforms, and can be used through MCP or self-hosted with Docker Compose based on [yikart/AiToEarn](https://github.com/yikart/AiToEarn). <sub>★ 31,041</sub>
 
 ---
 
@@ -1012,19 +1012,19 @@ AI content marketing agent that generates video and image posts, schedules and p
 
 ### DeerFlow
 
-Multi-agent framework for research, coding and content creation based on [bytedance/deer-flow](https://github.com/bytedance/deer-flow). <sub>★ 86,739</sub>
+Multi-agent framework for research, coding and content creation based on [bytedance/deer-flow](https://github.com/bytedance/deer-flow). <sub>★ 86,759</sub>
 
 ---
 
 ### OpenManus
 
-General-purpose Manus-style agent that can be started locally based on [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus). <sub>★ 59,117</sub>
+General-purpose Manus-style agent that can be started locally based on [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus). <sub>★ 59,116</sub>
 
 ---
 
 ### AgenticSeek
 
-Fully local Manus alternative that thinks, browses the web and writes code without cloud APIs based on [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek). <sub>★ 27,764</sub>
+Fully local Manus alternative that thinks, browses the web and writes code without cloud APIs based on [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek). <sub>★ 27,766</sub>
 
 Upstream license is GPL-3.0.
 
