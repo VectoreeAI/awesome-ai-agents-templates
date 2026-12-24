@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-135-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-136-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **135 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **136 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -84,9 +84,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
-- 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
-- 2026-12-17 · [Docling](#docling)
+- 2026-12-24 · [Activepieces](#activepieces) · [Agent S](#agent-s) · [Agent Zero](#agent-zero) · [AgenticSeek](#agenticseek) · [ai-hedge-fund](#ai-hedge-fund) · [AionUi](#aionui) · [Airi](#airi) · [AiToEarn](#aitoearn)
 
 <a id="templates"></a>
 
@@ -119,7 +117,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 - [视频与媒体](#视频与媒体) (6)
 - [设计与办公](#设计与办公) (7)
 - [团队工作区](#团队工作区) (6)
-- [模型网关](#模型网关) (2)
+- [模型网关](#模型网关) (3)
 - [金融与交易](#金融与交易) (3)
 - [教育](#教育) (3)
 - [安全](#安全) (1)
@@ -931,6 +929,12 @@ YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://git
 ### OmniRoute
 
 可自托管的多提供商 AI 网关，面向编程 Agent，带有按额度自动回退、令牌压缩，以及桌面或 PWA 管理界面，基于 [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)。 <sub>★ 95,874</sub>
+
+---
+
+### MartLLM
+
+Claude Code 市场插件与 MCP 网关，接入 1,462 个托管图像、视频、语音和音乐模型，每次调用前先报价，基于 [AL-Global-Org/martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin)。
 
 ---
 

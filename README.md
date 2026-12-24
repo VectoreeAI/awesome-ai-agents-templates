@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-135-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-136-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **135 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **136 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -84,9 +84,7 @@ Star this repository to keep the examples and tool comparisons handy.
 
 ## Recently Added
 
-- 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
-- 2026-12-17 · [Docling](#docling)
+- 2026-12-24 · [Activepieces](#activepieces) · [Agent S](#agent-s) · [Agent Zero](#agent-zero) · [AgenticSeek](#agenticseek) · [ai-hedge-fund](#ai-hedge-fund) · [AionUi](#aionui) · [Airi](#airi) · [AiToEarn](#aitoearn)
 
 <a id="templates"></a>
 
@@ -119,7 +117,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Video and Media](#video-and-media) (6)
 - [Design and Office](#design-and-office) (7)
 - [Team Workspaces](#team-workspaces) (6)
-- [Model Gateways](#model-gateways) (2)
+- [Model Gateways](#model-gateways) (3)
 - [Finance and Trading](#finance-and-trading) (3)
 - [Education](#education) (3)
 - [Security](#security) (1)
@@ -931,6 +929,12 @@ Menu-bar local gateway that unifies model and account selection for Claude Code,
 ### OmniRoute
 
 Self-hostable multi-provider AI gateway for coding agents with quota-aware auto-fallback, token compression, and desktop or PWA management based on [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute). <sub>★ 95,874</sub>
+
+---
+
+### MartLLM
+
+Claude Code marketplace plugin and MCP gateway to 1,462 hosted image, video, speech and music models, quoting a price before each call based on [AL-Global-Org/martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin).
 
 ---
 
