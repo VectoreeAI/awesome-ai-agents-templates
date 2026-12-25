@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Open Code Review
+category: Coding Agents
+repo: alibaba/open-code-review
+description:
+  en: Alibaba's AI-powered code review CLI that reads Git diffs, lets an agent inspect surrounding code, writes line-level review comments, and reviews whole files with ocr scan
+  zh: 阿里开源的 AI 代码审查 CLI，读取 Git diff，由 Agent 查看周围代码并写出精确到行的审查意见，也可以用 ocr scan 审查整个文件
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

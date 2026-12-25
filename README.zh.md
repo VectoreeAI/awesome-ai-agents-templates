@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-135-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-136-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **135 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **136 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -84,9 +84,9 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
+- 2026-12-25 · [Open Code Review](#open-code-review)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
 - 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
-- 2026-12-17 · [Docling](#docling)
 
 <a id="templates"></a>
 
@@ -105,7 +105,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 </details>
 
-- [编程 Agent](#编程-agent) (21)
+- [编程 Agent](#编程-agent) (22)
 - [编程 Agent 工作台](#编程-agent-工作台) (5)
 - [桌面协作](#桌面协作) (10)
 - [个人助手](#个人助手) (15)
@@ -253,6 +253,12 @@ JetBrains 的 Agent IDE，会随着使用而变得更好，基于 [JetBrains/thi
 ### Craft Anything
 
 开源净室工作室：研究一个网站、应用或游戏，让编程 Agent 重建它，再把结果与原件对照检查，基于 [storytold/craft-anything](https://github.com/storytold/craft-anything)。 <sub>★ 55,600</sub>
+
+---
+
+### Open Code Review
+
+阿里开源的 AI 代码审查 CLI，读取 Git diff，由 Agent 查看周围代码并写出精确到行的审查意见，也可以用 ocr scan 审查整个文件，基于 [alibaba/open-code-review](https://github.com/alibaba/open-code-review)。
 
 ---
 
