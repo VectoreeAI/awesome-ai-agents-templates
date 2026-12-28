@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-136-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-137-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **136 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **137 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -84,9 +84,10 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
+- 2026-12-28 · [Codex Security](#codex-security)
 - 2026-12-25 · [Open Code Review](#open-code-review)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
+- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos)
 
 <a id="templates"></a>
 
@@ -122,7 +123,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 - [模型网关](#模型网关) (2)
 - [金融与交易](#金融与交易) (3)
 - [教育](#教育) (3)
-- [安全](#安全) (1)
+- [安全](#安全) (2)
 - [职业](#职业) (1)
 - [社交与排期](#社交与排期) (2)
 - [通用 Agent](#通用-agent) (3)
@@ -987,6 +988,12 @@ YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://git
 ### PentAGI
 
 全自主的渗透测试 Agent 系统，基于 [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)。 <sub>★ 37,026</sub>
+
+---
+
+### Codex Security
+
+OpenAI 的应用安全扫描 CLI（cs scan），可扫描整个仓库、指定路径或 Git diff 以发现安全漏洞，验证发现的问题并协助修复，也可以作为 Codex 插件、TypeScript SDK 或 GitHub Action 使用，基于 [openai/codex-security](https://github.com/openai/codex-security)。
 
 ---
 
