@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Codex Security
+category: Security
+repo: openai/codex-security
+description:
+  en: OpenAI's application security scanning CLI (cs scan) that scans a repository, selected paths, or a Git diff for security vulnerabilities, validates findings, and helps fix them, and also runs as a Codex plugin, TypeScript SDK, or GitHub Action
+  zh: OpenAI 的应用安全扫描 CLI（cs scan），可扫描整个仓库、指定路径或 Git diff 以发现安全漏洞，验证发现的问题并协助修复，也可以作为 Codex 插件、TypeScript SDK 或 GitHub Action 使用
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

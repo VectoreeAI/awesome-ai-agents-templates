@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-136-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-137-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **136 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **137 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -84,9 +84,10 @@ Star this repository to keep the examples and tool comparisons handy.
 
 ## Recently Added
 
+- 2026-12-28 · [Codex Security](#codex-security)
 - 2026-12-25 · [Open Code Review](#open-code-review)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
+- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos)
 
 <a id="templates"></a>
 
@@ -122,7 +123,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Model Gateways](#model-gateways) (2)
 - [Finance and Trading](#finance-and-trading) (3)
 - [Education](#education) (3)
-- [Security](#security) (1)
+- [Security](#security) (2)
 - [Career](#career) (1)
 - [Social and Scheduling](#social-and-scheduling) (2)
 - [General Agents](#general-agents) (3)
@@ -987,6 +988,12 @@ Upstream license is AGPL-3.0.
 ### PentAGI
 
 Fully autonomous penetration-testing agent system based on [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi). <sub>★ 37,026</sub>
+
+---
+
+### Codex Security
+
+OpenAI's application security scanning CLI (cs scan) that scans a repository, selected paths, or a Git diff for security vulnerabilities, validates findings, and helps fix them, and also runs as a Codex plugin, TypeScript SDK, or GitHub Action based on [openai/codex-security](https://github.com/openai/codex-security).
 
 ---
 
