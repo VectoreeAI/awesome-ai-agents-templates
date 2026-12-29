@@ -1,0 +1,14 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: NENE Video MCP
+category: Video and Media
+repo: tengbot/nene-video-mcp
+description:
+  en: Zero-auth Streamable HTTP remote MCP server and starter for creating 60fps motion graphics, storyboards, and preview visuals inside Claude, ChatGPT, and Cursor without API keys (https://nene.video/can-claude-make-videos)
+  zh: 零鉴权 Streamable HTTP 远程 MCP 服务，可在 Claude、ChatGPT 和 Cursor 中免 API Key 生成 60fps 动效视频分镜与预览素材（https://nene.video/can-claude-make-videos）
+tags:
+- AI
+- MCP
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
