@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-137-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-138-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **137 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **138 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -84,10 +84,8 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
-- 2026-12-28 · [Codex Security](#codex-security)
-- 2026-12-25 · [Open Code Review](#open-code-review)
-- 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos)
+- 2026-12-29 · [NENE Video MCP](#nene-video-mcp)
+- 2026-12-28 · [Activepieces](#activepieces) · [Agent S](#agent-s) · [Agent Zero](#agent-zero) · [AgenticSeek](#agenticseek) · [ai-hedge-fund](#ai-hedge-fund) · [AionUi](#aionui) · [Airi](#airi)
 
 <a id="templates"></a>
 
@@ -117,7 +115,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 - [研究与简报](#研究与简报) (4)
 - [浏览器 Agent](#浏览器-agent) (4)
 - [语音](#语音) (5)
-- [视频与媒体](#视频与媒体) (6)
+- [视频与媒体](#视频与媒体) (7)
 - [设计与办公](#设计与办公) (7)
 - [团队工作区](#团队工作区) (6)
 - [模型网关](#模型网关) (2)
@@ -836,6 +834,12 @@ Agent 视频制作系统，通过技能与知识文件把编程助手变成视�
 ### Toonflow
 
 开源 AI 短剧与动态漫画工作室，带有无限画布、分镜、图像与视频生成，以及画布 AI 助手，可在本地或用 Docker 运行，基于 [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app)。 <sub>★ 25,632</sub>
+
+---
+
+### NENE Video MCP
+
+零鉴权 Streamable HTTP 远程 MCP 服务，可在 Claude、ChatGPT 和 Cursor 中免 API Key 生成 60fps 动效视频分镜与预览素材（https://nene.video/can-claude-make-videos），基于 [tengbot/nene-video-mcp](https://github.com/tengbot/nene-video-mcp)。
 
 ---
 
