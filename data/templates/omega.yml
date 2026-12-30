@@ -1,0 +1,14 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Omega
+category: Agent Platforms
+repo: future-agi/omega
+description:
+  en: TypeScript framework for building long-running autonomous agents and agent teams that act on schedules and events, persist across crashes, and improve using verified outcomes
+  zh: 用于构建长期运行的自主 Agent 和 Agent 团队的 TypeScript 框架，支持按计划或事件触发行动、崩溃后保持状态，并根据已验证的结果改进自身
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
+added: "2026-12-30"

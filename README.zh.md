@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-137-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-140-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **137 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **140 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -84,10 +84,11 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
+- 2026-12-30 · [Alma](#alma) · [Freehand](#freehand) · [Omega](#omega)
 - 2026-12-28 · [Codex Security](#codex-security)
 - 2026-12-25 · [Open Code Review](#open-code-review)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos)
+- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee)
 
 <a id="templates"></a>
 
@@ -106,12 +107,12 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 </details>
 
-- [编程 Agent](#编程-agent) (22)
-- [编程 Agent 工作台](#编程-agent-工作台) (5)
+- [编程 Agent](#编程-agent) (23)
+- [编程 Agent 工作台](#编程-agent-工作台) (6)
 - [桌面协作](#桌面协作) (10)
 - [个人助手](#个人助手) (15)
 - [对话与 Web 界面](#对话与-web-界面) (8)
-- [Agent 平台](#agent-平台) (10)
+- [Agent 平台](#agent-平台) (11)
 - [工作流与自动化](#工作流与自动化) (3)
 - [RAG 与知识库](#rag-与知识库) (15)
 - [研究与简报](#研究与简报) (4)
@@ -257,6 +258,14 @@ JetBrains 的 Agent IDE，会随着使用而变得更好，基于 [JetBrains/thi
 
 ---
 
+### Freehand
+
+微软开源的 Agent 运行框架，只给模型提供一个 bash 工具，并让模型自行管理上下文，同时查看上下文大小、成本和已用时间，基于 [microsoft/FreeHand](https://github.com/microsoft/FreeHand)。
+
+该项目处于 Alpha 阶段且没有沙箱；模型会以用户权限执行命令，执行前不会请求批准。
+
+---
+
 ### Open Code Review
 
 阿里开源的 AI 代码审查 CLI，读取 Git diff，由 Agent 查看周围代码并写出精确到行的审查意见，也可以用 ocr scan 审查整个文件，基于 [alibaba/open-code-review](https://github.com/alibaba/open-code-review)。 <sub>★ 62,333</sub>
@@ -294,6 +303,12 @@ JetBrains 的 Agent IDE，会随着使用而变得更好，基于 [JetBrains/thi
 ### T3 Code
 
 开源编程 Agent 控制面，在本地运行 Claude Code、Codex、OpenCode 与 Pi，并在桌面、移动端与 Web 之间共享会话线程和远程命令审批，基于 [pingdotgg/t3code](https://github.com/pingdotgg/t3code)。 <sub>★ 116,754</sub>
+
+---
+
+### Alma
+
+适用于桌面和移动设备的 herdr 图形客户端，可查看 Claude Code、Codex 和 pi 等 Agent 的状态并回复它们，还内置支持多家模型、技能、MCP、浏览器和本地记忆的 Agent，基于 [yetone/alma](https://github.com/yetone/alma)。
 
 ---
 
@@ -582,6 +597,12 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 ### BISHENG
 
 带有工作流、RAG 与桌面 Agent 的企业 Agent 平台，基于 [dataelement/bisheng](https://github.com/dataelement/bisheng)。 <sub>★ 12,747</sub>
+
+---
+
+### Omega
+
+用于构建长期运行的自主 Agent 和 Agent 团队的 TypeScript 框架，支持按计划或事件触发行动、崩溃后保持状态，并根据已验证的结果改进自身，基于 [future-agi/omega](https://github.com/future-agi/omega)。
 
 ---
 

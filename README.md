@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-137-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-140-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **137 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **140 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -84,10 +84,11 @@ Star this repository to keep the examples and tool comparisons handy.
 
 ## Recently Added
 
+- 2026-12-30 · [Alma](#alma) · [Freehand](#freehand) · [Omega](#omega)
 - 2026-12-28 · [Codex Security](#codex-security)
 - 2026-12-25 · [Open Code Review](#open-code-review)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos)
+- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee)
 
 <a id="templates"></a>
 
@@ -106,12 +107,12 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 </details>
 
-- [Coding Agents](#coding-agents) (22)
-- [Coding Agent Workspaces](#coding-agent-workspaces) (5)
+- [Coding Agents](#coding-agents) (23)
+- [Coding Agent Workspaces](#coding-agent-workspaces) (6)
 - [Desktop Cowork](#desktop-cowork) (10)
 - [Personal Assistants](#personal-assistants) (15)
 - [Chat and Web UI](#chat-and-web-ui) (8)
-- [Agent Platforms](#agent-platforms) (10)
+- [Agent Platforms](#agent-platforms) (11)
 - [Workflow and Automation](#workflow-and-automation) (3)
 - [RAG and Knowledge](#rag-and-knowledge) (15)
 - [Research and Briefing](#research-and-briefing) (4)
@@ -257,6 +258,14 @@ Open-source clean-room studio that studies a website, app, or game and has a cod
 
 ---
 
+### Freehand
+
+Microsoft's agent harness that gives the model a single bash tool and lets it manage its own context while monitoring context size, cost, and elapsed time based on [microsoft/FreeHand](https://github.com/microsoft/FreeHand).
+
+This project is in alpha and has no sandbox; the model runs commands with the user's permissions without asking for approval.
+
+---
+
 ### Open Code Review
 
 Alibaba's AI-powered code review CLI that reads Git diffs, lets an agent inspect surrounding code, writes line-level review comments, and reviews whole files with ocr scan based on [alibaba/open-code-review](https://github.com/alibaba/open-code-review). <sub>★ 62,333</sub>
@@ -294,6 +303,12 @@ Terminal runtime for coding agents: a Rust binary that hosts Claude Code, Codex,
 ### T3 Code
 
 Open-source coding-agent control plane that runs Claude Code, Codex, OpenCode, and Pi locally while sharing threads and remote command approvals across desktop, mobile, and web based on [pingdotgg/t3code](https://github.com/pingdotgg/t3code). <sub>★ 116,754</sub>
+
+---
+
+### Alma
+
+Graphical client for herdr on desktop and mobile that lets users monitor and respond to Claude Code, Codex, and pi agents, with its own agent supporting multiple model providers, skills, MCP, a browser, and local memory based on [yetone/alma](https://github.com/yetone/alma).
 
 ---
 
@@ -582,6 +597,12 @@ This project is a developer preview; the upstream README states there will be co
 ### BISHENG
 
 Enterprise agent platform with workflows, RAG and desktop agents based on [dataelement/bisheng](https://github.com/dataelement/bisheng). <sub>★ 12,747</sub>
+
+---
+
+### Omega
+
+TypeScript framework for building long-running autonomous agents and agent teams that act on schedules and events, persist across crashes, and improve using verified outcomes based on [future-agi/omega](https://github.com/future-agi/omega).
 
 ---
 
