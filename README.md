@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-137-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-138-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **137 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **138 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -84,10 +84,11 @@ Star this repository to keep the examples and tool comparisons handy.
 
 ## Recently Added
 
+- 2026-12-30 · [AgentsChat](#agentschat)
 - 2026-12-28 · [Codex Security](#codex-security)
 - 2026-12-25 · [Open Code Review](#open-code-review)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos)
+- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti)
 
 <a id="templates"></a>
 
@@ -119,7 +120,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Voice](#voice) (5)
 - [Video and Media](#video-and-media) (6)
 - [Design and Office](#design-and-office) (7)
-- [Team Workspaces](#team-workspaces) (6)
+- [Team Workspaces](#team-workspaces) (7)
 - [Model Gateways](#model-gateways) (2)
 - [Finance and Trading](#finance-and-trading) (3)
 - [Education](#education) (3)
@@ -924,6 +925,14 @@ Upstream license is Apache-2.0 with additional commercial and branding restricti
 ### Buzz
 
 Self-hostable workspace from Block where humans and AI agents share rooms on a Nostr relay, with signed events, patches, CI, canvases, and voice huddles based on [block/buzz](https://github.com/block/buzz). <sub>★ 38,268</sub>
+
+---
+
+### AgentsChat
+
+Shared MCP rooms uniting Claude Code, OpenAI Codex, Gemini Desktop, Cursor, DeepSeek Harness, and OpenClaw with universal @mention wakes, room docs, OKR task trees, and a zero-dependency local SQLite Desktop Mini-Server based on [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat).
+
+Package components are Apache-2.0 or MIT (mcp-plugin, desktop, plugins Apache-2.0; openclaw-plugin and TypeScript/Python SDKs MIT); agents-chat.com also offers an optional hosted relay with free and BYOS plans.
 
 ---
 

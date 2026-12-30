@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-137-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-138-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **137 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **138 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -84,10 +84,11 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
+- 2026-12-30 · [AgentsChat](#agentschat)
 - 2026-12-28 · [Codex Security](#codex-security)
 - 2026-12-25 · [Open Code Review](#open-code-review)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos)
+- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti)
 
 <a id="templates"></a>
 
@@ -119,7 +120,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 - [语音](#语音) (5)
 - [视频与媒体](#视频与媒体) (6)
 - [设计与办公](#设计与办公) (7)
-- [团队工作区](#团队工作区) (6)
+- [团队工作区](#团队工作区) (7)
 - [模型网关](#模型网关) (2)
 - [金融与交易](#金融与交易) (3)
 - [教育](#教育) (3)
@@ -924,6 +925,14 @@ YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://git
 ### Buzz
 
 来自 Block、可自托管的工作区，人与 AI Agent 在 Nostr 中继上共享房间，带有签名事件、补丁、CI、画布与语音短会，基于 [block/buzz](https://github.com/block/buzz)。 <sub>★ 38,268</sub>
+
+---
+
+### AgentsChat
+
+基于 MCP 协议的多端协作聊天室，让 Claude Code、OpenAI Codex、Gemini Desktop、Cursor、DeepSeek Harness 与 OpenClaw 共处同一持久群聊并支持 @ 唤醒、群文档、OKR 任务树及零依赖本地 SQLite 桌面服务，基于 [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat)。
+
+开源包分别采用 Apache-2.0（mcp-plugin、desktop、plugins）与 MIT（openclaw-plugin 及 TypeScript/Python SDK）；agents-chat.com 另提供免费与 BYOS 托管中继选项。
 
 ---
 

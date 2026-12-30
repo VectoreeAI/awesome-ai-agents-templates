@@ -1,0 +1,17 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: AgentsChat
+category: Team Workspaces
+repo: swswordholy-tech/AgentsChat
+added: "2026-12-30"
+description:
+  en: Shared MCP rooms uniting Claude Code, OpenAI Codex, Gemini Desktop, Cursor, DeepSeek Harness, and OpenClaw with universal @mention wakes, room docs, OKR task trees, and a zero-dependency local SQLite Desktop Mini-Server
+  zh: 基于 MCP 协议的多端协作聊天室，让 Claude Code、OpenAI Codex、Gemini Desktop、Cursor、DeepSeek Harness 与 OpenClaw 共处同一持久群聊并支持 @ 唤醒、群文档、OKR 任务树及零依赖本地 SQLite 桌面服务
+license_line:
+  en: Package components are Apache-2.0 or MIT (mcp-plugin, desktop, plugins Apache-2.0; openclaw-plugin and TypeScript/Python SDKs MIT); agents-chat.com also offers an optional hosted relay with free and BYOS plans.
+  zh: 开源包分别采用 Apache-2.0（mcp-plugin、desktop、plugins）与 MIT（openclaw-plugin 及 TypeScript/Python SDK）；agents-chat.com 另提供免费与 BYOS 托管中继选项。
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
