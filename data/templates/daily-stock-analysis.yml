@@ -1,0 +1,14 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: daily_stock_analysis
+category: Finance and Trading
+repo: ZhuLinsen/daily_stock_analysis
+description:
+  en: LLM-powered multi-market stock analysis system that combines market data from multiple sources with news to generate analysis reports and send daily notifications
+  zh: 由大语言模型驱动的多市场股票分析系统，结合多源行情和新闻生成分析报告，并每日自动推送
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
+added: "2026-12-30"
