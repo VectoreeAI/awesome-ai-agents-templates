@@ -74,13 +74,13 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 本周增长
 
-2026-12-22 → 2026-12-29 UTC · 134 个项目可比，按 GitHub Star 净增量排序
+2026-12-23 → 2026-12-30 UTC · 134 个项目可比，按 GitHub Star 净增量排序
 
-1. [Orca](#orca) · **+18,148** ★
-2. [T3 Code](#t3-code) · **+8,201** ★
-3. [Horizon](#horizon) · **+7,431** ★
-4. [Freefall](#freefall) · **+7,033** ★
-5. [HyperFrames](#hyperframes) · **+4,215** ★
+1. [Orca](#orca) · **+18,123** ★
+2. [T3 Code](#t3-code) · **+8,525** ★
+3. [Horizon](#horizon) · **+8,146** ★
+4. [Freefall](#freefall) · **+6,186** ★
+5. [HyperFrames](#hyperframes) · **+4,177** ★
 
 ## 最近收录
 
@@ -94,7 +94,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 目录
 
-★ GitHub · 2026-12-29 UTC · 星标数来自各项目的上游仓库。[统计口径](contributing.md#star-counts)
+★ GitHub · 2026-12-30 UTC · 星标数来自各项目的上游仓库。[统计口径](contributing.md#star-counts)
 
 收录不是安全审查。部署之前请先阅读上游仓库。
 
@@ -134,97 +134,97 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ### OpenHands
 
-可自托管的 AI 驱动开发 Agent，基于 [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)。 <sub>★ 96,659</sub>
+可自托管的 AI 驱动开发 Agent，基于 [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)。 <sub>★ 96,722</sub>
 
 ---
 
 ### Open Interpreter
 
-面向开放模型的本地编程 Agent，基于 [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter)。 <sub>★ 69,153</sub>
+面向开放模型的本地编程 Agent，基于 [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter)。 <sub>★ 69,162</sub>
 
 ---
 
 ### OpenCode
 
-开源编程 Agent，基于 [anomalyco/opencode](https://github.com/anomalyco/opencode)。 <sub>★ 237,546</sub>
+开源编程 Agent，基于 [anomalyco/opencode](https://github.com/anomalyco/opencode)。 <sub>★ 237,935</sub>
 
 ---
 
 ### goose
 
-可扩展的开源 AI Agent，能配合任意 LLM 安装、执行、编辑和测试，基于 [aaif-goose/goose](https://github.com/aaif-goose/goose)。 <sub>★ 58,360</sub>
+可扩展的开源 AI Agent，能配合任意 LLM 安装、执行、编辑和测试，基于 [aaif-goose/goose](https://github.com/aaif-goose/goose)。 <sub>★ 58,398</sub>
 
 ---
 
 ### Cline
 
-以 SDK、IDE 扩展和 CLI 形式提供的自主编程 Agent，基于 [cline/cline](https://github.com/cline/cline)。 <sub>★ 72,433</sub>
+以 SDK、IDE 扩展和 CLI 形式提供的自主编程 Agent，基于 [cline/cline](https://github.com/cline/cline)。 <sub>★ 72,448</sub>
 
 ---
 
 ### bolt.diy
 
-使用任意 LLM、由提示生成全栈 Web 应用的构建器，基于 [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy)。 <sub>★ 20,253</sub>
+使用任意 LLM、由提示生成全栈 Web 应用的构建器，基于 [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy)。 <sub>★ 20,257</sub>
 
 ---
 
 ### Codex
 
-OpenAI 的编程 Agent，在终端中运行，基于 [openai/codex](https://github.com/openai/codex)。 <sub>★ 140,575</sub>
+OpenAI 的编程 Agent，在终端中运行，基于 [openai/codex](https://github.com/openai/codex)。 <sub>★ 140,722</sub>
 
 ---
 
 ### Pi
 
-可安装的编程 Agent CLI/TUI，基于 [earendil-works/pi](https://github.com/earendil-works/pi)。 <sub>★ 130,480</sub>
+可安装的编程 Agent CLI/TUI，基于 [earendil-works/pi](https://github.com/earendil-works/pi)。 <sub>★ 130,689</sub>
 
 ---
 
 ### Gemini CLI
 
-Google 官方的终端编程 Agent，基于 [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)。 <sub>★ 110,387</sub>
+Google 官方的终端编程 Agent，基于 [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)。 <sub>★ 110,442</sub>
 
 ---
 
 ### Qwen Code
 
-Qwen 官方的终端编程 Agent，基于 [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)。 <sub>★ 31,676</sub>
+Qwen 官方的终端编程 Agent，基于 [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)。 <sub>★ 31,707</sub>
 
 ---
 
 ### Kilo Code
 
-一体化的开源编程 Agent 平台，基于 [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode)。 <sub>★ 28,441</sub>
+一体化的开源编程 Agent 平台，基于 [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode)。 <sub>★ 28,446</sub>
 
 ---
 
 ### ChatDev
 
-多智能体软件开发平台，基于 [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev)。 <sub>★ 35,017</sub>
+多智能体软件开发平台，基于 [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev)。 <sub>★ 35,021</sub>
 
 ---
 
 ### Continue
 
-面向 VS Code、JetBrains、CLI 与 CI 的开源编程 Agent，基于 [continuedev/continue](https://github.com/continuedev/continue)。 <sub>★ 36,752</sub>
+面向 VS Code、JetBrains、CLI 与 CI 的开源编程 Agent，基于 [continuedev/continue](https://github.com/continuedev/continue)。 <sub>★ 36,757</sub>
 
 ---
 
 ### ZCode
 
-Z.ai 官方编程 Agent，可用于终端、桌面与浏览器，基于 [zai-org/ZCode](https://github.com/zai-org/ZCode)。 <sub>★ 9,330</sub>
+Z.ai 官方编程 Agent，可用于终端、桌面与浏览器，基于 [zai-org/ZCode](https://github.com/zai-org/ZCode)。 <sub>★ 9,335</sub>
 
 ---
 
 ### Kimi Code
 
-月之暗面官方的终端编程 Agent，基于 [MoonshotAI/kimi-code](https://github.com/MoonshotAI/kimi-code)。 <sub>★ 8,521</sub>
+月之暗面官方的终端编程 Agent，基于 [MoonshotAI/kimi-code](https://github.com/MoonshotAI/kimi-code)。 <sub>★ 8,527</sub>
 
 ---
 
 ### Codewhale
 
-可配合任意模型、并能把工作拆给多个 Agent 的 Rust 终端编程 Agent，基于 [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale)。 <sub>★ 41,315</sub>
+可配合任意模型、并能把工作拆给多个 Agent 的 Rust 终端编程 Agent，基于 [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale)。 <sub>★ 41,307</sub>
 
 ---
 
@@ -236,31 +236,31 @@ Z.ai 官方编程 Agent，可用于终端、桌面与浏览器，基于 [zai-org
 
 ### ThinkRail
 
-JetBrains 的 Agent IDE，会随着使用而变得更好，基于 [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail)。 <sub>★ 8,655</sub>
+JetBrains 的 Agent IDE，会随着使用而变得更好，基于 [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail)。 <sub>★ 8,662</sub>
 
 ---
 
 ### jcode
 
-面向重度多智能体开发流程的高性能 Rust 编程 Agent 框架，基于 [1jehuang/jcode](https://github.com/1jehuang/jcode)。 <sub>★ 24,255</sub>
+面向重度多智能体开发流程的高性能 Rust 编程 Agent 框架，基于 [1jehuang/jcode](https://github.com/1jehuang/jcode)。 <sub>★ 24,295</sub>
 
 ---
 
 ### Archon
 
-开源框架构建器，让 AI 编程变得确定、可重复，基于 [coleam00/Archon](https://github.com/coleam00/Archon)。 <sub>★ 24,233</sub>
+开源框架构建器，让 AI 编程变得确定、可重复，基于 [coleam00/Archon](https://github.com/coleam00/Archon)。 <sub>★ 24,239</sub>
 
 ---
 
 ### Craft Anything
 
-开源净室工作室：研究一个网站、应用或游戏，让编程 Agent 重建它，再把结果与原件对照检查，基于 [storytold/craft-anything](https://github.com/storytold/craft-anything)。 <sub>★ 57,107</sub>
+开源净室工作室：研究一个网站、应用或游戏，让编程 Agent 重建它，再把结果与原件对照检查，基于 [storytold/craft-anything](https://github.com/storytold/craft-anything)。 <sub>★ 57,485</sub>
 
 ---
 
 ### Freehand
 
-微软开源的 Agent 运行框架，只给模型提供一个 bash 工具，并让模型自行管理上下文，同时查看上下文大小、成本和已用时间，基于 [microsoft/FreeHand](https://github.com/microsoft/FreeHand)。
+微软开源的 Agent 运行框架，只给模型提供一个 bash 工具，并让模型自行管理上下文，同时查看上下文大小、成本和已用时间，基于 [microsoft/FreeHand](https://github.com/microsoft/FreeHand)。 <sub>★ 15,383</sub>
 
 该项目处于 Alpha 阶段且没有沙箱；模型会以用户权限执行命令，执行前不会请求批准。
 
@@ -268,7 +268,7 @@ JetBrains 的 Agent IDE，会随着使用而变得更好，基于 [JetBrains/thi
 
 ### Open Code Review
 
-阿里开源的 AI 代码审查 CLI，读取 Git diff，由 Agent 查看周围代码并写出精确到行的审查意见，也可以用 ocr scan 审查整个文件，基于 [alibaba/open-code-review](https://github.com/alibaba/open-code-review)。 <sub>★ 62,333</sub>
+阿里开源的 AI 代码审查 CLI，读取 Git diff，由 Agent 查看周围代码并写出精确到行的审查意见，也可以用 ocr scan 审查整个文件，基于 [alibaba/open-code-review](https://github.com/alibaba/open-code-review)。 <sub>★ 62,379</sub>
 
 ---
 
@@ -276,13 +276,13 @@ JetBrains 的 Agent IDE，会随着使用而变得更好，基于 [JetBrains/thi
 
 ### Orca
 
-面向桌面、移动端与远程运行时的编程 Agent 集群工作区，基于 [stablyai/orca](https://github.com/stablyai/orca)。 <sub>★ 222,656</sub>
+面向桌面、移动端与远程运行时的编程 Agent 集群工作区，基于 [stablyai/orca](https://github.com/stablyai/orca)。 <sub>★ 225,515</sub>
 
 ---
 
 ### Paseo
 
-用于编排多个编程 Agent 的桌面与移动端工作区，基于 [getpaseo/paseo](https://github.com/getpaseo/paseo)。 <sub>★ 29,211</sub>
+用于编排多个编程 Agent 的桌面与移动端工作区，基于 [getpaseo/paseo](https://github.com/getpaseo/paseo)。 <sub>★ 29,417</sub>
 
 上游许可证为 Apache-2.0；第三方组件保留其各自的许可证。
 
@@ -290,25 +290,25 @@ JetBrains 的 Agent IDE，会随着使用而变得更好，基于 [JetBrains/thi
 
 ### OpenChamber
 
-构建在 OpenCode 之上的 Agent 开发工作区，覆盖桌面、Web、VS Code 与移动端，并带有评审与发布流程，基于 [openchamber/openchamber](https://github.com/openchamber/openchamber)。 <sub>★ 14,138</sub>
+构建在 OpenCode 之上的 Agent 开发工作区，覆盖桌面、Web、VS Code 与移动端，并带有评审与发布流程，基于 [openchamber/openchamber](https://github.com/openchamber/openchamber)。 <sub>★ 14,165</sub>
 
 ---
 
 ### herdr
 
-编程 Agent 的终端运行时：一个 Rust 二进制，以分屏托管 Claude Code、Codex 与 OpenCode 的会话，并支持断线恢复与多机使用，基于 [herdrdev/herdr](https://github.com/herdrdev/herdr)。 <sub>★ 56,845</sub>
+编程 Agent 的终端运行时：一个 Rust 二进制，以分屏托管 Claude Code、Codex 与 OpenCode 的会话，并支持断线恢复与多机使用，基于 [herdrdev/herdr](https://github.com/herdrdev/herdr)。 <sub>★ 56,929</sub>
 
 ---
 
 ### T3 Code
 
-开源编程 Agent 控制面，在本地运行 Claude Code、Codex、OpenCode 与 Pi，并在桌面、移动端与 Web 之间共享会话线程和远程命令审批，基于 [pingdotgg/t3code](https://github.com/pingdotgg/t3code)。 <sub>★ 116,754</sub>
+开源编程 Agent 控制面，在本地运行 Claude Code、Codex、OpenCode 与 Pi，并在桌面、移动端与 Web 之间共享会话线程和远程命令审批，基于 [pingdotgg/t3code](https://github.com/pingdotgg/t3code)。 <sub>★ 118,126</sub>
 
 ---
 
 ### Alma
 
-适用于桌面和移动设备的 herdr 图形客户端，可查看 Claude Code、Codex 和 pi 等 Agent 的状态并回复它们，还内置支持多家模型、技能、MCP、浏览器和本地记忆的 Agent，基于 [yetone/alma](https://github.com/yetone/alma)。
+适用于桌面和移动设备的 herdr 图形客户端，可查看 Claude Code、Codex 和 pi 等 Agent 的状态并回复它们，还内置支持多家模型、技能、MCP、浏览器和本地记忆的 Agent，基于 [yetone/alma](https://github.com/yetone/alma)。 <sub>★ 8,250</sub>
 
 ---
 
@@ -316,31 +316,31 @@ JetBrains 的 Agent IDE，会随着使用而变得更好，基于 [JetBrains/thi
 
 ### Eigent
 
-带有多智能体团队的开源 Cowork 桌面应用，基于 [eigent-ai/eigent](https://github.com/eigent-ai/eigent)。 <sub>★ 16,090</sub>
+带有多智能体团队的开源 Cowork 桌面应用，基于 [eigent-ai/eigent](https://github.com/eigent-ai/eigent)。 <sub>★ 16,094</sub>
 
 ---
 
 ### MindsHub
 
-面向开源模型的统一知识工作 / Cowork 工作区，基于 [mindsdb/mindshub](https://github.com/mindsdb/mindshub)。 <sub>★ 39,923</sub>
+面向开源模型的统一知识工作 / Cowork 工作区，基于 [mindsdb/mindshub](https://github.com/mindsdb/mindshub)。 <sub>★ 39,922</sub>
 
 ---
 
 ### AionUi
 
-桌面 Cowork 工作区，在一个界面中管理 OpenClaw、Hermes、Claude Code、Codex 以及其他 20 多个 CLI Agent，基于 [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)。 <sub>★ 35,078</sub>
+桌面 Cowork 工作区，在一个界面中管理 OpenClaw、Hermes、Claude Code、Codex 以及其他 20 多个 CLI Agent，基于 [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)。 <sub>★ 35,094</sub>
 
 ---
 
 ### OpenBot
 
-CopilotKit 的可自托管 AI 同事工作区，提供桌面安装包与 Kubernetes 部署选项，基于 [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)。 <sub>★ 16,993</sub>
+CopilotKit 的可自托管 AI 同事工作区，提供桌面安装包与 Kubernetes 部署选项，基于 [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)。 <sub>★ 17,155</sub>
 
 ---
 
 ### OpenWork
 
-构建在 OpenCode 之上的开源 Claude Cowork 替代方案，基于 [different-ai/openwork](https://github.com/different-ai/openwork)。 <sub>★ 24,921</sub>
+构建在 OpenCode 之上的开源 Claude Cowork 替代方案，基于 [different-ai/openwork](https://github.com/different-ai/openwork)。 <sub>★ 24,935</sub>
 
 上游许可证为混合授权：桌面应用为 MIT，`ee/` 目录为源代码可得的商业许可证。
 
@@ -348,31 +348,31 @@ CopilotKit 的可自托管 AI 同事工作区，提供桌面安装包与 Kuberne
 
 ### cc-switch
 
-跨平台桌面一体助手，面向 Claude Code、Codex、OpenCode、DeepSeek Harness 等，并包含提供商与技能管理，基于 [farion1231/cc-switch](https://github.com/farion1231/cc-switch)。 <sub>★ 164,993</sub>
+跨平台桌面一体助手，面向 Claude Code、Codex、OpenCode、DeepSeek Harness 等，并包含提供商与技能管理，基于 [farion1231/cc-switch](https://github.com/farion1231/cc-switch)。 <sub>★ 165,278</sub>
 
 ---
 
 ### OpenWorker
 
-桌面 AI 同事应用，在你的机器上研究、撰写并评审代码，带有审批、沙箱，以及 Slack 或 MCP 集成，基于 [andrewyng/openworker](https://github.com/andrewyng/openworker)。 <sub>★ 24,291</sub>
+桌面 AI 同事应用，在你的机器上研究、撰写并评审代码，带有审批、沙箱，以及 Slack 或 MCP 集成，基于 [andrewyng/openworker](https://github.com/andrewyng/openworker)。 <sub>★ 24,300</sub>
 
 ---
 
 ### Munder Difflin
 
-在自己电脑上运行的可视化 AI 办公室桌面应用：给每个 Agent 分配角色和模型，复用已有的 Claude Code、Codex、Gemini CLI、OpenCode 或 Pi 等订阅，由编排器 Michael 分派任务，基于 [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin)。 <sub>★ 10,785</sub>
+在自己电脑上运行的可视化 AI 办公室桌面应用：给每个 Agent 分配角色和模型，复用已有的 Claude Code、Codex、Gemini CLI、OpenCode 或 Pi 等订阅，由编排器 Michael 分派任务，基于 [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin)。 <sub>★ 10,800</sub>
 
 ---
 
 ### Agent S
 
-开源桌面操控（Computer Use）Agent 与桌面应用，支持 macOS、Windows 和 Linux，通过识别屏幕在桌面和网页应用中点击、输入和滚动以完成任务，可选本地沙盒与 Ollama 离线模式，基于 [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)。 <sub>★ 13,372</sub>
+开源桌面操控（Computer Use）Agent 与桌面应用，支持 macOS、Windows 和 Linux，通过识别屏幕在桌面和网页应用中点击、输入和滚动以完成任务，可选本地沙盒与 Ollama 离线模式，基于 [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)。 <sub>★ 13,384</sub>
 
 ---
 
 ### Freefall
 
-语音加屏幕操控桌面 Agent，支持 macOS（含 Windows 和 Linux 预览版），通过实时语音与屏幕流操控应用，可接入云端或本地模型，基于 [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)。 <sub>★ 46,901</sub>
+语音加屏幕操控桌面 Agent，支持 macOS（含 Windows 和 Linux 预览版），通过实时语音与屏幕流操控应用，可接入云端或本地模型，基于 [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)。 <sub>★ 47,562</sub>
 
 ---
 
@@ -380,31 +380,31 @@ CopilotKit 的可自托管 AI 同事工作区，提供桌面安装包与 Kuberne
 
 ### nanobot
 
-轻量的开源个人 Agent，基于 [HKUDS/nanobot](https://github.com/HKUDS/nanobot)。 <sub>★ 51,075</sub>
+轻量的开源个人 Agent，基于 [HKUDS/nanobot](https://github.com/HKUDS/nanobot)。 <sub>★ 51,094</sub>
 
 ---
 
 ### Hermes Agent
 
-可自我改进的个人 Agent，带有多渠道网关、定时任务与记忆，基于 [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)。 <sub>★ 277,349</sub>
+可自我改进的个人 Agent，带有多渠道网关、定时任务与记忆，基于 [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)。 <sub>★ 278,044</sub>
 
 ---
 
 ### Agent Zero
 
-带有完整 Linux 桌面沙箱的个人 Agent，基于 [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero)。 <sub>★ 20,251</sub>
+带有完整 Linux 桌面沙箱的个人 Agent，基于 [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero)。 <sub>★ 20,255</sub>
 
 ---
 
 ### OpenClaw
 
-多渠道个人 AI 助手，通过本地网关接入 WhatsApp、Telegram、Slack 和 Discord，基于 [openclaw/openclaw](https://github.com/openclaw/openclaw)。 <sub>★ 397,023</sub>
+多渠道个人 AI 助手，通过本地网关接入 WhatsApp、Telegram、Slack 和 Discord，基于 [openclaw/openclaw](https://github.com/openclaw/openclaw)。 <sub>★ 397,117</sub>
 
 ---
 
 ### AstrBot
 
-连接 QQ、企业微信、飞书、钉钉、Telegram 等的 Agent 平台，基于 [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot)。 <sub>★ 48,982</sub>
+连接 QQ、企业微信、飞书、钉钉、Telegram 等的 Agent 平台，基于 [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot)。 <sub>★ 49,020</sub>
 
 上游许可证为 AGPL-3.0。
 
@@ -412,37 +412,37 @@ CopilotKit 的可自托管 AI 同事工作区，提供桌面安装包与 Kuberne
 
 ### CowAgent
 
-开源个人 AI 助手与 Agent 框架，带有记忆、技能与多渠道接入，基于 [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)。 <sub>★ 48,586</sub>
+开源个人 AI 助手与 Agent 框架，带有记忆、技能与多渠道接入，基于 [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)。 <sub>★ 48,615</sub>
 
 ---
 
 ### QwenPaw
 
-可本地或云端部署、并连接多个聊天应用的个人 AI 助手，基于 [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)。 <sub>★ 38,829</sub>
+可本地或云端部署、并连接多个聊天应用的个人 AI 助手，基于 [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)。 <sub>★ 38,833</sub>
 
 ---
 
 ### Nod
 
-n8n Labs 的个人 Agent，自带电脑与浏览器，能在真实网站上完成任务（研究预览），基于 [n8n-io/nod](https://github.com/n8n-io/nod)。 <sub>★ 8,162</sub>
+n8n Labs 的个人 Agent，自带电脑与浏览器，能在真实网站上完成任务（研究预览），基于 [n8n-io/nod](https://github.com/n8n-io/nod)。 <sub>★ 8,197</sub>
 
 ---
 
 ### ZeroClaw
 
-轻量的 Rust 单二进制个人 AI 助手运行时，支持 30 多个渠道，基于 [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)。 <sub>★ 33,939</sub>
+轻量的 Rust 单二进制个人 AI 助手运行时，支持 30 多个渠道，基于 [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)。 <sub>★ 33,951</sub>
 
 ---
 
 ### Cindy
 
-开箱即用的个人 Agent，在电脑与手机之间同步，并能远程操作桌面，基于 [makecindy/cindy](https://github.com/makecindy/cindy)。 <sub>★ 11,777</sub>
+开箱即用的个人 Agent，在电脑与手机之间同步，并能远程操作桌面，基于 [makecindy/cindy](https://github.com/makecindy/cindy)。 <sub>★ 11,840</sub>
 
 ---
 
 ### OpenHuman
 
-Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（早期测试版），基于 [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)。 <sub>★ 43,381</sub>
+Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（早期测试版），基于 [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)。 <sub>★ 43,392</sub>
 
 上游许可证为 GPL-3.0。
 
@@ -450,25 +450,25 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### Leon
 
-开源个人助手，基于 [leon-ai/leon](https://github.com/leon-ai/leon)。 <sub>★ 17,804</sub>
+开源个人助手，基于 [leon-ai/leon](https://github.com/leon-ai/leon)。 <sub>★ 17,802</sub>
 
 ---
 
 ### Mika
 
-在 Android 设备上运行的 AI Agent，通过操作应用与网页来完成事情，基于 [wangzan101/Mika](https://github.com/wangzan101/Mika)。 <sub>★ 12,314</sub>
+在 Android 设备上运行的 AI Agent，通过操作应用与网页来完成事情，基于 [wangzan101/Mika](https://github.com/wangzan101/Mika)。 <sub>★ 12,360</sub>
 
 ---
 
 ### NanoClaw
 
-可自托管、始终在线的个人助手，每个 Agent 运行在自己的容器中，并通过 Slack、Telegram、Discord 与 WhatsApp 对话，基于 [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw)。 <sub>★ 31,369</sub>
+可自托管、始终在线的个人助手，每个 Agent 运行在自己的容器中，并通过 Slack、Telegram、Discord 与 WhatsApp 对话，基于 [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw)。 <sub>★ 31,372</sub>
 
 ---
 
 ### OpenJarvis
 
-斯坦福推出的本地优先个人 AI Agent，通过 Ollama 在自己的设备上运行模型，提供 CLI、浏览器图形界面和桌面应用，内置语音早间简报、深度研究和定时监控等 Agent，基于 [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis)。 <sub>★ 24,761</sub>
+斯坦福推出的本地优先个人 AI Agent，通过 Ollama 在自己的设备上运行模型，提供 CLI、浏览器图形界面和桌面应用，内置语音早间简报、深度研究和定时监控等 Agent，基于 [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis)。 <sub>★ 24,950</sub>
 
 ---
 
@@ -476,13 +476,13 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### LibreChat
 
-支持多家模型提供商的自托管聊天界面，基于 [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat)。 <sub>★ 48,740</sub>
+支持多家模型提供商的自托管聊天界面，基于 [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat)。 <sub>★ 48,768</sub>
 
 ---
 
 ### Open WebUI
 
-可自托管、易用的 AI 对话界面（兼容 Ollama / OpenAI），基于 [open-webui/open-webui](https://github.com/open-webui/open-webui)。 <sub>★ 162,437</sub>
+可自托管、易用的 AI 对话界面（兼容 Ollama / OpenAI），基于 [open-webui/open-webui](https://github.com/open-webui/open-webui)。 <sub>★ 162,526</sub>
 
 上游许可证为带有品牌限制的自定义协议。
 
@@ -490,7 +490,7 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### Odysseus
 
-可自托管的 AI 工作区，基于 [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus)。 <sub>★ 96,709</sub>
+可自托管的 AI 工作区，基于 [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus)。 <sub>★ 96,776</sub>
 
 上游许可证为 AGPL-3.0。
 
@@ -498,7 +498,7 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### Cherry Studio
 
-面向模型、Agent 与效率工作的桌面 AI 工作区，基于 [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)。 <sub>★ 54,948</sub>
+面向模型、Agent 与效率工作的桌面 AI 工作区，基于 [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)。 <sub>★ 54,981</sub>
 
 上游许可证为 AGPL-3.0。
 
@@ -506,19 +506,19 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### Octop
 
-来自腾讯云的可自托管多用户、多智能体助手，基于 [TencentCloud/Octop](https://github.com/TencentCloud/Octop)。 <sub>★ 14,109</sub>
+来自腾讯云的可自托管多用户、多智能体助手，基于 [TencentCloud/Octop](https://github.com/TencentCloud/Octop)。 <sub>★ 14,125</sub>
 
 ---
 
 ### NextChat
 
-覆盖 Web、桌面与移动端的跨平台 AI 对话助手，基于 [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat)。 <sub>★ 88,963</sub>
+覆盖 Web、桌面与移动端的跨平台 AI 对话助手，基于 [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat)。 <sub>★ 88,966</sub>
 
 ---
 
 ### Jan
 
-可在你的电脑上完全离线运行的开源 ChatGPT 替代方案，基于 [janhq/jan](https://github.com/janhq/jan)。 <sub>★ 46,947</sub>
+可在你的电脑上完全离线运行的开源 ChatGPT 替代方案，基于 [janhq/jan](https://github.com/janhq/jan)。 <sub>★ 46,967</sub>
 
 上游许可证为 Apache-2.0；并要求在面向用户的文档中署名。
 
@@ -526,7 +526,7 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### OpenMausBot
 
-开源的 AI Agent 机器人对话应用，在本地运行 Claude 或 Codex，每个机器人有自己的模型与电脑，并在行动前征求批准，基于 [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)。 <sub>★ 33,539</sub>
+开源的 AI Agent 机器人对话应用，在本地运行 Claude 或 Codex，每个机器人有自己的模型与电脑，并在行动前征求批准，基于 [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)。 <sub>★ 33,617</sub>
 
 上游许可证为混合授权：核心为 Apache-2.0，`enterprise/` 目录为 OpenMausBot Enterprise License。
 
@@ -536,19 +536,19 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### Coze Studio
 
-用于搭建 Agent 和工作流的可视化开发环境，基于 [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio)。 <sub>★ 21,877</sub>
+用于搭建 Agent 和工作流的可视化开发环境，基于 [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio)。 <sub>★ 21,876</sub>
 
 ---
 
 ### Langflow
 
-用于搭建 AI Agent 与工作流的可视化构建器，基于 [langflow-ai/langflow](https://github.com/langflow-ai/langflow)。 <sub>★ 157,580</sub>
+用于搭建 AI Agent 与工作流的可视化构建器，基于 [langflow-ai/langflow](https://github.com/langflow-ai/langflow)。 <sub>★ 157,601</sub>
 
 ---
 
 ### Dify
 
-用于生产环境的 Agent 工作流与 RAG 平台，基于 [langgenius/dify](https://github.com/langgenius/dify)。 <sub>★ 163,942</sub>
+用于生产环境的 Agent 工作流与 RAG 平台，基于 [langgenius/dify](https://github.com/langgenius/dify)。 <sub>★ 163,991</sub>
 
 上游许可证为带有额外限制的修改版 Apache-2.0。
 
@@ -556,19 +556,19 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### Sim
 
-用于构建、部署和监控 AI Agent 与工作流的协作工作区，基于 [simstudioai/sim](https://github.com/simstudioai/sim)。 <sub>★ 30,394</sub>
+用于构建、部署和监控 AI Agent 与工作流的协作工作区，基于 [simstudioai/sim](https://github.com/simstudioai/sim)。 <sub>★ 30,398</sub>
 
 ---
 
 ### Eliza
 
-面向自主与多智能体应用的开源 Agent 操作系统，基于 [elizaOS/eliza](https://github.com/elizaOS/eliza)。 <sub>★ 20,024</sub>
+面向自主与多智能体应用的开源 Agent 操作系统，基于 [elizaOS/eliza](https://github.com/elizaOS/eliza)。 <sub>★ 20,026</sub>
 
 ---
 
 ### AutoGPT
 
-用于构建和运行 Agent 的易用自主 Agent 平台，基于 [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)。 <sub>★ 188,821</sub>
+用于构建和运行 Agent 的易用自主 Agent 平台，基于 [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)。 <sub>★ 188,831</sub>
 
 上游为混合授权——仓库大部分为 MIT；`autogpt_platform/` 使用 Polyform Shield（另有商业限制）。
 
@@ -576,19 +576,19 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### Letta
 
-为有状态 Agent 提供高级记忆、使其能随时间学习的平台，基于 [letta-ai/letta](https://github.com/letta-ai/letta)。 <sub>★ 25,865</sub>
+为有状态 Agent 提供高级记忆、使其能随时间学习的平台，基于 [letta-ai/letta](https://github.com/letta-ai/letta)。 <sub>★ 25,876</sub>
 
 ---
 
 ### Parlant
 
-用于构建面向客户的对话 Agent 的开放平台，基于 [emcie-co/parlant](https://github.com/emcie-co/parlant)。 <sub>★ 18,425</sub>
+用于构建面向客户的对话 Agent 的开放平台，基于 [emcie-co/parlant](https://github.com/emcie-co/parlant)。 <sub>★ 18,429</sub>
 
 ---
 
 ### DeepSeek Harness
 
-基于插件的通用 Agent 框架，并提供一条命令即可启动的 Web 界面，基于 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)。 <sub>★ 302,238</sub>
+基于插件的通用 Agent 框架，并提供一条命令即可启动的 Web 界面，基于 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)。 <sub>★ 302,903</sub>
 
 该项目为开发者预览版；上游 README 写明将会有破坏兼容性的变更。
 
@@ -596,13 +596,13 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### BISHENG
 
-带有工作流、RAG 与桌面 Agent 的企业 Agent 平台，基于 [dataelement/bisheng](https://github.com/dataelement/bisheng)。 <sub>★ 12,747</sub>
+带有工作流、RAG 与桌面 Agent 的企业 Agent 平台，基于 [dataelement/bisheng](https://github.com/dataelement/bisheng)。 <sub>★ 12,758</sub>
 
 ---
 
 ### Omega
 
-用于构建长期运行的自主 Agent 和 Agent 团队的 TypeScript 框架，支持按计划或事件触发行动、崩溃后保持状态，并根据已验证的结果改进自身，基于 [future-agi/omega](https://github.com/future-agi/omega)。
+用于构建长期运行的自主 Agent 和 Agent 团队的 TypeScript 框架，支持按计划或事件触发行动、崩溃后保持状态，并根据已验证的结果改进自身，基于 [future-agi/omega](https://github.com/future-agi/omega)。 <sub>★ 8,110</sub>
 
 ---
 
@@ -610,7 +610,7 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### Activepieces
 
-以 MCP 为中心的开源 AI Agent 与工作流自动化，基于 [activepieces/activepieces](https://github.com/activepieces/activepieces)。 <sub>★ 26,377</sub>
+以 MCP 为中心的开源 AI Agent 与工作流自动化，基于 [activepieces/activepieces](https://github.com/activepieces/activepieces)。 <sub>★ 26,397</sub>
 
 核心为 MIT；`packages/ee` 另行授权。
 
@@ -618,7 +618,7 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### n8n
 
-带有原生 AI 能力的 fair-code 工作流自动化平台，基于 [n8n-io/n8n](https://github.com/n8n-io/n8n)。 <sub>★ 215,953</sub>
+带有原生 AI 能力的 fair-code 工作流自动化平台，基于 [n8n-io/n8n](https://github.com/n8n-io/n8n)。 <sub>★ 216,053</sub>
 
 上游许可证为 Sustainable Use License（fair-code），并带有额外的商业限制。
 
@@ -636,19 +636,19 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### RAGFlow
 
-解析复杂文档并在回答中标注出处的 RAG 引擎，基于 [infiniflow/ragflow](https://github.com/infiniflow/ragflow)。 <sub>★ 96,537</sub>
+解析复杂文档并在回答中标注出处的 RAG 引擎，基于 [infiniflow/ragflow](https://github.com/infiniflow/ragflow)。 <sub>★ 97,109</sub>
 
 ---
 
 ### AnythingLLM
 
-本地优先的一体化 LLM 工作区，带有 Agent 与 RAG，基于 [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)。 <sub>★ 69,772</sub>
+本地优先的一体化 LLM 工作区，带有 Agent 与 RAG，基于 [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)。 <sub>★ 69,803</sub>
 
 ---
 
 ### FastGPT
 
-以知识库为核心的 RAG 与可视化 AI 工作流平台，基于 [labring/FastGPT](https://github.com/labring/FastGPT)。 <sub>★ 30,252</sub>
+以知识库为核心的 RAG 与可视化 AI 工作流平台，基于 [labring/FastGPT](https://github.com/labring/FastGPT)。 <sub>★ 30,257</sub>
 
 上游许可证为带有额外限制的 Apache-2.0。
 
@@ -656,13 +656,13 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### WrenAI
 
-受治理约束的文本转 SQL / 生成式 BI Agent 技术栈，基于 [Canner/WrenAI](https://github.com/Canner/WrenAI)。 <sub>★ 18,658</sub>
+受治理约束的文本转 SQL / 生成式 BI Agent 技术栈，基于 [Canner/WrenAI](https://github.com/Canner/WrenAI)。 <sub>★ 18,663</sub>
 
 ---
 
 ### MaxKB
 
-用于构建企业级 Agent 的开源平台，带有 RAG 与工作流，基于 [1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB)。 <sub>★ 23,782</sub>
+用于构建企业级 Agent 的开源平台，带有 RAG 与工作流，基于 [1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB)。 <sub>★ 23,791</sub>
 
 上游许可证为 GPL-3.0。
 
@@ -670,25 +670,25 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### SurfSense
 
-注重隐私、支持气隙隔离的 NotebookLM 替代品与文档研究 Agent，基于 [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)。 <sub>★ 17,596</sub>
+注重隐私、支持气隙隔离的 NotebookLM 替代品与文档研究 Agent，基于 [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)。 <sub>★ 17,618</sub>
 
 ---
 
 ### Open Notebook
 
-可自托管的开源 NotebookLM 替代方案，基于 [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook)。 <sub>★ 43,407</sub>
+可自托管的开源 NotebookLM 替代方案，基于 [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook)。 <sub>★ 43,437</sub>
 
 ---
 
 ### WeKnora
 
-开源 LLM 知识平台，把文档变成可查询的 RAG、自主推理 Agent，以及能自我维护的 Wiki，基于 [Tencent/WeKnora](https://github.com/Tencent/WeKnora)。 <sub>★ 40,244</sub>
+开源 LLM 知识平台，把文档变成可查询的 RAG、自主推理 Agent，以及能自我维护的 Wiki，基于 [Tencent/WeKnora](https://github.com/Tencent/WeKnora)。 <sub>★ 40,307</sub>
 
 ---
 
 ### Onyx
 
-开源的企业 AI 对话与知识检索平台（前身为 Danswer），基于 [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx)。 <sub>★ 33,969</sub>
+开源的企业 AI 对话与知识检索平台（前身为 Danswer），基于 [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx)。 <sub>★ 33,974</sub>
 
 上游许可证为混合授权：核心为 MIT，`ee/` 目录为 Onyx Enterprise License。
 
@@ -696,37 +696,37 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### Mem0
 
-从对话中抽取事实，按用户、会话和 Agent 存入向量库和 SQLite，供 Agent 之后检索，基于 [mem0ai/mem0](https://github.com/mem0ai/mem0)。 <sub>★ 71,134</sub>
+从对话中抽取事实，按用户、会话和 Agent 存入向量库和 SQLite，供 Agent 之后检索，基于 [mem0ai/mem0](https://github.com/mem0ai/mem0)。 <sub>★ 71,177</sub>
 
 ---
 
 ### Graphiti
 
-为 Agent 构建随时间变化的知识图谱，记录每条事实的有效时间和来源，并按语义、关键词和图关系检索，基于 [getzep/graphiti](https://github.com/getzep/graphiti)。 <sub>★ 34,034</sub>
+为 Agent 构建随时间变化的知识图谱，记录每条事实的有效时间和来源，并按语义、关键词和图关系检索，基于 [getzep/graphiti](https://github.com/getzep/graphiti)。 <sub>★ 34,059</sub>
 
 ---
 
 ### Cognee
 
-Python 包，把文档和对话存成可检索的记忆；未配置语言模型密钥时，可用本机小模型建立并搜索这些记忆，基于 [topoteretes/cognee](https://github.com/topoteretes/cognee)。 <sub>★ 34,293</sub>
+Python 包，把文档和对话存成可检索的记忆；未配置语言模型密钥时，可用本机小模型建立并搜索这些记忆，基于 [topoteretes/cognee](https://github.com/topoteretes/cognee)。 <sub>★ 34,310</sub>
 
 ---
 
 ### Docling
 
-文档解析工具，支持扫描版 PDF 的 OCR 识别，可分析阅读顺序和表格结构，导出 Markdown 或 JSON，基于 [docling-project/docling](https://github.com/docling-project/docling)。 <sub>★ 72,568</sub>
+文档解析工具，支持扫描版 PDF 的 OCR 识别，可分析阅读顺序和表格结构，导出 Markdown 或 JSON，基于 [docling-project/docling](https://github.com/docling-project/docling)。 <sub>★ 72,603</sub>
 
 ---
 
 ### MarkItDown
 
-Python 文件转换工具，可将 PDF、Word 文档、Excel 表格和 PowerPoint 演示稿转为 Markdown，方便语言模型读取，基于 [microsoft/markitdown](https://github.com/microsoft/markitdown)。 <sub>★ 205,346</sub>
+Python 文件转换工具，可将 PDF、Word 文档、Excel 表格和 PowerPoint 演示稿转为 Markdown，方便语言模型读取，基于 [microsoft/markitdown](https://github.com/microsoft/markitdown)。 <sub>★ 205,571</sub>
 
 ---
 
 ### PageIndex
 
-文档检索工具，为文字版 PDF 建立树形索引，让语言模型无需向量数据库就能定位相关章节，基于 [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)。 <sub>★ 41,441</sub>
+文档检索工具，为文字版 PDF 建立树形索引，让语言模型无需向量数据库就能定位相关章节，基于 [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)。 <sub>★ 41,445</sub>
 
 ---
 
@@ -734,25 +734,25 @@ Python 文件转换工具，可将 PDF、Word 文档、Excel 表格和 PowerPoin
 
 ### GPT-Researcher
 
-可针对任意主题做自主深度研究的 Agent，基于 [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher)。 <sub>★ 31,393</sub>
+可针对任意主题做自主深度研究的 Agent，基于 [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher)。 <sub>★ 31,413</sub>
 
 ---
 
 ### Vane
 
-开源 AI 答案引擎，Perplexity 的替代方案，前身为 Perplexica，基于 [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane)。 <sub>★ 38,716</sub>
+开源 AI 答案引擎，Perplexity 的替代方案，前身为 Perplexica，基于 [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane)。 <sub>★ 38,728</sub>
 
 ---
 
 ### Horizon
 
-开源 AI 新闻雷达，按兴趣收集来源、去重，并生成中英双语每日简报，可在本地或用 Docker 运行，基于 [Thysrael/Horizon](https://github.com/Thysrael/Horizon)。 <sub>★ 23,579</sub>
+开源 AI 新闻雷达，按兴趣收集来源、去重，并生成中英双语每日简报，可在本地或用 Docker 运行，基于 [Thysrael/Horizon](https://github.com/Thysrael/Horizon)。 <sub>★ 24,472</sub>
 
 ---
 
 ### TrendRadar
 
-用关键词或 AI 筛选多平台热榜和 RSS 订阅内容、定时推送提醒的热点监测工具，基于 [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar)。 <sub>★ 64,950</sub>
+用关键词或 AI 筛选多平台热榜和 RSS 订阅内容、定时推送提醒的热点监测工具，基于 [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar)。 <sub>★ 65,000</sub>
 
 上游许可证为 GPL-3.0。
 
@@ -762,13 +762,13 @@ Python 文件转换工具，可将 PDF、Word 文档、Excel 表格和 PowerPoin
 
 ### Browser Use
 
-面向 AI 浏览器 Agent 的开源库与运行框架，基于 [browser-use/browser-use](https://github.com/browser-use/browser-use)。 <sub>★ 124,644</sub>
+面向 AI 浏览器 Agent 的开源库与运行框架，基于 [browser-use/browser-use](https://github.com/browser-use/browser-use)。 <sub>★ 124,705</sub>
 
 ---
 
 ### Skyvern
 
-由视觉模型驱动的浏览器工作流与 RPA 产品，基于 [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern)。 <sub>★ 23,785</sub>
+由视觉模型驱动的浏览器工作流与 RPA 产品，基于 [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern)。 <sub>★ 23,790</sub>
 
 上游许可证为 AGPL-3.0。
 
@@ -782,7 +782,7 @@ Python 文件转换工具，可将 PDF、Word 文档、Excel 表格和 PowerPoin
 
 ### Page Agent
 
-运行在网页内的 JavaScript GUI Agent，一行脚本即可嵌入页面，用自然语言操作页面界面，基于 [alibaba/page-agent](https://github.com/alibaba/page-agent)。 <sub>★ 29,834</sub>
+运行在网页内的 JavaScript GUI Agent，一行脚本即可嵌入页面，用自然语言操作页面界面，基于 [alibaba/page-agent](https://github.com/alibaba/page-agent)。 <sub>★ 29,838</sub>
 
 ---
 
@@ -790,31 +790,31 @@ Python 文件转换工具，可将 PDF、Word 文档、Excel 表格和 PowerPoin
 
 ### Pipecat
 
-用于实时语音与多模态 Agent 的开源框架，基于 [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat)。 <sub>★ 18,274</sub>
+用于实时语音与多模态 Agent 的开源框架，基于 [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat)。 <sub>★ 18,304</sub>
 
 ---
 
 ### Airi
 
-可自托管的数字伴侣，支持实时语音对话，并提供跨平台的 Web、macOS 与 Windows 客户端，基于 [moeru-ai/airi](https://github.com/moeru-ai/airi)。 <sub>★ 52,700</sub>
+可自托管的数字伴侣，支持实时语音对话，并提供跨平台的 Web、macOS 与 Windows 客户端，基于 [moeru-ai/airi](https://github.com/moeru-ai/airi)。 <sub>★ 52,723</sub>
 
 ---
 
 ### Handy
 
-桌面听写工具，按快捷键即可离线识别语音并将文字填入当前输入框，基于 [cjpais/Handy](https://github.com/cjpais/Handy)。 <sub>★ 44,278</sub>
+桌面听写工具，按快捷键即可离线识别语音并将文字填入当前输入框，基于 [cjpais/Handy](https://github.com/cjpais/Handy)。 <sub>★ 44,372</sub>
 
 ---
 
 ### Meetily
 
-会议助手，可在本地实时转写会议语音，也能导入已有录音并生成会议摘要，基于 [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily)。 <sub>★ 33,829</sub>
+会议助手，可在本地实时转写会议语音，也能导入已有录音并生成会议摘要，基于 [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily)。 <sub>★ 33,864</sub>
 
 ---
 
 ### Podcastfy
 
-将网页、PDF 和图片转成对谈式播客的 Python 工具包，支持多种语言，基于 [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy)。 <sub>★ 6,909</sub>
+将网页、PDF 和图片转成对谈式播客的 Python 工具包，支持多种语言，基于 [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy)。 <sub>★ 6,912</sub>
 
 上游许可证为 Apache-2.0；维护者希望使用 Podcastfy 的软件注明出处。
 
@@ -824,13 +824,13 @@ Python 文件转换工具，可将 PDF、Word 文档、Excel 表格和 PowerPoin
 
 ### MoneyPrinterTurbo
 
-根据主题或关键词生成高清短视频的自动化 AI 工作流，基于 [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)。 <sub>★ 151,309</sub>
+根据主题或关键词生成高清短视频的自动化 AI 工作流，基于 [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)。 <sub>★ 151,479</sub>
 
 ---
 
 ### OpenMontage
 
-Agent 视频制作系统，通过技能与知识文件把编程助手变成视频工作室，基于 [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)。 <sub>★ 91,864</sub>
+Agent 视频制作系统，通过技能与知识文件把编程助手变成视频工作室，基于 [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)。 <sub>★ 92,046</sub>
 
 上游许可证为 AGPL-3.0。
 
@@ -838,25 +838,25 @@ Agent 视频制作系统，通过技能与知识文件把编程助手变成视�
 
 ### HyperFrames
 
-来自 HeyGen 的开源 AI 视频编辑器，带有免费的 Studio 桌面应用，也可从 Claude Code 或 Codex 渲染视频，基于 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)。 <sub>★ 116,248</sub>
+来自 HeyGen 的开源 AI 视频编辑器，带有免费的 Studio 桌面应用，也可从 Claude Code 或 Codex 渲染视频，基于 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)。 <sub>★ 116,905</sub>
 
 ---
 
 ### OpenFilm
 
-开源 AI 视频 Agent 工作室，把编程 Agent 变成影片制作者，并提供时间线与画面编辑器，让人与 Agent 一起修改成片，基于 [openfilm/openfilm](https://github.com/openfilm/openfilm)。 <sub>★ 12,068</sub>
+开源 AI 视频 Agent 工作室，把编程 Agent 变成影片制作者，并提供时间线与画面编辑器，让人与 Agent 一起修改成片，基于 [openfilm/openfilm](https://github.com/openfilm/openfilm)。 <sub>★ 12,509</sub>
 
 ---
 
 ### AutoClip
 
-本地优先的开源 OpusClip 替代方案，把长视频或直播切成短片，并生成字幕、封面与帖子文案，基于 [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)。 <sub>★ 25,642</sub>
+本地优先的开源 OpusClip 替代方案，把长视频或直播切成短片，并生成字幕、封面与帖子文案，基于 [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)。 <sub>★ 25,730</sub>
 
 ---
 
 ### Toonflow
 
-开源 AI 短剧与动态漫画工作室，带有无限画布、分镜、图像与视频生成，以及画布 AI 助手，可在本地或用 Docker 运行，基于 [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app)。 <sub>★ 25,772</sub>
+开源 AI 短剧与动态漫画工作室，带有无限画布、分镜、图像与视频生成，以及画布 AI 助手，可在本地或用 Docker 运行，基于 [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app)。 <sub>★ 25,900</sub>
 
 ---
 
@@ -864,31 +864,31 @@ Agent 视频制作系统，通过技能与知识文件把编程助手变成视�
 
 ### Open Design
 
-协作式 AI 设计 Agent 工作区，基于 [nexu-io/open-design](https://github.com/nexu-io/open-design)。 <sub>★ 114,002</sub>
+协作式 AI 设计 Agent 工作区，基于 [nexu-io/open-design](https://github.com/nexu-io/open-design)。 <sub>★ 114,131</sub>
 
 ---
 
 ### GenOffice
 
-面向 Word、Excel、PowerPoint 与 PDF 的开源 AI 办公套件，内置 Agent，基于 [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)。 <sub>★ 16,167</sub>
+面向 Word、Excel、PowerPoint 与 PDF 的开源 AI 办公套件，内置 Agent，基于 [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)。 <sub>★ 16,237</sub>
 
 ---
 
 ### next-ai-draw-io
 
-AI 绘图应用与 MCP 服务器，可通过对话在 Web 和桌面上创建、编辑 draw.io 流程图与架构图，基于 [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)。 <sub>★ 37,763</sub>
+AI 绘图应用与 MCP 服务器，可通过对话在 Web 和桌面上创建、编辑 draw.io 流程图与架构图，基于 [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)。 <sub>★ 37,769</sub>
 
 ---
 
 ### Data Formulator
 
-支持用自然语言查询表格数据、对比图表和分享报告的 AI 数据分析工作区，基于 [microsoft/data-formulator](https://github.com/microsoft/data-formulator)。 <sub>★ 17,856</sub>
+支持用自然语言查询表格数据、对比图表和分享报告的 AI 数据分析工作区，基于 [microsoft/data-formulator](https://github.com/microsoft/data-formulator)。 <sub>★ 17,854</sub>
 
 ---
 
 ### InkOS
 
-故事创作 AI Agent 工作台，覆盖长篇与短篇小说、剧本、互动影游和长文翻译，提供 Studio 网页界面、TUI 和 CLI，基于 [Narcooo/inkos](https://github.com/Narcooo/inkos)。 <sub>★ 11,913</sub>
+故事创作 AI Agent 工作台，覆盖长篇与短篇小说、剧本、互动影游和长文翻译，提供 Studio 网页界面、TUI 和 CLI，基于 [Narcooo/inkos](https://github.com/Narcooo/inkos)。 <sub>★ 11,921</sub>
 
 上游许可证为 AGPL-3.0。
 
@@ -896,13 +896,13 @@ AI 绘图应用与 MCP 服务器，可通过对话在 Web 和桌面上创建、�
 
 ### Onlook
 
-本地优先的桌面编辑器，打开电脑上的 Git 仓库并运行其开发服务器，在画布上展示实时应用以进行可视化设计，由接入的 Claude Code 或 ChatGPT/Codex Agent 修改项目代码，基于 [onlook-dev/onlook](https://github.com/onlook-dev/onlook)。 <sub>★ 28,798</sub>
+本地优先的桌面编辑器，打开电脑上的 Git 仓库并运行其开发服务器，在画布上展示实时应用以进行可视化设计，由接入的 Claude Code 或 ChatGPT/Codex Agent 修改项目代码，基于 [onlook-dev/onlook](https://github.com/onlook-dev/onlook)。 <sub>★ 28,822</sub>
 
 ---
 
 ### Presenton
 
-AI 演示稿生成工具，可将提示词或文档转成可编辑的 PowerPoint 演示稿或 PDF，基于 [presenton/presenton](https://github.com/presenton/presenton)。 <sub>★ 12,495</sub>
+AI 演示稿生成工具，可将提示词或文档转成可编辑的 PowerPoint 演示稿或 PDF，基于 [presenton/presenton](https://github.com/presenton/presenton)。 <sub>★ 12,504</sub>
 
 ---
 
@@ -910,13 +910,13 @@ AI 演示稿生成工具，可将提示词或文档转成可编辑的 PowerPoint
 
 ### Paperclip
 
-用于管理工作中的 Agent 的开源应用，基于 [paperclipai/paperclip](https://github.com/paperclipai/paperclip)。 <sub>★ 125,191</sub>
+用于管理工作中的 Agent 的开源应用，基于 [paperclipai/paperclip](https://github.com/paperclipai/paperclip)。 <sub>★ 125,633</sub>
 
 ---
 
 ### LobeHub
 
-负责招聘、排期并汇报 AI Agent 团队工作的首席 Agent 运营者，基于 [lobehub/lobehub](https://github.com/lobehub/lobehub)。 <sub>★ 87,006</sub>
+负责招聘、排期并汇报 AI Agent 团队工作的首席 Agent 运营者，基于 [lobehub/lobehub](https://github.com/lobehub/lobehub)。 <sub>★ 87,019</sub>
 
 上游许可证为 Apache-2.0，对衍生作品另有商业限制。
 
@@ -924,19 +924,19 @@ AI 演示稿生成工具，可将提示词或文档转成可编辑的 PowerPoint
 
 ### Orkas
 
-本地优先的桌面 AI 团队：由一名 Commander 把目标拆成任务，并调度内置专家以及 Claude Code、Codex、OpenCode、OpenClaw 和 Hermes，基于 [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)。 <sub>★ 5,529</sub>
+本地优先的桌面 AI 团队：由一名 Commander 把目标拆成任务，并调度内置专家以及 Claude Code、Codex、OpenCode、OpenClaw 和 Hermes，基于 [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)。 <sub>★ 5,552</sub>
 
 ---
 
 ### qm
 
-YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://github.com/yc-software/qm)。 <sub>★ 16,737</sub>
+YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://github.com/yc-software/qm)。 <sub>★ 16,745</sub>
 
 ---
 
 ### Multica
 
-可自托管的开源团队工作区，让人与 AI Agent 一起工作，基于 [multica-ai/multica](https://github.com/multica-ai/multica)。 <sub>★ 62,260</sub>
+可自托管的开源团队工作区，让人与 AI Agent 一起工作，基于 [multica-ai/multica](https://github.com/multica-ai/multica)。 <sub>★ 62,457</sub>
 
 上游许可证为带有额外商业与品牌限制的 Apache-2.0；`ee/` 另行授权。
 
@@ -944,7 +944,7 @@ YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://git
 
 ### Buzz
 
-来自 Block、可自托管的工作区，人与 AI Agent 在 Nostr 中继上共享房间，带有签名事件、补丁、CI、画布与语音短会，基于 [block/buzz](https://github.com/block/buzz)。 <sub>★ 38,268</sub>
+来自 Block、可自托管的工作区，人与 AI Agent 在 Nostr 中继上共享房间，带有签名事件、补丁、CI、画布与语音短会，基于 [block/buzz](https://github.com/block/buzz)。 <sub>★ 38,280</sub>
 
 ---
 
@@ -952,13 +952,13 @@ YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://git
 
 ### magpie
 
-菜单栏上的本地网关，为 Claude Code、Codex、Gemini CLI、OpenCode 及同类 Agent 统一模型和账号选择，并在额度用尽时故障转移，基于 [yetone/magpie](https://github.com/yetone/magpie)。 <sub>★ 53,341</sub>
+菜单栏上的本地网关，为 Claude Code、Codex、Gemini CLI、OpenCode 及同类 Agent 统一模型和账号选择，并在额度用尽时故障转移，基于 [yetone/magpie](https://github.com/yetone/magpie)。 <sub>★ 53,655</sub>
 
 ---
 
 ### OmniRoute
 
-可自托管的多提供商 AI 网关，面向编程 Agent，带有按额度自动回退、令牌压缩，以及桌面或 PWA 管理界面，基于 [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)。 <sub>★ 97,665</sub>
+可自托管的多提供商 AI 网关，面向编程 Agent，带有按额度自动回退、令牌压缩，以及桌面或 PWA 管理界面，基于 [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)。 <sub>★ 98,009</sub>
 
 ---
 
@@ -966,25 +966,25 @@ YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://git
 
 ### Vibe-Trading
 
-个人交易 Agent，基于 [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)。 <sub>★ 44,812</sub>
+个人交易 Agent，基于 [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)。 <sub>★ 44,967</sub>
 
 ---
 
 ### TradingAgents
 
-多智能体金融交易应用，基于 [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)。 <sub>★ 127,831</sub>
+多智能体金融交易应用，基于 [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)。 <sub>★ 127,974</sub>
 
 ---
 
 ### ai-hedge-fund
 
-用于投资研究与交易决策的多智能体 AI 对冲基金团队，基于 [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)。 <sub>★ 65,324</sub>
+用于投资研究与交易决策的多智能体 AI 对冲基金团队，基于 [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)。 <sub>★ 65,347</sub>
 
 ---
 
 ### daily_stock_analysis
 
-由大语言模型驱动的多市场股票分析系统，结合多源行情和新闻生成分析报告，并每日自动推送，基于 [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)。
+由大语言模型驱动的多市场股票分析系统，结合多源行情和新闻生成分析报告，并每日自动推送，基于 [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)。 <sub>★ 79,084</sub>
 
 ---
 
@@ -992,19 +992,19 @@ YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://git
 
 ### DeepTutor
 
-以 Agent 为核心的 AI 辅导工作区，基于 [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)。 <sub>★ 69,862</sub>
+以 Agent 为核心的 AI 辅导工作区，基于 [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)。 <sub>★ 70,027</sub>
 
 ---
 
 ### OpenMAIC
 
-清华大学的多智能体互动课堂，可一键部署，基于 [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)。 <sub>★ 49,685</sub>
+清华大学的多智能体互动课堂，可一键部署，基于 [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)。 <sub>★ 49,765</sub>
 
 ---
 
 ### LearnHarness
 
-桌面学习 Agent：先测量你已经理解的内容，再规划、讲授并练习以达到目标，用知识图谱把知识带到后续会话，基于 [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)。 <sub>★ 19,771</sub>
+桌面学习 Agent：先测量你已经理解的内容，再规划、讲授并练习以达到目标，用知识图谱把知识带到后续会话，基于 [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)。 <sub>★ 19,877</sub>
 
 上游许可证为 AGPL-3.0。
 
@@ -1014,13 +1014,13 @@ YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://git
 
 ### PentAGI
 
-全自主的渗透测试 Agent 系统，基于 [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)。 <sub>★ 37,209</sub>
+全自主的渗透测试 Agent 系统，基于 [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)。 <sub>★ 37,268</sub>
 
 ---
 
 ### Codex Security
 
-OpenAI 的应用安全扫描 CLI（cs scan），可扫描整个仓库、指定路径或 Git diff 以发现安全漏洞，验证发现的问题并协助修复，也可以作为 Codex 插件、TypeScript SDK 或 GitHub Action 使用，基于 [openai/codex-security](https://github.com/openai/codex-security)。 <sub>★ 14,933</sub>
+OpenAI 的应用安全扫描 CLI（cs scan），可扫描整个仓库、指定路径或 Git diff 以发现安全漏洞，验证发现的问题并协助修复，也可以作为 Codex 插件、TypeScript SDK 或 GitHub Action 使用，基于 [openai/codex-security](https://github.com/openai/codex-security)。 <sub>★ 14,950</sub>
 
 ---
 
@@ -1028,7 +1028,7 @@ OpenAI 的应用安全扫描 CLI（cs scan），可扫描整个仓库、指定�
 
 ### career-ops
 
-开源求职 Agent：扫描职位、按简历打分、改写适合 ATS 的简历与求职信，并准备面试，基于 [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)。 <sub>★ 91,546</sub>
+开源求职 Agent：扫描职位、按简历打分、改写适合 ATS 的简历与求职信，并准备面试，基于 [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)。 <sub>★ 91,743</sub>
 
 ---
 
@@ -1036,7 +1036,7 @@ OpenAI 的应用安全扫描 CLI（cs scan），可扫描整个仓库、指定�
 
 ### Postiz
 
-可自托管的社交媒体管理平台，用于排期、自动化与分析帖子，带有 Smart Agent 以及 MCP 和 CLI，可用 Docker 运行，基于 [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)。 <sub>★ 44,780</sub>
+可自托管的社交媒体管理平台，用于排期、自动化与分析帖子，带有 Smart Agent 以及 MCP 和 CLI，可用 Docker 运行，基于 [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)。 <sub>★ 44,851</sub>
 
 上游许可证为 AGPL-3.0。
 
@@ -1044,7 +1044,7 @@ OpenAI 的应用安全扫描 CLI（cs scan），可扫描整个仓库、指定�
 
 ### AiToEarn
 
-AI 内容营销 Agent，可生成视频与图文内容，排期并发布到国内外社交平台，并提供 MCP 工具，可用 Docker Compose 自托管，基于 [yikart/AiToEarn](https://github.com/yikart/AiToEarn)。 <sub>★ 31,385</sub>
+AI 内容营销 Agent，可生成视频与图文内容，排期并发布到国内外社交平台，并提供 MCP 工具，可用 Docker Compose 自托管，基于 [yikart/AiToEarn](https://github.com/yikart/AiToEarn)。 <sub>★ 31,437</sub>
 
 ---
 
@@ -1052,19 +1052,19 @@ AI 内容营销 Agent，可生成视频与图文内容，排期并发布到国�
 
 ### DeerFlow
 
-面向调研、编程和内容创作的多 Agent 框架，基于 [bytedance/deer-flow](https://github.com/bytedance/deer-flow)。 <sub>★ 87,430</sub>
+面向调研、编程和内容创作的多 Agent 框架，基于 [bytedance/deer-flow](https://github.com/bytedance/deer-flow)。 <sub>★ 87,758</sub>
 
 ---
 
 ### OpenManus
 
-可在本地启动的通用 Manus 风格 Agent，基于 [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus)。 <sub>★ 59,118</sub>
+可在本地启动的通用 Manus 风格 Agent，基于 [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus)。 <sub>★ 59,122</sub>
 
 ---
 
 ### AgenticSeek
 
-完全本地的 Manus 替代方案，无需云端 API 即可思考、浏览网页并编写代码，基于 [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek)。 <sub>★ 27,780</sub>
+完全本地的 Manus 替代方案，无需云端 API 即可思考、浏览网页并编写代码，基于 [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek)。 <sub>★ 27,783</sub>
 
 上游许可证为 GPL-3.0。
 
