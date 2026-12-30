@@ -1,0 +1,17 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Freehand
+category: Coding Agents
+repo: microsoft/FreeHand
+description:
+  en: Microsoft's agent harness that gives the model a single bash tool and lets it manage its own context while monitoring context size, cost, and elapsed time
+  zh: 微软开源的 Agent 运行框架，只给模型提供一个 bash 工具，并让模型自行管理上下文，同时查看上下文大小、成本和已用时间
+note:
+  en: This project is in alpha and has no sandbox; the model runs commands with the user's permissions without asking for approval.
+  zh: 该项目处于 Alpha 阶段且没有沙箱；模型会以用户权限执行命令，执行前不会请求批准。
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
+added: "2026-12-30"

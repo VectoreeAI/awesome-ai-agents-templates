@@ -1,0 +1,14 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Alma
+category: Coding Agent Workspaces
+repo: yetone/alma
+description:
+  en: Graphical client for herdr on desktop and mobile that lets users monitor and respond to Claude Code, Codex, and pi agents, with its own agent supporting multiple model providers, skills, MCP, a browser, and local memory
+  zh: 适用于桌面和移动设备的 herdr 图形客户端，可查看 Claude Code、Codex 和 pi 等 Agent 的状态并回复它们，还内置支持多家模型、技能、MCP、浏览器和本地记忆的 Agent
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
+added: "2026-12-30"
