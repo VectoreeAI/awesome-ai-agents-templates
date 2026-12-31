@@ -6,6 +6,9 @@ repo: Canner/WrenAI
 description:
   en: Governed text-to-SQL / GenBI agent stack
   zh: 受治理约束的文本转 SQL / 生成式 BI Agent 技术栈
+license_line:
+  en: 'Upstream license is mixed: Apache-2.0 for the code, with CC BY 4.0 for the `docs/` directory.'
+  zh: 上游许可证为混合授权：代码为 Apache-2.0，`docs/` 目录为 CC BY 4.0。
 tags:
 - AI
 - Database

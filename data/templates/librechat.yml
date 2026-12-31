@@ -2,7 +2,7 @@
 name: LibreChat
 category: Chat and Web UI
 order: 1
-repo: danny-avila/LibreChat
+repo: LibreChat-AI/LibreChat
 edition:
   slug: librechat
   order: 4

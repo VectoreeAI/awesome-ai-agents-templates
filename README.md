@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-141-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-140-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **141 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **140 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -74,7 +74,7 @@ Star this repository to keep the examples and tool comparisons handy.
 
 ## Trending this week
 
-2026-12-23 → 2026-12-30 UTC · Net GitHub stars gained across 134 comparable projects
+2026-12-23 → 2026-12-30 UTC · Net GitHub stars gained across 133 comparable projects
 
 1. [Orca](#orca) · **+18,123** ★
 2. [T3 Code](#t3-code) · **+8,525** ★
@@ -107,7 +107,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 </details>
 
-- [Coding Agents](#coding-agents) (23)
+- [Coding Agents](#coding-agents) (22)
 - [Coding Agent Workspaces](#coding-agent-workspaces) (6)
 - [Desktop Cowork](#desktop-cowork) (10)
 - [Personal Assistants](#personal-assistants) (15)
@@ -204,12 +204,6 @@ Multi-agent software development platform based on [OpenBMB/ChatDev](https://git
 
 ---
 
-### Continue
-
-Open-source coding agent for VS Code, JetBrains, CLI, and CI based on [continuedev/continue](https://github.com/continuedev/continue). <sub>★ 36,757</sub>
-
----
-
 ### ZCode
 
 Z.ai's official coding agent for terminal, desktop and browser based on [zai-org/ZCode](https://github.com/zai-org/ZCode). <sub>★ 9,335</sub>
@@ -236,7 +230,7 @@ Xiaomi's official coding agent CLI based on [XiaomiMiMo/MiMo-Code](https://githu
 
 ### ThinkRail
 
-JetBrains' agentic IDE that gets better every time you use it based on [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail). <sub>★ 8,662</sub>
+JetBrains' agentic IDE that gets better every time you use it based on [thinkrail/thinkrail](https://github.com/thinkrail/thinkrail). <sub>★ 8,662</sub>
 
 ---
 
@@ -476,7 +470,7 @@ Local-first personal AI agent from Stanford that runs models on your own device 
 
 ### LibreChat
 
-Self-hosted chat interface for multiple model providers based on [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat). <sub>★ 48,768</sub>
+Self-hosted chat interface for multiple model providers based on [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat). <sub>★ 48,768</sub>
 
 ---
 
@@ -658,6 +652,8 @@ Upstream license is Apache-2.0 with additional restrictions.
 
 Governed text-to-SQL / GenBI agent stack based on [Canner/WrenAI](https://github.com/Canner/WrenAI). <sub>★ 18,663</sub>
 
+Upstream license is mixed: Apache-2.0 for the code, with CC BY 4.0 for the `docs/` directory.
+
 ---
 
 ### MaxKB
@@ -791,6 +787,8 @@ In-page JavaScript GUI agent that is embedded in a web page with one script and 
 ### Pipecat
 
 Open-source framework for realtime voice and multimodal agents based on [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat). <sub>★ 18,304</sub>
+
+Upstream license is BSD-2-Clause.
 
 ---
 
@@ -1089,7 +1087,7 @@ These 6 projects have editions you can clone and connect to Vectoree. The upstre
 | Build a chat app with sign-in | [Vectoree Starter](https://vectoree.ai/templates/vectoree-starter?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_vectoree-starter) | [VectoreeAI/vectoree-starter](https://github.com/VectoreeAI/vectoree-starter) |
 | Answer questions using your documents | [RAGFlow](https://vectoree.ai/templates/ragflow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_ragflow) | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) |
 | Run a multi-step research project | [DeerFlow](https://vectoree.ai/templates/deer-flow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_deer-flow) | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) |
-| Self-host a chat interface | [LibreChat](https://vectoree.ai/templates/librechat?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_librechat) | [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat) |
+| Self-host a chat interface | [LibreChat](https://vectoree.ai/templates/librechat?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_librechat) | [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) |
 | Create an AI tutoring workspace | [DeepTutor](https://vectoree.ai/templates/deeptutor?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_deeptutor) | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
 | Build an agent in a visual editor | [Coze Studio](https://vectoree.ai/templates/coze-studio?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_en_coze-studio) | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) |
 

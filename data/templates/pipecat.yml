@@ -6,6 +6,9 @@ repo: pipecat-ai/pipecat
 description:
   en: Open-source framework for realtime voice and multimodal agents
   zh: 用于实时语音与多模态 Agent 的开源框架
+license_line:
+  en: Upstream license is BSD-2-Clause.
+  zh: 上游许可证为 BSD-2-Clause。
 tags:
 - AI
 - Functions
