@@ -2,7 +2,7 @@
 name: ThinkRail
 category: Coding Agents
 order: 18
-repo: JetBrains/thinkrail
+repo: thinkrail/thinkrail
 description:
   en: JetBrains' agentic IDE that gets better every time you use it
   zh: JetBrains 的 Agent IDE，会随着使用而变得更好

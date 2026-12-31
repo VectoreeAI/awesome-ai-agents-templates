@@ -208,6 +208,8 @@ Qwen 官方的终端编程 Agent，基于 [QwenLM/qwen-code](https://github.com/
 
 面向 VS Code、JetBrains、CLI 与 CI 的开源编程 Agent，基于 [continuedev/continue](https://github.com/continuedev/continue)。 <sub>★ 36,757</sub>
 
+上游仓库在发布最终版本 v2.0.0 后已停止积极维护，目前为只读状态。
+
 ---
 
 ### ZCode
@@ -236,7 +238,7 @@ Z.ai 官方编程 Agent，可用于终端、桌面与浏览器，基于 [zai-org
 
 ### ThinkRail
 
-JetBrains 的 Agent IDE，会随着使用而变得更好，基于 [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail)。 <sub>★ 8,662</sub>
+JetBrains 的 Agent IDE，会随着使用而变得更好，基于 [thinkrail/thinkrail](https://github.com/thinkrail/thinkrail)。 <sub>★ 8,662</sub>
 
 ---
 
@@ -476,7 +478,7 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 ### LibreChat
 
-支持多家模型提供商的自托管聊天界面，基于 [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat)。 <sub>★ 48,768</sub>
+支持多家模型提供商的自托管聊天界面，基于 [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)。 <sub>★ 48,768</sub>
 
 ---
 
@@ -658,6 +660,8 @@ Rust 个人 Agent 运行时，支持桌面、终端与无头服务器模式（�
 
 受治理约束的文本转 SQL / 生成式 BI Agent 技术栈，基于 [Canner/WrenAI](https://github.com/Canner/WrenAI)。 <sub>★ 18,663</sub>
 
+上游许可证为混合授权：代码为 Apache-2.0，`docs/` 目录为 CC BY 4.0。
+
 ---
 
 ### MaxKB
@@ -791,6 +795,8 @@ Python 文件转换工具，可将 PDF、Word 文档、Excel 表格和 PowerPoin
 ### Pipecat
 
 用于实时语音与多模态 Agent 的开源框架，基于 [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat)。 <sub>★ 18,304</sub>
+
+上游许可证为 BSD-2-Clause。
 
 ---
 
@@ -1089,7 +1095,7 @@ AI 内容营销 Agent，可生成视频与图文内容，排期并发布到国�
 | 搭建带登录功能的聊天应用 | [Vectoree Starter](https://vectoree.ai/templates/vectoree-starter?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_vectoree-starter) | [VectoreeAI/vectoree-starter](https://github.com/VectoreeAI/vectoree-starter) |
 | 根据自己的文档回答问题 | [RAGFlow](https://vectoree.ai/templates/ragflow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_ragflow) | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) |
 | 把一项调研拆成多个步骤执行 | [DeerFlow](https://vectoree.ai/templates/deer-flow?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_deer-flow) | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) |
-| 自托管多模型聊天界面 | [LibreChat](https://vectoree.ai/templates/librechat?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_librechat) | [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat) |
+| 自托管多模型聊天界面 | [LibreChat](https://vectoree.ai/templates/librechat?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_librechat) | [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) |
 | 搭建 AI 辅导工作区 | [DeepTutor](https://vectoree.ai/templates/deeptutor?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_deeptutor) | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
 | 用可视化编辑器搭建 Agent | [Coze Studio](https://vectoree.ai/templates/coze-studio?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_agents&utm_content=readme_zh_coze-studio) | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) |
 

@@ -6,6 +6,9 @@ repo: continuedev/continue
 description:
   en: Open-source coding agent for VS Code, JetBrains, CLI, and CI
   zh: 面向 VS Code、JetBrains、CLI 与 CI 的开源编程 Agent
+note:
+  en: The upstream repository is no longer actively maintained and is read-only after its final release, v2.0.0.
+  zh: 上游仓库在发布最终版本 v2.0.0 后已停止积极维护，目前为只读状态。
 tags:
 - AI
 - Functions
