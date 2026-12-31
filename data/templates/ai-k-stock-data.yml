@@ -1,0 +1,14 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: AI K-Stock Data
+category: Finance and Trading
+repo: na77tech-creator/aikstockdata
+description:
+  en: Free keyless remote MCP server and static JSON API serving T+1 South Korean stock closes, DART regulatory filing receipt times, and periodic earnings for KOSPI, KOSDAQ, and KONEX listings
+  zh: 免费免密钥的韩国股市远程 MCP 服务器与静态 JSON 接口，提供 KOSPI、KOSDAQ 和 KONEX 上市公司 T+1 收盘价、DART 公告接收时间及定期财报数据
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
+added: "2026-12-31"

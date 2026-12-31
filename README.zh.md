@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-141-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-142-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **141 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **142 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -84,11 +84,11 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
+- 2026-12-31 · [AI K-Stock Data](#ai-k-stock-data)
 - 2026-12-30 · [Alma](#alma) · [daily_stock_analysis](#daily_stock_analysis) · [Freehand](#freehand) · [Omega](#omega)
 - 2026-12-28 · [Codex Security](#codex-security)
 - 2026-12-25 · [Open Code Review](#open-code-review)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s)
 
 <a id="templates"></a>
 
@@ -122,7 +122,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 - [设计与办公](#设计与办公) (7)
 - [团队工作区](#团队工作区) (6)
 - [模型网关](#模型网关) (2)
-- [金融与交易](#金融与交易) (4)
+- [金融与交易](#金融与交易) (5)
 - [教育](#教育) (3)
 - [安全](#安全) (2)
 - [职业](#职业) (1)
@@ -979,6 +979,12 @@ YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://git
 ### ai-hedge-fund
 
 用于投资研究与交易决策的多智能体 AI 对冲基金团队，基于 [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)。 <sub>★ 65,347</sub>
+
+---
+
+### AI K-Stock Data
+
+免费免密钥的韩国股市远程 MCP 服务器与静态 JSON 接口，提供 KOSPI、KOSDAQ 和 KONEX 上市公司 T+1 收盘价、DART 公告接收时间及定期财报数据，基于 [na77tech-creator/aikstockdata](https://github.com/na77tech-creator/aikstockdata)。
 
 ---
 
