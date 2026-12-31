@@ -1,0 +1,14 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: LazyMind
+category: Desktop Cowork
+repo: LazyAGI/LazyMind
+added: 2026-12-31
+description:
+  en: Desktop AI workspace that combines document collections and reusable skills in inspectable workflows that produce editable reports and presentations
+  zh: 桌面 AI 工作台，将文档库和可复用技能用于可查看各步骤的工作流，生成可编辑的报告与演示文稿
+tags:
+- AI
+vectoree:
+  en: LazyMind Desktop ships its own runtime and uses the model configured in LazyMind.
+  zh: LazyMind 桌面版自带运行时，并使用在 LazyMind 中配置的模型。
+get_started: https://vectoree.ai/dashboard/templates
