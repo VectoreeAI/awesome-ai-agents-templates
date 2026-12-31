@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-140-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-141-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **140 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **141 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -74,7 +74,7 @@ Star this repository to keep the examples and tool comparisons handy.
 
 ## Trending this week
 
-2026-12-23 → 2026-12-30 UTC · Net GitHub stars gained across 133 comparable projects
+2026-12-23 → 2026-12-30 UTC · Net GitHub stars gained across 134 comparable projects
 
 1. [Orca](#orca) · **+18,123** ★
 2. [T3 Code](#t3-code) · **+8,525** ★
@@ -107,7 +107,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 </details>
 
-- [Coding Agents](#coding-agents) (22)
+- [Coding Agents](#coding-agents) (23)
 - [Coding Agent Workspaces](#coding-agent-workspaces) (6)
 - [Desktop Cowork](#desktop-cowork) (10)
 - [Personal Assistants](#personal-assistants) (15)
@@ -201,6 +201,14 @@ All-in-one open-source coding agent platform based on [Kilo-Org/kilocode](https:
 ### ChatDev
 
 Multi-agent software development platform based on [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev). <sub>★ 35,021</sub>
+
+---
+
+### Continue
+
+Open-source coding agent for VS Code, JetBrains, CLI, and CI based on [continuedev/continue](https://github.com/continuedev/continue). <sub>★ 36,757</sub>
+
+The upstream repository is no longer actively maintained and is read-only after its final release, v2.0.0.
 
 ---
 

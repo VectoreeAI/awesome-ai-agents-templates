@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-140-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-141-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **140 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **141 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -74,7 +74,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 本周增长
 
-2026-12-23 → 2026-12-30 UTC · 133 个项目可比，按 GitHub Star 净增量排序
+2026-12-23 → 2026-12-30 UTC · 134 个项目可比，按 GitHub Star 净增量排序
 
 1. [Orca](#orca) · **+18,123** ★
 2. [T3 Code](#t3-code) · **+8,525** ★
@@ -107,7 +107,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 </details>
 
-- [编程 Agent](#编程-agent) (22)
+- [编程 Agent](#编程-agent) (23)
 - [编程 Agent 工作台](#编程-agent-工作台) (6)
 - [桌面协作](#桌面协作) (10)
 - [个人助手](#个人助手) (15)
@@ -201,6 +201,14 @@ Qwen 官方的终端编程 Agent，基于 [QwenLM/qwen-code](https://github.com/
 ### ChatDev
 
 多智能体软件开发平台，基于 [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev)。 <sub>★ 35,021</sub>
+
+---
+
+### Continue
+
+面向 VS Code、JetBrains、CLI 与 CI 的开源编程 Agent，基于 [continuedev/continue](https://github.com/continuedev/continue)。 <sub>★ 36,757</sub>
+
+上游仓库在发布最终版本 v2.0.0 后已停止积极维护，目前为只读状态。
 
 ---
 
