@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-141-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-142-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **141 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **142 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -84,11 +84,11 @@ Star this repository to keep the examples and tool comparisons handy.
 
 ## Recently Added
 
+- 2026-12-31 · [LazyMind](#lazymind)
 - 2026-12-30 · [Alma](#alma) · [daily_stock_analysis](#daily_stock_analysis) · [Freehand](#freehand) · [Omega](#omega)
 - 2026-12-28 · [Codex Security](#codex-security)
 - 2026-12-25 · [Open Code Review](#open-code-review)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s)
 
 <a id="templates"></a>
 
@@ -109,7 +109,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 - [Coding Agents](#coding-agents) (23)
 - [Coding Agent Workspaces](#coding-agent-workspaces) (6)
-- [Desktop Cowork](#desktop-cowork) (10)
+- [Desktop Cowork](#desktop-cowork) (11)
 - [Personal Assistants](#personal-assistants) (15)
 - [Chat and Web UI](#chat-and-web-ui) (8)
 - [Agent Platforms](#agent-platforms) (11)
@@ -375,6 +375,12 @@ Open-source computer-use agent and desktop app for macOS, Windows, and Linux tha
 ### Freefall
 
 Voice and screen desktop agent for macOS, with Windows and Linux previews, that streams voice and screen input to control apps using cloud or local models based on [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall). <sub>★ 47,562</sub>
+
+---
+
+### LazyMind
+
+Desktop AI workspace that combines document collections and reusable skills in inspectable workflows that produce editable reports and presentations based on [LazyAGI/LazyMind](https://github.com/LazyAGI/LazyMind).
 
 ---
 

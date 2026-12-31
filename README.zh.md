@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-141-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-142-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **141 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **142 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -84,11 +84,11 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
+- 2026-12-31 · [LazyMind](#lazymind)
 - 2026-12-30 · [Alma](#alma) · [daily_stock_analysis](#daily_stock_analysis) · [Freehand](#freehand) · [Omega](#omega)
 - 2026-12-28 · [Codex Security](#codex-security)
 - 2026-12-25 · [Open Code Review](#open-code-review)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s)
 
 <a id="templates"></a>
 
@@ -109,7 +109,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 - [编程 Agent](#编程-agent) (23)
 - [编程 Agent 工作台](#编程-agent-工作台) (6)
-- [桌面协作](#桌面协作) (10)
+- [桌面协作](#桌面协作) (11)
 - [个人助手](#个人助手) (15)
 - [对话与 Web 界面](#对话与-web-界面) (8)
 - [Agent 平台](#agent-平台) (11)
@@ -375,6 +375,12 @@ CopilotKit 的可自托管 AI 同事工作区，提供桌面安装包与 Kuberne
 ### Freefall
 
 语音加屏幕操控桌面 Agent，支持 macOS（含 Windows 和 Linux 预览版），通过实时语音与屏幕流操控应用，可接入云端或本地模型，基于 [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)。 <sub>★ 47,562</sub>
+
+---
+
+### LazyMind
+
+桌面 AI 工作台，将文档库和可复用技能用于可查看各步骤的工作流，生成可编辑的报告与演示文稿，基于 [LazyAGI/LazyMind](https://github.com/LazyAGI/LazyMind)。
 
 ---
 
